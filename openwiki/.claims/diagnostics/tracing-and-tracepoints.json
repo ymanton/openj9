@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:aaee89821d8f74e4ae0f0d176953f8e515cad8c5d8d63b5dc8ddd6c64f09a542",
+  "claims": [
+    {
+      "id": "claim_849f4afd2b084fbb8fe339271be67d14",
+      "statement": "configureRasTrace loads the trace DLL early unless the rightmost -Xtrace option is -Xtrace:none, and consumes all -Xtrace arguments so that the trace engine parses them itself.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/rastrace.c#L30-L70",
+          "version": "repo-lines-v1:sha256:18d2e3b3a634f4047591b5dada1c478c3e5b447d87129d3674961c29389687af:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0YTYyMjViODNhNjM4ZWQwOGYwMWVjZGJmMzBjZjBiZTM0NzhmZmRkMzZiZTkyMjk1ZmVlOTJjNTU4NWQ1N2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkwZWZkODU3NTEwOGI4ZDI2NWEzZDFhZjg5OTQ5ODExMDNmZjZhNWY3MmIwZWE4MWExYmMzMGIzN2EyN2I4NmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmNjhjOTc2NjM0OGFmZGJmYjliYmQxZDdiMzA5NmRkNWQ0NjkyM2FiNWZjY2M5NjczNGMzZWU3NTg5NDA3YzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0fc6dfd9013d41e69054f54075d92f73",
+      "statement": "Tracepoints must be appended to the end of a .tdf file and a tracepoint whose format-specifier signature changes must be obsoleted and replaced, because tracepoint numbers follow file order and newer formatters must format traces from older releases.",
+      "evidence": [
+        {
+          "resource": "repo://doc/diagnostics/AddingTracepoints.md#L26-L50",
+          "version": "repo-lines-v1:sha256:94df3ea8b75fb0da1fb8d19ead064a82677b861c9a1acbd2cb522015f43da9c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0ZmMyNmExODdmNzhlNTBmYjQwZjcyOTUwYzcxZGU5NmJkYzM4YmY5Y2M1MTRmOGU4ZTFjOTM3OGM1MjM3YzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlMTNkMjg1MzUwMjM4NzFhOGFmM2IyODFjOTFmNzE4MjE4MTI2OGRmMjQ2YjE4OWU5ZTEwNDJhOGQwMzUwNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkN2VlN2I3NzhkYjM2ZGJjNjhhN2YyMTE5OTk2YTg1OWQzYTUwNDIxMTYxZDViM2YzOTI5MGM2NjgwN2ZiMzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_575833765d4d4e0dbccb10f5bc38b3b6",
+      "statement": "Tracepoint Overhead above the preprocessor threshold compiles the tracepoint out, levels 1 and 2 are on by default (level 2 after startup), and NoEnv tracepoints locate the per-thread buffer via thread self lookup at extra cost.",
+      "evidence": [
+        {
+          "resource": "repo://doc/diagnostics/AddingTracepoints.md#L60-L110",
+          "version": "repo-lines-v1:sha256:2538270fc82f7cd6efaa7d224cbba71ce29aaded633c307027b72e8d433efa2a:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwNGJmN2RhMDQwMTgxZDY3ZGIwZmU4MGRiNGJiNjY5NzZmMjZhMzJmOTViYjI2YmIwYWViMmIxNTZhZTkyOTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjMDEwNWI1ODdlMDZjZWJmMzRlMjllNGVhY2FjMzZlYzFhY2E0NTUwOTE1YTIxZTA3ZWZmNTlkMGUzNjk0ZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzNDNmZTE5MjJiY2EwOWZhZmMxNTk4NzVkOWI5ZGEyZDJlOWVjYWY2M2Q0NGI3N2UwZTI0ODJlOGE2N2MxMGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmMGNmNjEyY2NjNjk4Y2YwY2M2NDJhOTY1Nzc2ZDA1NjhmOTgxODg0ODI0ZjIxNGI5MWI0ZTE4ODdmOWUzNjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2dee352703494606bbf36881ce6ba063",
+      "statement": "Trace macro parameters are not checked against the template's format specifiers at compile or run time, so a mismatch can damage following parameters or crash the trace engine.",
+      "evidence": [
+        {
+          "resource": "repo://doc/diagnostics/AddingTracepoints.md#L140-L160",
+          "version": "repo-lines-v1:sha256:b8028e152f9f0f0a682a05ab4eea038347bf545fb29303991c51773ebceb8306:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3NjQ5YmMxMTE2ZmRkMGVkYWFjZWNjZWIyZTJkYzgyYmFkNzJiOGI0ZGVlNTY5MDZhNzIzMDBkYWE5NDNhYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiM2JkMTZiYjY0NDg4ODhmMTRmMzM1YTk2YzExNWNlYzZhZjRhOTg0Mjc1MWZmZmU3NjIxNWQxN2U0MjQ4ZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM3MzFhY2UxNWYzZjE0NTVmMmNjOWNlYmY2ZmJlYmUzMDBhZmQyYWNjMzIyYWE0N2YyMDAyYmUxMWFjN2E2OWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3d24b389e6274f57bcae6ae9b5ebb17a",
+      "statement": "The verbose library parses -verbose: sub-options (class, gc, jni, dynload, sizes, stack, stackwalk, module and others) into a settings struct and rejects unknown ones with an error string.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/verbose/verbose.c#L580-L660",
+          "version": "repo-lines-v1:sha256:a51d087c242bbbb1e3bf86444e1abd6e5b5debc78c534bc9b7b3fd152ede1825:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4ZmM1NmUzOWRlNjQ0ZWM0NDdhZDM2NWYxMTI1YTM5NTBmMTA1MTM3NzZkMDU5NWM3OGFkMzEzNDc3ZGIyMjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmYmUzMWZlOTEzYTY3NWNlZmY2ODU5Y2U2YmRjMzJhZjczODQ3ZWZhMDYzYTJkMzhjODEyYjhkYzdjYmY3YjQifQ"
+        },
+        {
+          "resource": "repo://runtime/verbose/verbose.c#L60-L100",
+          "version": "repo-lines-v1:sha256:fd33e76d607eb8e6139a066a3bcc6a6c5072974fa82a894fc376628e2df6ffc6:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0Mzk2YzcwOWViNzM2ZDZlYTdmZDBmNTUxMWZjNDU2YTNhODc3ZmE5ZmNiZWIzNDU5YzMwOTIwZGI0YTI4YTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ZDBkODAxNTg5MTNjNjM3N2Y0YTU0OTliNWNjMzE1YTNmMTkyYzU5NWEyMjdjYzI1NmE4ZDU2NGJlMzk0ZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0ODcwOTIxNjUxZjJhZmFmZmE5ZmE4YWU4NDFhNGU1ZjdmYzg5ODZkMzIxNWU4YTQ4NGJlZjU0MGY5ZDUwMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4ZDg1OTQ2ZGZlMDcwMTFlZDZjODdmYTliOWJmMzRiOTgwOGExOGQ0MWM2ZDlhYWRjYmVjNTc2YWQ0Nzk3ZjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2e7b128ec0bf4fbbb4599869e68476aa",
+      "statement": "The VM state is a 32-bit value in the OMR VM thread whose high half identifies the component and whose low half encodes JIT phase details, reported on crashes and in javacore dumps.",
+      "evidence": [
+        {
+          "resource": "repo://doc/diagnostics/VMState.md#L24-L80",
+          "version": "repo-lines-v1:sha256:11ccbd51b96407489bf4111cccdffe5af0cd4a6afe94d0075867b0939dbe27a5:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ODgxMjM5MTRiNjA0MGU3ZjRjY2NhYzJjMTYyYjk0ZTk0MDliZGEwNWViMTlhZTg3ZGNjMzRjZDU4NWU5ZWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MzA1ZDhkZmU1YzYyZDViNzQ5Zjk3NWU0ZWIxZGZhNmM4NWIyODA0OTk1NzI2MjM5MjQzOTM3YTQyMmZhNmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2ZjcxNjcyNTEwZjcyMzJlYjU4MmUxOTg2OGM4Y2FlZmUxY2YwYTdiMWU4ZjBiNTdhYzI1OWY1NTc4YWJmZGYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

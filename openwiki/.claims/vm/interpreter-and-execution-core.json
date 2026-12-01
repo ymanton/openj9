@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1858a41d737db1b8a11f71e673d2879997d9688b88f0034c9b55e17d1c683c4c",
+  "claims": [
+    {
+      "id": "claim_9d114d723921410a9340c44aa11fa2d9",
+      "statement": "The bytecode interpreter source (BytecodeInterpreter.inc) is instantiated four times as bytecodeLoopFull, bytecodeLoopCompressed and their debug variants, and jvminit.c stores the selected one in vm->bytecodeLoop.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/BytecodeInterpreterFull.cpp#L23-L30",
+          "version": "repo-lines-v1:sha256:c20c71162875f3295130d290e8103db6ef6fadab1d85394b64104a98188ce77e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODhjMTk2OTM1MTQwMGFhODYxYzIzODBhYzMyNTI4MjRmMzQ4M2YxNmQ1ODg3MTVkMjExNWU3NzFmZDNjNGFhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzMwNWRkMTNiMzgwMTYxYzI2Mjc2ZmYwMWFhODVlNTU4NDQ0ZjM3ZTUzODVjZmU3Yjc3ZDMwMzVlMzAwZGYxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjBmNjRjYmJlM2M2ZjA3Y2ZhNjU3NWJmZWRmNWFiMzg4ZWZmNDI2MDAwOWU2ZTViMTVlZjgzMDBmZjIxZmNhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/DebugBytecodeInterpreterFull.cpp#L24-L31",
+          "version": "repo-lines-v1:sha256:43273c2e6b60672457a6557a6ec1e0907bb229f7ceb3312a797060ba5381e1e9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzMwNWRkMTNiMzgwMTYxYzI2Mjc2ZmYwMWFhODVlNTU4NDQ0ZjM3ZTUzODVjZmU3Yjc3ZDMwMzVlMzAwZGYxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjExNDM4NjAzMTg5ZmNiNDEwMmNkMDI5MmMxZDk2YmJjODUzMDBhNTBkZGNmNGI2YzZlYTFhMGI2NzEwOTI1YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L3365-L3380",
+          "version": "repo-lines-v1:sha256:28a2a53478b87e1cefa6bce1a4505a9796a6c8e6b459cbf16e77ee43a50d0b26:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyMjRiZTU3MGUyMTdlZmJiZjM2MzcyNDIwOWY0OTU3M2VhYmEyMTBkMjRlMWVlZTVmM2Q1YTkzMTA4MTEyZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkYzc2MDIwYmFlNzA1NzdlNjRiMzMwZGNhODNmZGYyNGYzZDc1OTNhMDE1NGQ4YWJlYzZkYzYzZjU4OTdmZDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxZjliYmZiN2U1NGEzNTQ3ODZiMzI0Yjc0M2NmNTZlNTE2OTZmMzM4ZmExNDY1YWE0MThkMTQxNTc4YjIwZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM4MjI4ZjhmZjMzYTY4MjY5NWQxNDZkMjExZGYyMjZlOWU5MTZkNjE4YzYxZmIzM2ZhZWJjZDMzN2UzYzUxZTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a06ed7f51a34dd5a9929615dbfb195e",
+      "statement": "initializeMethodRunAddress assigns each method a send target, letting the J9HOOK_VM_INITIALIZE_SEND_TARGET hook override it, and otherwise choosing among abstract, native-bind, large-stack, zeroing, Object constructor, synchronized and generic targets.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/initsendtarget.cpp#L213-L291",
+          "version": "repo-lines-v1:sha256:1f87e5708872791fce924411101bc16de93b0427a2d44f08815551ac5f068854:eyJzZWxlY3RlZExpbmVDb3VudCI6NzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwOGI4NWNhN2Y3ZTc0M2QxZjFhN2UzYWM1ZTg2ZjhlZTQxOTE1MDA3YjgxNWE5MzZhNzI2MmY0N2NlYjQ0NGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMTRlODRiNjViZTI4OGNiM2U0OTIxOWVjZWRjNzA4M2JkZGFjYTc3YWMwMTk1NmUyZDdjYzM0ODM2MjYyNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1MGQ3NjdhODEwZGM3M2Y0MGY5MGM3YTFjMjM5NjZiNGEwZjlkZmEzMDk3ZThhYjYyN2ZmOWFjY2NhYWMxMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViYWFjMmMxNjhhNGIxYjU3Mzk4ZTBlMGRjYmJkNmM3ZjM3YjFlNTFkMzJiMzQ3YzFhODZjZmM0ODFlMzlhYmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a33f018fe62741a09dd49586811c13e7",
+      "statement": "FastJNI.cpp defines a class table fastJNINatives of VM-implemented fast native methods for classes including java.lang.Object, Class, System, Thread, String, Unsafe and MethodHandle.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/FastJNI.cpp#L23-L80",
+          "version": "repo-lines-v1:sha256:fd53b88b47dce223bd20c48f46fe8330697e5b7a2ce15767b550d1d7fdaef4ce:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NzQ5MDY0YTMwMWM2Y2RjYTZjNTc4NTg0ZmYyYjg5YjViNTA5NzFiMjk0ZDIwMWNlNmI3OTdiOGZjMjI4YzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMTg2ZTdmMzQxOGJlZDRkOWY0NWI1ZjI1MmI3NThjNDAwYTU1ZDYxZGI0OGM0NmJjMTZjODBkNGRlNjI0OTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwZjY0Y2JiZTNjNmYwN2NmYTY1NzViZmVkZjVhYjM4OGVmZjQyNjAwMDllNmU1YjE1ZWY4MzAwZmYyMWZjYTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI3ZWU2ZTVhZjcwYmI4N2VkNjgzMGJiNGEwNmJlODM4YzJjZWIxZjY2MjkxMWQyM2I3Njg4Mjc2YTM3MWFiMTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_55801a0c02f2477b80d51f18cb9f8008",
+      "statement": "VMAccess.cpp implements per-thread VM access acquire/release, exclusive VM access acquire/release, and exclusive access from external threads.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/VMAccess.cpp#L508-L508",
+          "version": "repo-lines-v1:sha256:0e4f0104948672db64ab2432ee5211a853e9ff0a1a5d26095c6163ae6c98ebf2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU0ZjAxMDQ5NDg2NzJkYjY0YWIyNDMyZWU1MjExYTg1M2U5ZmYwYTFhNWQyNjA5NWM2MTYzYWU2Yzk4ZWJmMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU0ZjAxMDQ5NDg2NzJkYjY0YWIyNDMyZWU1MjExYTg1M2U5ZmYwYTFhNWQyNjA5NWM2MTYzYWU2Yzk4ZWJmMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjI5NjQwNzljM2M1YzgxNTIwZWYzM2EyYjlkMmUxNWExYjg0ZDcyODBkYjg1OTBkY2Q2NTc0N2UzZTAxMmE0MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTdlYjUzZWQxZWVkN2Y4ODAyODM5MDFlM2FkMDE3YWY3NmZhYWJlZDI2NzNhMWUxZjlkZmViZjJhY2JlMTE0MyJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/VMAccess.cpp#L64-L130",
+          "version": "repo-lines-v1:sha256:8cce5cf930cccd5f155e304538010f68f85d44c5686ef5dd2cd3eba0af696f13:eyJzZWxlY3RlZExpbmVDb3VudCI6NjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1NGJjMWNiNjAxYmFjMDcxZTkwMmRiYzk4OTg5OTMyNTM2M2YzYjY4MGZiMzc0ZGE4YjU3ZmU3NTI0OTVmZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkNTkxYTllNmUxNzk1ODFhZjc2NWZhNDhlMjNhMzE0OTljZTBkMGRjNDhhMzhiMDVhOWY2YzhiNWY5ZTkyOTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMzZhMjNmMzk3NmZhMmUzMGEyM2EzZGNiMDU5NWRlNzQwOWY3MGNiZjM4ZTEzNGVkYTdmNDQxMWM1YjQ1ZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyYmNhNDIyMzdmZDAxMjE3NDA0OTVlMDYyNGE5OGNlNDdmZGE5NzY0ZjZkMWQwZGY4ZjBhYmJkYjJkM2E0ZGQifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/VMAccess.cpp#L752-L752",
+          "version": "repo-lines-v1:sha256:07dcb8a85abdbfbfbe5b6ddbce8558fae80e58984c0bde0c7523523448b36464:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDdkY2I4YTg1YWJkYmZiZmJlNWI2ZGRiY2U4NTU4ZmFlODBlNTg5ODRjMGJkZTBjNzUyMzUyMzQ0OGIzNjQ2NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDdkY2I4YTg1YWJkYmZiZmJlNWI2ZGRiY2U4NTU4ZmFlODBlNTg5ODRjMGJkZTBjNzUyMzUyMzQ0OGIzNjQ2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTc2ZDM3OTIyMmI1YTVjZWEzNTBiOTg0ODJjNmVlNjllY2E3NTYxMjEzYWM1ZDZmOWMzZTVjYzVkY2M5NzI1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzY3ZjFjNzFmZTQ1MDliNzdlNjAxYzRmZjE1YjRmMDNhMWU3OTY3MTFjMjNiZGE2MDJhNDNjYjcwZDM2YjI2ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_34f70d3a62da47cba33dfc54f99a9e8a",
+      "statement": "ObjectMonitor.cpp contains the slow-path monitor enter logic (objectMonitorEnterBlocking, objectMonitorEnterNonBlocking, spinning on flat locks); the object lockword supports lock reservation that lets the owner lock without CAS.",
+      "evidence": [
+        {
+          "resource": "repo://doc/features/ObjectLockword.md#L36-L40",
+          "version": "repo-lines-v1:sha256:eed44ede9e1384614f3435308d3f2c512fe7390e60ccef4c52b8afa0a862639f:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWYxNWI3ODNjYmNhMGE1Njg0NTMwNTBkNGI3YzAxNTc2NWQ0MmUwOGFlNWMyZjNlYTNlYjE0ZWE1ODMwYWQ0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmQ0ZGYxYTRlMTlkNzBlNjBiOTAyM2M0NTFlNWI0ODJlMjlmZTFkZTVhYWMzOWQ0MTc0MGVlZjU1NDI1NGVmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTg3MzIwYmQyZWU3Yzg3MWRlZmVlOTEyNGEyOGYxNGJkMWIxOWIzMGQ0NzlhMDZmOGY4YzJlMDFlYzUzMGJiNCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ObjectMonitor.cpp#L159-L363",
+          "version": "repo-lines-v1:sha256:c437a29d195f42f665dcb234e0719cc0cd13f4a3d3c3d52dafde395109522072:eyJzZWxlY3RlZExpbmVDb3VudCI6MjA1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwNzZiNTRmYzE0MzdhOGE2YWY2MmY0OWU0ZTM3MTI0NDQzOWY3ODAzNjkyZGFjMGQ4ZDIyMWYwMmQ0ODUzOGMxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI3ZDczMjcxYjI5ODgxMGM0YzVjZWI0ZDNlMmM3MTRmNzA0OWVlNWJmNzFiYTQwMjEyZDhiN2ZjZTdmN2U0OWFiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkZWE3OTM1YzkwMTBhZmY4NjQ5ODkzYTE5MGE2ZTEyOTRlYmNmZmNmMTc5ZjMzYjgxYzRjZjM5MDI3ZDgzMzFkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiZTIxNGQ1NDdjMTQ4MDI0YTBjNTk2NjQ5ZDQyYmY2MWQ5NDRkMTZjNDZiMjdiYjdhNTNlNzZkMDBiM2FhNDU3In0"
+        },
+        {
+          "resource": "repo://runtime/vm/ObjectMonitor.cpp#L577-L697",
+          "version": "repo-lines-v1:sha256:7db9bab528129eee1a20583611dca59472a49a64b5e6cb24ce37001cfa9701e5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI3YWZlYTM0NWFlN2E2MGZjODNiM2Q1MTcyNGYxZWU2MDdmODY0OGZkNzA0MDUzYzY5MjAxYWY0NjliMWMwOGQ3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwYjYzNWUwOTVmNWJkZDdkZTk0NzY3NTQ1ZDdlNGY3YmRjMzkwZWZlZmMzZjk0OTViNjc5ZmU0M2U0MTcwOTUwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjYTIwZGJiMGY5Zjc5YTkzN2I4ZWRkYjRkODQ5NDdhYjQxOWExNmRmZTU5OTkwZjRkMjFhZmM0NWNhYTMyYTY4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmNDZmNWQ0NDc5YmNlNjcxODBmNTg5OTdjNmI5MDk2N2I5NWZiOGJiMDBmZjUxOWJjN2U2NWJmMGI3Yjg0OWE4In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_fde8f0dd41484a0995ea2fa998a96752",
+      "statement": "The current lockword format on 64-bit has a 56-bit thread ID, a 4-bit RC/LC field and Lrn, Res, FLC and Infl flag bits.",
+      "evidence": [
+        {
+          "resource": "repo://doc/features/ObjectLockword.md#L176-L184",
+          "version": "repo-lines-v1:sha256:67a64fc0b2e1f99b69f01ec6376964ad2c064cc48c4a6fec69b80d2a4322073b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzE4MTAxMjhjOWM2ZTI5ZWZkYTgzZTk4NjNlMzEzOTk4MWJmNWQ4NTBmZGI4ODE2YWQ4MmQyOTA2ZmM0NGU4OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjdiOTNmZWVkYmE3ZTVmZGIzZmI1ZmIwODQ2ZjM4YTlhNDc0YjgzMmVjM2QyZGVkM2QwMjQ2N2Y4YzAwYmQzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWZjNTBjMTg0MjQ0NmFmY2FiZDQ3NjE5NmM4MjczZjMzYTg0NThhNDBiODI5NmRkMGI4MDM3MDRhNzQ5NzBkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2VjNGNiNzAyNTNkNjBiNGNhMmVhNDQwNzc3MDQ4NzcwNWM5MGE2ZjExZjAyYmE4Nzg1ZTlhYjQzMzBhODU2ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c494a197748d4ce5a6b713d171f81841",
+      "statement": "swalk.c's walkStackFrames walks interpreter and JIT frames, delegating JIT frames to jitWalkStackFrames in codert_vm/jswalk.c.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/codert_vm/jswalk.c#L147-L147",
+          "version": "repo-lines-v1:sha256:2922d53e5cd5f4dae39febb6bf8686913103dcfd6bffdd1ffcd92013ac25d107:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjkyMmQ1M2U1Y2Q1ZjRkYWUzOWZlYmI2YmY4Njg2OTEzMTAzZGNmZDZiZmZkZDFmZmNkOTIwMTNhYzI1ZDEwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjkyMmQ1M2U1Y2Q1ZjRkYWUzOWZlYmI2YmY4Njg2OTEzMTAzZGNmZDZiZmZkZDFmZmNkOTIwMTNhYzI1ZDEwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDA3NmJlNGQ3Zjc4ZmFlYzM3MTJhYTlhYmQyNzY3ZjM3ZWE4NTQzZmE4ZjM2MzBjYmFlMzIyZDY5ZWZjYzg0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzczM2Y2ZDdlMDZjZTRlODM1YTA4MmRlNGFjOTk3MGU3Y2JlYzc3YzgyZDdjMGM3MzVmNjVhNWM5Y2NiMGU1NCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/swalk.c#L124-L124",
+          "version": "repo-lines-v1:sha256:8bab625187b94e759218ef6d568aeecce73e0926eb45ef2ca101a13ee331a9fe:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGJhYjYyNTE4N2I5NGU3NTkyMThlZjZkNTY4YWVlY2NlNzNlMDkyNmViNDVlZjJjYTEwMWExM2VlMzMxYTlmZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGJhYjYyNTE4N2I5NGU3NTkyMThlZjZkNTY4YWVlY2NlNzNlMDkyNmViNDVlZjJjYTEwMWExM2VlMzMxYTlmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGU5YjA5YmM0OTBjYmVkOTEwZjE4YjA1NDYyMDkwNTBlZGNhZTJkMDlhYTcwYjM1MGNiNGJjYjA0ZjU2YmFmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTY0YTViODA3NDQ4OGIwOGY1MzQ4ZWM2ODlkOGNiZGFmNWIzNjI0ZWM3NzVjNzg4Zjg5OTRmZGUzZTRmZDk0MiJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/swalk.c#L390-L390",
+          "version": "repo-lines-v1:sha256:22f53b44d5ec7af9329036d7fc7229568c9bf2c0983e6bf2fbbb3aefd35e76d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJmNTNiNDRkNWVjN2FmOTMyOTAzNmQ3ZmM3MjI5NTY4YzliZjJjMDk4M2U2YmYyZmJiYjNhZWZkMzVlNzZkMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJmNTNiNDRkNWVjN2FmOTMyOTAzNmQ3ZmM3MjI5NTY4YzliZjJjMDk4M2U2YmYyZmJiYjNhZWZkMzVlNzZkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGE1MmUzYmRlOGI5MmVlZDM1ODZkZTNlZjUwNmE0NTg4ODc1MjU3ZTJjZDhmZDU2YzkzNmRmZThmNWI1OTVlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTgxYWMyOWZmMzkyZTljZDkzNzcwOThhYzQ0ODI4MzNkOGNmYmY5ODIwYWRkNDRkYzdlZGMxYjVkM2NjZjBiZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ddc365c274b64a5fa824274e27869984",
+      "statement": "exceptionsupport.c implements exceptionHandlerSearch as a stack-walk handler search with isExceptionTypeCaughtByHandler, and setCurrentException* functions for raising exceptions from VM code.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/exceptionsupport.c#L255-L255",
+          "version": "repo-lines-v1:sha256:81327d1b737c11e5a3e0d46e4ce6937727fbbddbf86128e44f6a2b1643bcd90c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODEzMjdkMWI3MzdjMTFlNWEzZTBkNDZlNGNlNjkzNzcyN2ZiYmRkYmY4NjEyOGU0NGY2YTJiMTY0M2JjZDkwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODEzMjdkMWI3MzdjMTFlNWEzZTBkNDZlNGNlNjkzNzcyN2ZiYmRkYmY4NjEyOGU0NGY2YTJiMTY0M2JjZDkwYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM1OTk5YjM4MTcwZWJhNGZhNWM0NzMzODYxZjMxOTJlYzNhNmI0ZjJkODgzMGQwZmI5NzI0YmVlOGVkOGMyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjgxMTg0YWUyZWQxNmRhZmYzNjdlYTFjY2ViY2Q4NDlmMjZiN2YxMTcxNTdiZGVlNDdjY2Y2OTU0ZGY5N2ZjNSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/exceptionsupport.c#L460-L460",
+          "version": "repo-lines-v1:sha256:e79d66089c2fc1e30b9f6d6184f1b793ee43b8cfc060c4863f563e92b0936452:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTc5ZDY2MDg5YzJmYzFlMzBiOWY2ZDYxODRmMWI3OTNlZTQzYjhjZmMwNjBjNDg2M2Y1NjNlOTJiMDkzNjQ1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTc5ZDY2MDg5YzJmYzFlMzBiOWY2ZDYxODRmMWI3OTNlZTQzYjhjZmMwNjBjNDg2M2Y1NjNlOTJiMDkzNjQ1MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2U2ODFjODQwZDY3MDE2MTg4ZDZlM2IwN2YyYTdkN2NhNDk0ODMzYTBmYTEzZjE0NTgxMDZhNDg5ZThhOWQxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDZhZjI0ZDJjN2M1YjllYjJkNzhhYjYwM2E4MzIxZWM2NzJmY2QwNmVlMjkzZDdlYTRiY2U4ZDkxNmNlZThkMyJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/exceptionsupport.c#L517-L517",
+          "version": "repo-lines-v1:sha256:fd76b9eaf9dacff73a11ce62135e6e5c8e01bc296980fb569e4befe62fcdf2dd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQ3NmI5ZWFmOWRhY2ZmNzNhMTFjZTYyMTM1ZTZlNWM4ZTAxYmMyOTY5ODBmYjU2OWU0YmVmZTYyZmNkZjJkZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQ3NmI5ZWFmOWRhY2ZmNzNhMTFjZTYyMTM1ZTZlNWM4ZTAxYmMyOTY5ODBmYjU2OWU0YmVmZTYyZmNkZjJkZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTliZWQ5ZGMxMDMxMmE4OTNiMDU5OWNiMDRkZTIzZTlkYWUzYjUzNzQ2N2RhNjQzNTBkZDQ4ZDY4YjJhNTIxZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWViYTA1ODMwNGNmM2E0NWUxNmRiMzFjMTBiYzU2ZmEwZGRiNzhmZDQ2NjQyY2JmNDc1ZmNhNGNmMTU2N2YzYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cef1565dbfe349d2831b93f5c68c97d2",
+      "statement": "The interpreter sources BytecodeInterpreterFull/Compressed, DebugBytecodeInterpreterFull/Compressed and MHInterpreter variants are built in runtime/vm along with per-CPU cinterp m4 assembler files such as xcinterp.m4.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L240-L252",
+          "version": "repo-lines-v1:sha256:2cc2f8ad2db998728f32d9bc20a2f73b8249b9dc647c026806fd4e56cf843c37:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmZjgxNzM3YTZlZTRlYmI2NDIyMjc4YTFmNTBhYzBjNGQ2ZDkxMDlhN2NjYzdlOWMwM2NhMzA2MDVkZDQ5NWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ODBjNjIzMTY4ZWE2YzBhNzg5ZDNiZTAwMDg1MmE1NjlkZjUxOThlZWIzNjUwY2Y1YjJhNzVlODYzZjIxNzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzNTA5OWYzZGRkZDI4NGMyZmI1OGJlNGQ3ZmVjMjZkZmNlNjlmNDg0NDlkOTNmMTUyYTg0NGEzODI1ZmRhMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU0MzdjNmI1MDIxMTY1M2Q3ZGM5MDk5ZjhiMjFlNmQzMmEzZTAzNWRhZDM4NmI4NTI0ODlkNmRhMGU0NjYzMjMifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L302-L302",
+          "version": "repo-lines-v1:sha256:5343a6c063199eefe97c17201ebf8567c9aaadf6548512ddbadaa40dccec4029:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM0M2E2YzA2MzE5OWVlZmU5N2MxNzIwMWViZjg1NjdjOWFhYWRmNjU0ODUxMmRkYmFkYWE0MGRjY2VjNDAyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM0M2E2YzA2MzE5OWVlZmU5N2MxNzIwMWViZjg1NjdjOWFhYWRmNjU0ODUxMmRkYmFkYWE0MGRjY2VjNDAyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDA5ZjYwNWRkMzMxYWIzMTlmNjFjMDYwYWZkNDBiZDEwYTZiMjI2NjMyNDMwZjgyZTljMjJiZTRkNTNhYzdjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWZhMDBjNDQ4OGMwZGU5YmUyYTUwODIyZTU3ZGQ4OTMwZWVhYTFhYjliZmMyMTUyZDllMmVjODE0NTQ4ZGIyYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

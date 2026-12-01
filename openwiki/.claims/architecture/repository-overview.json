@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d552191b325d75c306fe92e8d3697c186c5807abb6e4d04b39147ab7616a6c77",
+  "claims": [
+    {
+      "id": "claim_cca917ba1bed48079180bea5537f8fc6",
+      "statement": "OpenJ9 integrates with OMR via glue targets and renames OMR's GC, hookable, port, thread and trace libraries to j9gc, j9hookable, j9prt, j9thr and j9trc; OMR is added as a subdirectory from J9VM_OMR_DIR, followed by gc_glue_java.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L337-L366",
+          "version": "repo-lines-v1:sha256:b56be8c429c426a6c7510f990c56fc25e18aa55031b1a17d1a138caab1985878:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMGYwMTNjYjkwMGQxNGYzNDVmNDk1NTZkZDgxYjQ1ZTY4ZDI4MWJhMTY4NWU4MWM4ZjViN2E3NmNhZGNhODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4MTE5M2UxMWIwY2JlZDUxN2Y4OGYxOTBhZThhNzZjMmM0M2E4ODAyMjU3ZWQzODAwMjc3ZDI3OWIwY2EzMDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxZmQ5OWUyOGYxMjVjZDliOGFhNTY3NWZjOTQ3YTNjNWJiZTIzMDI3NmJmNzU2MThkZWRkN2RkYzBmMTk5NGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyMjQ4Njc3NzE5ZGI4YWNmNjU4ZTE5NDYyNzIyYTdkMjU5MGNlMDZlOWJkOTljY2M3MjYwMThkZmM0ZGU3MjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_54b02b3a7c274d40bd23aec97fdb787b",
+      "statement": "The j9thr shared library is assembled from OMR's j9thr_obj object library and re-exports OMR's exported symbols rather than having its own thread implementation.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/thread/CMakeLists.txt#L23-L47",
+          "version": "repo-lines-v1:sha256:a839c85cf9d6d7c5acc287b0c8ea7f64e08f3921dadac34c24fe56118de97356:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlNGY0ZGIwOGFlYWQ4MDQ0ZTcwYzQ4OGYyNTI3MjYzZGQ4OTRiZjlmMjJkNTQzM2Q5MTU0MjUyODEwZGE0MjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5N2Q0NDM0NDA3ZjY5Y2VlNzQ4M2Y0MDIzNTg1NzdlM2RlMDk1Y2E1ZDU0YzY5MGYwOTYzZmMxM2Q5ZmZjYTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNzI4M2JhYzYwNTFkOGQ3YjBkZTlkMzhiMGNiMWZlMTliMGFjYjA5ZDNhMTJhYzliOTgyMjc5NzBhNWQ2ZDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a6e2ea42b42d4f31a67d34b2a5ccd2be",
+      "statement": "The libjvm redirector chooses between the compressed-references and default (full pointer) VM directories based on -Xcompressedrefs/-Xnocompressedrefs/-XXvm options, requested heap size versus a maximum recommended for compressed refs, and GC policy (Metronome has a lower limit).",
+      "evidence": [
+        {
+          "resource": "repo://runtime/redirector/redirector.c#L620-L672",
+          "version": "repo-lines-v1:sha256:d661ca1b903596768812afcdb43b9d73d83b9c633b68d093c86022d726b4c86f:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlYjA4ZjMzMzA5Njk1MTBjYzVkNjc4OTEzMDI5NjAwZWUyYjVmZDA3NDQ4NWU0MGNiMTgxZGRhZmU1YzEyYTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0NGNmNjQ0NGE4NmU2Yjk4YjRlNDU3ZWU1NjkzYWVlNTFhMGJjZjE2MjQzZmRlZGZlMGJjMGVjYmFhODM5ZDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fbc088934f74ffdbd10cf23e5d33ac2",
+      "statement": "The JIT compiler directory is only built when J9VM_INTERP_NATIVE_SUPPORT is enabled and the target architecture is not RISC-V.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L586-L590",
+          "version": "repo-lines-v1:sha256:302b3dcad8354123d5954581b7d2d569586885cd939cd0472e70a1a83b619b81:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTA4MzRiNWIwNjViN2ZiYjVmNGYyZDkzMjY4NTllMjVjMmYyMDlhZDhjZmIzYmNmMWYwZWY0NDY2MGZkMmJiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWYwNTY5NjhkMjY2ODY0ZDNjZDdhZTA4YjQ2NDIwYjhjZGQxM2NkNzVkMGVhMGNhMGUwNmZkZGZmOTk1YjY3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTBjMDcxMjkxNzg3MWU0MDZmYzc3NDIyNDFjMzNhZjgyNzUxNTVjNTkxZmM4MTkxM2JmYWI5ZTY4OWU5OTY3MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_80bbd1890ddc41e3b22afb07c8866cb0",
+      "statement": "JNI_CreateJavaVM in j9vm/jvm.c delegates to a shared implementation (JNI_CreateJavaVM_impl) that also serves the JITServer entry point via an isJITServer flag, and preloads dependent libraries such as hookable, thread, port and zip before the VM DLL.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/j9vm/jvm.c#L1700-L1730",
+          "version": "repo-lines-v1:sha256:91916999d6c139bb9b99855964fa52420e1f79093ea41905bcd06090c80002e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmMTU1ZGY0NmIyMTE1OWUyNGFlNjkyOWUzNTNlNWRkZGUzM2Y2OGQ5YzE0NDBjY2VkZjhjOGIwZTZjYmU0MmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMmExOGFkYmIxNmEzMDRlYjdjYWUyZWRiYzE2ZmNiNWZkYjA1Y2JkNjBhNTViNzRlMWVhOTc4YzY5OWI3MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhNTkxNGMwMjhkZDQ4NTkwMDE4NDgwZjk0MDk2YmUxZWQ3ZmJkMWFiZmRjMWNmODM3NmJjNDQzOWFmOGVkMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1N2Y1MDZlYzIyMmM4N2MwNDNjYTJiNjI0MGNmNjVmNGUxZDA4N2UzMTcwN2ZjNDFhNGMxMDA1NmRlOTMzNjYifQ"
+        },
+        {
+          "resource": "repo://runtime/j9vm/jvm.c#L346-L347",
+          "version": "repo-lines-v1:sha256:edde0e426fa8d57b3f503cc8f9266400eae6eb1957946759989a4b7ef35d9765:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmRkZjg0MzcwMjliODQ1ZjY4YTgxYzU5NGI3NWM5ZWY1YmVlODAxNzcwNWY2YTExMjg1MTNjOTlkMjc2ZGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjg3NmJjNTk5YmZmZDc3ZjUzYWE2NDI3NWMxYzViNmZkM2RjMmQ1ZGJlZWNhYmUyODg1ZTA2NjQyNTdlMzAxZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTUwNDQ5NmUwOWQzNjJhODc4MmIyODJhOWFjZjM0MzJmYmYwYzIzYjEzNzgzZDY5NDM3MDk2MDk5MGQ0OTU5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjE1MDRjMDEwNWM0YTFkNjQ0MDNhMzNjNDA5ODUyMWNiN2YyNDhmMDY0YjEwMjJiM2ZiMmIyZDVjN2VjYmUwYSJ9"
+        },
+        {
+          "resource": "repo://runtime/j9vm/jvm.c#L865-L925",
+          "version": "repo-lines-v1:sha256:870a81d8c639d16955b330b495bfe5f8e3fc16a76fff28e2bfb049ad0086159b:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM4MGE3YzI1NTYyZjgxZGRlMTYwMWYzYTczMmYzMzE5Y2ZiYWFkMWVkOTI2OTRhODhhZWZlYTYzNTA2ODUxZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmMTgxNDg3MmU3OWJiYjAwMjc1MzUxYTZhYjMyMWNjODdiYjRhM2U5NzY0M2IzOTlkZDBkYmEyYTlhNGIzZDkifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1686e66c392db32146562b0bb97c2038db792878e81acc2b00ff170ba4505f6c",
+  "claims": [
+    {
+      "id": "claim_36b1b8af53c8449fb96a2879af2a2a03",
+      "statement": "The test quick start clones the Adoptium TKG framework into test/TKG, sets TEST_JDK_HOME, runs make compile, then runs targets such as make _sanity.functional.regular.",
+      "evidence": [
+        {
+          "resource": "repo://test/README.md#L24-L38",
+          "version": "repo-lines-v1:sha256:3a4e2ff037eb238cb8ec660059750d6a5afaa269e997c17e0fb7c7b93fef0eb4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhYTQ3YmU2ZTg1YTUyYjVjODRmNDAwYzFhZDUxMGZhY2ViN2Y5YzAxMDE2NWVhYmYwYjYyYjJiNDMyZWIzOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFlNGVmMTM1NTZjMGRkMjAxNzdkN2JlMmJkYTM5ODk0ZTAyNzFmMTE4NTE4NjgzMGViOTM5NWY0ZmFhZjI0OTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhN2U3MWIzOTU3ODhlZmM0ZmRiYjM3MjZhNGU3OTNmNDlmZGVkZDM2NzJkMjQzY2U3OGNmOWFlZGE2ODYwNmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d1697b90c922489aa3293f3cc2a934e5",
+      "statement": "TKG test targets combine level (sanity, extended), group (functional, system, openjdk, external, perf, jck) and type (regular, native), and _testList TESTLIST=... runs named test targets.",
+      "evidence": [
+        {
+          "resource": "repo://test/README.md#L96-L113",
+          "version": "repo-lines-v1:sha256:33ad9959ee30f228073faa4723bc08f8f621ba5306360baae67549c70608677f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3MWM2N2IzZjE4YThlOGYyYTY0NTcyNmU1Y2MwOWI1ODk4MjJiNjY2OTYyNmE2ZDE2NTc5NzQ3MDc4ZWUyNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3MGJlOTZmNjU0NDVhMTdmNjE2ODI0OGE2Mzk3NDY2ODY0N2Q5NDVjOGFlZjg0MmI5Y2Q4Y2FkZjU2MjhlNDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA4MTk2YmRlNzNkNjhlNjhmZWMxMGVjOGEwOTU1NWIwN2ZhZWZkNGNiNDg1NmI0NTQwODViNjA5YjQ5Zjc1ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwYjI5NDdiNTI4YWVjMjVjY2VkOTE3YjViZTM4ZWY0NjVhMDRmODRjYTY4Yjk0ZmFlZGQ1MWI2OGY5YWEwMzMifQ"
+        },
+        {
+          "resource": "repo://test/docs/OpenJ9TestUserGuide.md#L148-L200",
+          "version": "repo-lines-v1:sha256:cc765772b8433f293488c083e0d9efb53cb25808dba5f63f4daf52ecbd7cd32a:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMDc1MjY5ZjE3NDk4ODE4ZWQ5MDNkMTgxNGQ3NDJkN2U2ZDg3ZjQ5NzgxZWQ0ZjA0MTAzNzlhNDRkNmI5MTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzMzI0OTkyZWEzM2JiMzFhMWY4YjRmNmQ4YjM0MDRjYjVjMDUzYWRiOTYyYWY1YjRiMzAwYmVlODc0NTA2MWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlOWJhMWU3ZDlhMjI1MTNkNGM4ZjRhZGNmYzYzYmI2MDhjMGVhZDUxYTQ1NzFmOGNjZTc4ZWEzOGJhODM5OTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhYTMxZDY5NWIzYzJlNjMxNzI0NWQ5NWIzNTRiYTJhY2RlYTE2NWFhMGViNDk0MjljZDRlNGNiMDc2NTdiY2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1b97196a95464543bdf7782c849b5e4f",
+      "statement": "Each test in a playlist.xml defines testCaseName, a command that typically runs org.testng.TestNG against testng.xml, and levels, groups and impls selection metadata.",
+      "evidence": [
+        {
+          "resource": "repo://test/functional/Java8andUp/playlist.xml#L22-L50",
+          "version": "repo-lines-v1:sha256:c75ac00217dc29fbdf5c15c3501a61bafd8632033fcdc44bae8cb9fcccf4a137:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NmE5MjYxNjNmYjI5MjZjNTQ3MDY4YTNlNTQzYjNlYmRhN2RiMjM0YjM1NjA3MGUyZWJhY2YxYjY2ODQwNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzNTc3NjkxZWY1M2RmMWFjM2UxYjg4NjhkNDRhM2Q3OWMxODJiMmMyNTM0YjhiM2Q3NWQ1NWYzOGFkMThlZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3ZTU1MjcxYThmMjNkYTQ4MDYwYzUzOWE4MGI5Njc1MjkxZDc2ZDhkY2UxMDEzNDMxNmU3OTllMWI5ZmI1ZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5MTA3NzM5OTU1NjEwZTg2MzEyNzk1ZWIyOTViMTIxOGE4NGU2NzRiNDgzMjg5NjM4YTkyM2Y0NTJkNjMzYjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_17b48cbd5eb846f8a80fc1baaec51838",
+      "statement": "Tests can be excluded via a disables block in playlist.xml, lines in test/TestConfig/resources/excludes/latest_exclude_<version>.txt, or an issue comment 'auto exclude test <name>' handled by the autoTestPR.yml workflow.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/autoTestPR.yml#L23-L60",
+          "version": "repo-lines-v1:sha256:17c66163b3c43fd4f78dea775bc94d8d4be192c6c35150e57fb2f0d68bb88c21:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjOWUzMTQ1MjdhZGFmZTdkZjg1NGE4ZDdiNjFhMmVjMzFiODlhNDMxYzQzNjU3YWIxZGFmNjA1OTgxZWJlZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZThiODJlMzgwNWEzYTE4MDAzZjJmZTQ1ZDRmNWRiYjQ3YWZkZThjMmRkZjU1OWNlZDJiNGZkYzRmNDA2MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4MTU3ZDVjNmE5YzRlZWZjNWEyYmZmYzBlYzBhMTE1ODAxMWJiOWNlZGU0ZjhjZjM2NTUyN2FiYTE1OGMyNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5NmVjYmU5YjA3YjM0ODk5MjA1NjA4YjcxYzQ1NDQ5NjMxY2U0MzgwNzQ4YWFkYzRiMDViMDVjY2FlMjc0ZTEifQ"
+        },
+        {
+          "resource": "repo://test/README.md#L70-L100",
+          "version": "repo-lines-v1:sha256:702d58acc1afa636cecc954ed6905eeb85217f479e14ef20f2e9b4e08173b41b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlYjVmNDkwMDA3ZTc1ZDY5ODE5YmY3Y2ZmMGE3NWMxMDdmYjkyYzY1YzYzZmQzN2E3N2U0MWY2YjgzNzdiMTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwYzkwZmE4ODdhYWY2NzA5NGM5YmRlZWNhNTg3NDkzMmRjM2Q0OTBkN2ExMzE5ZjdiODA2M2ZhNmViY2E5MWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzOGY2MjNkNWJkNjkxMzY0MTcxMzMxZTlhYjZjMjA4MDE4YjljZmU2NDM3MWQ1ZDBhMTBjOWVmZTg5ZGVmMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1OTUyNWIwNzdjZTYwMmY0ZjgxYTgxZjUyMDZkYmVjOTJlNTBlNTVjMmRjMmExZWUwMTZmMjdiNWIwZGNmNjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_71ff902d0a534e2bb39b8595994a6f69",
+      "statement": "runtime/tests/CMakeLists.txt adds native test directories, with aixerrmsg only on AIX, unresolved only on Linux, and zos only on z/OS.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/tests/CMakeLists.txt#L1-L61",
+          "version": "repo-lines-v1:sha256:31da09b8c00204cc9f4cc66600365056c506079cfd8112348278b2a4a2bd7490:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0YmM5M2JhOTY1NGNmZjM4NzIzOGQzOTNkM2RkODA4NmIxYjEzZWViMjFiM2IyMGNlNjAxMmZiOTI3YjhiMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ODBjNjIzMTY4ZWE2YzBhNzg5ZDNiZTAwMDg1MmE1NjlkZjUxOThlZWIzNjUwY2Y1YjJhNzVlODYzZjIxNzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_96cda54a526a46f0a08159e246a6f88c",
+      "statement": "runtime/gc_tests contains two native test suites, hooktests and rwlocktests.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_tests/CMakeLists.txt#L1-L24",
+          "version": "repo-lines-v1:sha256:9692219a187c304d1d56d8fe26092b39ab7ba31e193968f467b32c059197d1d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0YmM5M2JhOTY1NGNmZjM4NzIzOGQzOTNkM2RkODA4NmIxYjEzZWViMjFiM2IyMGNlNjAxMmZiOTI3YjhiMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ODFhN2I2OGMzMjNkOGE4OTkwNDVjMjZlMmE5NmMzNGY4ZGJhNmY5NGZhMDRhMGY4OWM4MGFiMjFlNDk5NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7bea60d1d8ad44e1b893f9d98fc710c1",
+      "statement": "The runAqa.yml workflow triggers on pull request comments beginning with 'run aqa'.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/runAqa.yml#L23-L32",
+          "version": "repo-lines-v1:sha256:1ec95af1210ec88e6defe6e07f45871385fbf94e37f070d345abcba1a655b096:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlYTg1MDBhYTdmNTU2N2U3NjNhYmY4MGExMTgwOThiOWZhNzliMGYyNmRkMDZiMjE1OWNkYzg2MmI1MzYyNDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwNjQ5MDYyYmE0YTljODA0YzNjZTVlNDllNjMwY2MzMDg5N2U2ZjhhYzA3ZGE2N2YyN2ViYTgzNDI3MjRlZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4MTU3ZDVjNmE5YzRlZWZjNWEyYmZmYzBlYzBhMTE1ODAxMWJiOWNlZGU0ZjhjZjM2NTUyN2FiYTE1OGMyNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxMDJiZDNkY2RjZTc1MTVhMTkxZGVmMjZjYjcyMDJkNmJlYWQzYmE0YzU5ZjI2NWI0NmU2ZDQ3MjRiMDUwZjAifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

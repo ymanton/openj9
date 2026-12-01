@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:01277da9058e64608ff2911a4f72dd7fe6338c062f1bfd1483108b812bb40fb8",
+  "claims": [
+    {
+      "id": "claim_a0157795a07a4470926d6a6b262fa86c",
+      "statement": "A JITServer client is a JVM started with -XX:+UseJITServer that sends compilation requests to a server JVM where only the JIT is active, and falls back to local compilation if the server is unavailable.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/Overview.md#L30-L56",
+          "version": "repo-lines-v1:sha256:447abe46bde234adbf163644a16a4356ebd63cd74199b8af21378f77ed83823e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1NjNjNTQ3YzNjOGUwOTg0OGZmNTBiOTU5NzI3NDNhMWJhMTU1ZjA4NDc4YmY3YjllYTliNjViNDJiNTg5NzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1NmJkNmRkNTFmZmEzM2E4N2YzZTNlNWVkY2QyY2E4MWQwZDgzZmQ3MDk5NTFjMzczMGFjOWZjYTc2OTI1NDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4YjA2NmEwNDI2M2E3YTBmOTA3OWE2NzEwNzlmYWM5Zjk4ZjRlOGUxNjE4NmUwNDQ1MzQ5OThmNzUyZjBhMzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_eb937e62d80546798087a412d2147e92",
+      "statement": "The jitserver_launcher directory and the compiler's net directory are built only when J9VM_OPT_JITSERVER is enabled.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L616-L618",
+          "version": "repo-lines-v1:sha256:374170d80aff65596234e1dd111bbf46c3c8944c3ceb5ddeda71607aac3331ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWFjMjk1MTQ3YTBiMDZmYTEwNzU3ZjY2MThkOWEwMmFjZjMxZjEzYmNhMjA5NWJmMWEwNDU0ZjRiMTEyZDExNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWNmZGI4NWEyMmY5YWNhNzljMjljNDQ1NTc1ZjgxNDQ1ZGNiOTE2YTkzNzk2ZTg0MjBkYzFlMDIzYmJhMjhiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTYyMDI5YjhhM2FjMjc3ZjNkMWMyZDUxMTRkODY5YTg5YjY1ZDYzZGI1NjczYjhmYzczOTgzYjNmYjQ4OGYwYSJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/CMakeLists.txt#L152-L155",
+          "version": "repo-lines-v1:sha256:3398de50e6b25fcf0b87bf3478257ea59a8404a9e4e3d78ebcb44ef99811a984:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzE1NmQ3MzI3YzEyYWJjMGMzZWU0OTNhYzU4MmVmMjAzMDMzNjI4ODljMjVjMGI3OTM4ZmQ3M2E1NGFjZDkxZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDkwMDZkZGZiYzNhZWFkN2QyZjc5YjkyZmE2ZGI2NzQ0MTk4N2I1M2M2N2UwNzYwZGM3YzZmZjc2ODJiYjlmNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_366e6cdc8f2940daa935603881de4c02",
+      "statement": "JITServer messages are exchanged in request/response pairs, are defined by MessageType in runtime/compiler/net/MessageTypes.hpp, and are guarded by a protocol version built from MAJOR_NUMBER and MINOR_NUMBER in CommunicationStream.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/Messaging.md#L25-L40",
+          "version": "repo-lines-v1:sha256:7d3aa3c892819f098ccd844d73ca2acd46e2aca4bd8f3824643392456b6f0796:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMzNiYjY0ZDViYjk4NzRlYmY5N2NiZDZiYWM2Mjc0OTU2ZGUyNzNmZDE4Y2Y2OTdmZjBlMDcwMjhkOTI2OTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlNDBlMTM2ODA5Y2UzYWJjMDU3ZDE3YTU1MGU5ZGMyOGU4ZDI4MjhmZjkxNjY2NWFhZTZlMDU5MDc1ZDgwNGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyOGVkZjVlODJiMTI2OWY1NGY1ZjRlMjNmZGZlZGUyZTJiOWJiMWZhNjg0NmY3YTdiNmFlMWUyY2JiNWZmMzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkZjk1ZjRhNjVmODM1MDNlYjdmODc4YjZhMWNiZDU0MjBjYTg0YTY1NTM5NTEyZGIwNzRmMGFjODc1MmIxZjgifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/net/CommunicationStream.hpp#L142-L143",
+          "version": "repo-lines-v1:sha256:b3df8d363c39b3debf3409a0ed2f249bef117a51ae34e5dbeb21885d0c909e56:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQ3Y2Q0ODc1MmIwNDI5NzAxYjcxZmI5NjM4Yjg4YTUzYjI3ZjhhOGZkZjhmMDMyY2UxNDJkNjNmYjU4OWFkMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2ZjMWYwZDk1NTgwMmFmNWQwZmVhMzhhYTZmN2NkMjU3NGYzYWY4ZWQzNjI1ZDRiMDU3YzJjZjI2NzkwNzM0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmYyZWUzY2Q3ZDdiOGU4ZjY4YjA0ZjdjZTZhZGM4NTk0M2JiY2FjMzYzODVmN2NhODE4YTJjYjZjZTNhOTM5YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmY5YzFiMWNmOGVjMWM2OGZhOTc3MTE4YjM2NTAyODZhNWRjMWUxNWRmMDIyY2QwOGVmYWM5ZmQ5ZjgwOGJmZSJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/net/CommunicationStream.hpp#L74-L74",
+          "version": "repo-lines-v1:sha256:98852d9693d16af14f6f9db35af70189ca51f6b96b40aaa685dc4867d0b2c9ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTg4NTJkOTY5M2QxNmFmMTRmNmY5ZGIzNWFmNzAxODljYTUxZjZiOTZiNDBhYWE2ODVkYzQ4NjdkMGIyYzlhYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTg4NTJkOTY5M2QxNmFmMTRmNmY5ZGIzNWFmNzAxODljYTUxZjZiOTZiNDBhYWE2ODVkYzQ4NjdkMGIyYzlhYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFjYzVjOTUxYzc2ZTgxZDFmZDJkYTQ1MjJmNzA3NzQ3Njk1YjAzZGQzMTFkMzliMmI1YWQyMmQyYmViMjYwNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmFjYzAwNTU2NjNmNjc4YTNhMmQyY2NkNGZlMGRhZWNhNDg1NTA1M2Q5OTBmOTM0ZjllNDRhYWEzN2QwOTFlNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2c91b4ad623b40b1b6963f678a2ab180",
+      "statement": "The server listener thread TR_Listener polls a TCP socket and creates a ServerStream per connection, which is assigned to a queued compilation entry; ClientStream and ServerStream both derive from CommunicationStream.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/Networking.md#L23-L60",
+          "version": "repo-lines-v1:sha256:8278afd6c5de7c9ae64cd9e6b76f768630b1153dbdc62fc76b8f35b6287d72ad:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxZDA3NDYyOGIwNDg0MmYwMTFjMTA0ZjliNDdkYzNjMzA0ZGUxMWJkYzVlNzAwYTQ3M2JjZTUzZTI4Mjc1MDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwMjY3NjI5MzFhYWQzMjQ1Y2U1N2IxMWUzMzU4MDRiOTMwYzNmNGQ3ZDA0NTYzNGNlYWI5MjVjYjI5NWY4MmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_60d0a61d18424b658e4dbbe9d0fef970",
+      "statement": "The server keeps per-client state in ClientSessionData, indexed by client ID in ClientSessionHT, containing ClassInfo, J9MethodInfo, VMInfo and the server copy of the CHTable.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/ClientSession.md#L23-L73",
+          "version": "repo-lines-v1:sha256:01c64004143c84a8cdd07c852a221bff185ecce7f39857bebb048e8496805fda:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzY2NiY2ZjZDJiM2Y4NGViNmJkOTVhM2RkMDMxZjAwMzJlZDhjM2ZmZmJhMzM4NjUwOTYxM2ZkNWFkZmU3Y2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlYjc5NDIyODIzMWIzZGRiZWE4YmZlM2Q4MjI5OWNlN2I5Yjk3MDhhMjBlNjg4MmMwMzA2ZGRmMWI0M2Q4ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/runtime/JITClientSession.hpp#L188-L188",
+          "version": "repo-lines-v1:sha256:cb15e1daea19c4cba03a65e0e1c212af0b0b9b928cda3dfad82bd7d847904c80:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2IxNWUxZGFlYTE5YzRjYmEwM2E2NWUwZTFjMjEyYWYwYjBiOWI5MjhjZGEzZGZhZDgyYmQ3ZDg0NzkwNGM4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2IxNWUxZGFlYTE5YzRjYmEwM2E2NWUwZTFjMjEyYWYwYjBiOWI5MjhjZGEzZGZhZDgyYmQ3ZDg0NzkwNGM4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzM2ZGNjMmJiZmRhNmY0YWI4ZmE2OWMwYTAxZDY5N2U5NTdiNjU1NGI2ZDM4M2Q2YTlhODNkNjM2MzA2NTNlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjE4YWU3ZWQyMTA3NmEwMmM1MzdlNTEyYTQ1MmUzMDJmZGQwNTVlNTcwYjU3ZTk1NDUxMDkxNWYwNjczOGZiYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ac5734390794a67b44a62822c90925c",
+      "statement": "The JITServer server uses a separate persistent allocator per client so a disconnecting client's caches are freed in bulk, and uses PerClientAllocationRegion and GlobalAllocationRegion RAII objects to select between them.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/Memory.md#L23-L48",
+          "version": "repo-lines-v1:sha256:8b6cf6e7a18156dc6d8da67ac9318b42d85377c37ba11503f67492c29daaf271:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhOGVmM2UwZmUzYTAyMzZkNzY2ZjI1YjgzZDJmYzA2OGFmYWM2NTM0ZTk2NDVmMzgwYzI5NjNjZjI1N2ZkYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkZTA1MmI5ODZmMmJhM2NlNTY5ZDU5MmM5ZjNkODY0MDI5ZTRlNzNlMWY1NjVjMzJkOWM5NDc5MjY3OWFlMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_de3ff154abf4494b8ee58e90034676d1",
+      "statement": "The JITServer AOT cache stores serialization records that let a client-side JITServerAOTDeserializer rewrite SCC offsets in relocation records, so AOT code can be shared among clients with different local shared class caches.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/AOTCache.md#L45-L70",
+          "version": "repo-lines-v1:sha256:4a15bc35c41bda7ac0adb4d5e6278631ef2467de7667d1362e62b0b19fec8fe1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzNzc3OTJiZjIyZTJiMDE2YTljNTZjNWIwOWJhZGE0MThhOWJmYWE4NGIwNTFjODFiZTJhZjczNjM2ZGE2ZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwMjc0NDIyOGI2NjdiOWQ2NjYxYzZjM2ZkNjRiMWFhOWE5N2EyM2E3N2EyYjgxMzAzODIzM2QzZTBlMTc0MTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA1MTI5MGRmYmFmMTBjMzBkM2M1YzliYjUwNjU2NWZkMmMyMjIxYzY3NTEzNzlhMTljMmM2OGZjYTNhNTYzMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlZGY2YTIxYTFjYzg2NjNmMzE1ZTUyMmEwZTJiNTllYTk5YTM3ZDQwYTE3N2MxZjk5M2QxMTViOTBkOTk2OWQifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/runtime/JITServerAOTCache.hpp#L467-L471",
+          "version": "repo-lines-v1:sha256:54cc7d750250143821183a34fa8c6a5d752a77b615b3286ff4935053592165c4:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2I4NjhkOGEwMTllZTlhMDdiZTJlYzk0ZmNlZjQxOTNjYTIyMDA1NzVmNjBiOTM4OWExZDE4MmM3ODEzNmI5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNjZmI1MTVhMGZmZWQwNjg0MzA1YWM4NDVjYzI3NzM3MmNhMjZhZjMxNjI2NjI5M2ZiMDc5NWI4YTQ4NjIwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTU0MmMwMGIzMWJmMWM5ZjJjZjA5M2JkYjQ0NWE1NWRiYjRmOWY5NjA0MzhhZDNjN2M1MzJhZWY5NDNhODIyZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ1NDQyM2Y5MzMwZjU4NTA5OTllNjMzZjQwZTk5NDg5ODNkMTI0MzM5NTczYWNiODliMjgwN2M4MmZhMzJhMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d841a3dba77047f78468ed194cf80bb5",
+      "statement": "TR_J9ServerVM specializes TR_J9VM on the server, and TR_J9SharedCacheServerVM specializes TR_J9ServerVM for AOT compilations.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/Frontend.md#L33-L42",
+          "version": "repo-lines-v1:sha256:adb49ff2af961e5bc195bd5f65091bf7ea16d0fce87ee15365a2c53b3adfe076:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhZWIxZDQxNDdmZWMyOGFhMjdhYjViYzY0ZWE5ZDNmYmJhMDJlZmY5ZjEyZjFmNzczYmM2YTU5ZWM1YzZkZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4ZWIzYjJiNjZiY2JlMTgzYTFjMGUyYzFlNDE1ODg2MjFjZDc3NDI2NmE2NDg5YzE4ZjM1MWVlZWE0OTczM2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwODc5Y2I1MjA0N2JiMDI5ZjgzYWJlZGM3ZTM5ODQyNWQ1MjhiNjQ0ZTZiMjI5ZTkwOWVjMzQ1ZjBjZjRmNDcifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/env/VMJ9Server.hpp#L42-L42",
+          "version": "repo-lines-v1:sha256:5f475aa3a1700e303086884e56a9596154962f38157c40bcc16f27dbdf982fd6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWY0NzVhYTNhMTcwMGUzMDMwODY4ODRlNTZhOTU5NjE1NDk2MmYzODE1N2M0MGJjYzE2ZjI3ZGJkZjk4MmZkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWY0NzVhYTNhMTcwMGUzMDMwODY4ODRlNTZhOTU5NjE1NDk2MmYzODE1N2M0MGJjYzE2ZjI3ZGJkZjk4MmZkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI0YjA0MGZlYjFjM2U4ZTc2YWNkZmY3NzZlMjQzZjA1OGU4NDkzMzE3YjlkMjAwMWE1ZmQ0MWU2YWI4ZDE3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzFjNDE3ZTA0NTk5OWVlYWE3OTJkNzZlNDgxYzczMGZiMjk0NjI4ZmIwMmEyYjY4ZjIwNThhYmVkZGJmMGZkOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_06c34867ee044ef98050e053ff1f8494",
+      "statement": "The server caches each client's persistent CHTable and receives a delta from the client once per compilation, freeing a client's cache after more than 5 minutes without contact.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jitserver/CHTable.md#L67-L100",
+          "version": "repo-lines-v1:sha256:26e5587b24473a1f5a0fd5b62cfb5853dfbda5b0418b0f804199d99df49634ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5OGZiN2JiODM3NWM4ZTMzMTk4ZDgxMTlmMmFiMDNkMDk4ZTYyN2IxZmNmZmYwNDc4NzM0M2Q0YjMxZGM0NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiNDE0ZjgxOWJiYTcwMDY4YjNmZGVjYWMxMGFlYjRiNzY0NmNmZGE2MWZlYjBlZGI1Y2ZjN2NlMmY0MzEyZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmMTExZDQxZDkxOWY2NTcxOTU2YjIwODIzZGM5YTZlODk1Mzk4YjU5NjNhOGIxZDJiNDkyZjg2MDkxYzFiOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVhMWIwZTRjNmU3NDk0YWZjMmQ0NzM5OGQzMzMwNDM3YjJjODk0MTUxZmQ2ODdhYTY4OGFlZDkzNTNmMDg4MjIifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

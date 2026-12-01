@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2eb9902306981211856bacd9093dc54e33df8dd9724e858230e107c2e43618bc",
+  "claims": [
+    {
+      "id": "claim_8e789e11f9e542928d48d8d2e0be324d",
+      "statement": "J9PortLibrary embeds an OMRPortLibrary, and the OMRPORT_FROM_J9PORT macros convert between the two.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/oti/j9port.h#L39-L39",
+          "version": "repo-lines-v1:sha256:3aa544dcef756323723be6a1d92d666109571fb4354ec5fb25d3b5fd0980f932:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2FhNTQ0ZGNlZjc1NjMyMzcyM2JlNmExZDkyZDY2NjEwOTU3MWZiNDM1NGVjNWZiMjVkM2I1ZmQwOTgwZjkzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2FhNTQ0ZGNlZjc1NjMyMzcyM2JlNmExZDkyZDY2NjEwOTU3MWZiNDM1NGVjNWZiMjVkM2I1ZmQwOTgwZjkzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzM1ZmQ3NGU4YTM4ZGQwY2JhOTdhODVkZjEwMzg1NzEyYWUyZGNhZDdiMDJkYWU1YTY4NjAyNDhmN2YzNjI5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM2YTgzYmYzNWM5NjM2OWMxOTI1YzgxOGJlOTJiOTI5YWY5ZTE0YzNhY2Y3ZmViZTdlNjEzMDM3ZGQ5ZjY0NiJ9"
+        },
+        {
+          "resource": "repo://runtime/oti/j9port.h#L62-L66",
+          "version": "repo-lines-v1:sha256:2672efbecbda7357f733557448154288fa6bc1420bd4ef59d9fce71299210ea7:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFhODBjZGNhOTE5ZTEyYTBlZDFjNGY2ZDQ3NDMzNmIzMmQ0MzVhZGEwYzQzMGI0NjBhNjEwNzJiOWU4ZjgxOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWI0YjdlMjA2NGFlZGU5YmFiMDgyMWIxMTE2MDZlYmJjMTc2NGNjNDhlMDIwNDYwMTZjNWEzYWIzYjQwNzk4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDA0MDZjOTMyNzMyZDcwYmFlMjY5ZGUyMWI1ZGYyZGU1MWFhN2ViODgyYjFlYzQzYjljYzM5M2MyYTVhMzQ5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjQ0NmUyNWFjZDRjNGZkZWE2NDhiOTM1OTA1OWFkMTljMjlhMzQxYTg1NWZlN2M5YTU4MjVhZTlkYjY3MTExYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_586932adcc1c4591864115d9ea085c9f",
+      "statement": "The j9prt shared library includes OMR's port library objects (omrport_obj) and resolves its source files by searching a VPATH of platform directories ahead of the common directory.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/port/CMakeLists.txt#L127-L172",
+          "version": "repo-lines-v1:sha256:edf6f0b3216a8f7f302d0859e4336f73671f5b61513469797738290d4fe95632:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1YTVjMjQzNzVkMjFkMzU5YmY4NzNhNTE1NmRhMDZlNjU1YmY4NDI5MDdhYWFjMmZkNzk3MmI2MzY4NDE2YzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1Yzk1ODQzY2IwNGIzNjgxNDMzOTJmYWMwN2JiODIxZGUyOGQzN2ZhMWQ4ZjZlODY4ZjI1MzcxYzAyZWQ0NTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViNGYwZjFjYTE5NzljN2RlNWU0M2Q0Y2JhMzhjNDE1MmJhOGIwZmViMTk4N2RmOGJiNzg1NmMwNDRhMjAzNTIifQ"
+        },
+        {
+          "resource": "repo://runtime/port/CMakeLists.txt#L33-L38",
+          "version": "repo-lines-v1:sha256:03192bdf93e02411dcfecd23e03a3d1e6490a1b860068e01526b7d8729659ec8:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2VmOTUyZjIwYjNmZDQ1YWM5YWFiMWM5Zjk1YzczMDI5M2UxYjEwNWYwMmEzZTM2NWYwNjc5OTg1Zjg1ZDhlOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWE0YmM0NTkwZGEyM2MzMTRkZGU4MGY4ZDk4ZjA3OTUzNGRkNTU1OGM0YTBlYjVlZWYyZDU0YzRkNzhlYzNjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_efbf6145587149c3bbf9e3d88d3c5f18",
+      "statement": "On Linux the port VPATH is architecture-specific directory, then linux, then sysvipc and unix, then common; non-Linux platforms substitute win32, aix or zos390 for the OS directory.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/port/CMakeLists.txt#L127-L172",
+          "version": "repo-lines-v1:sha256:edf6f0b3216a8f7f302d0859e4336f73671f5b61513469797738290d4fe95632:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1YTVjMjQzNzVkMjFkMzU5YmY4NzNhNTE1NmRhMDZlNjU1YmY4NDI5MDdhYWFjMmZkNzk3MmI2MzY4NDE2YzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1Yzk1ODQzY2IwNGIzNjgxNDMzOTJmYWMwN2JiODIxZGUyOGQzN2ZhMWQ4ZjZlODY4ZjI1MzcxYzAyZWQ0NTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViNGYwZjFjYTE5NzljN2RlNWU0M2Q0Y2JhMzhjNDE1MmJhOGIwZmViMTk4N2RmOGJiNzg1NmMwNDRhMjAzNTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef87b12b73724015827ef2b23231156c",
+      "statement": "The j9thr shared library is built from OMR's thread library objects (j9thr_obj), and j9thread.h maps j9thread_* names onto omrthread_* equivalents.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/oti/j9thread.h#L27-L40",
+          "version": "repo-lines-v1:sha256:07e9cc2ae1c2af02bef26633dbdc63a5f452dbd7eedf84bdd7438f4be09e67de:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4NzFmMTdlZGUyMTJkZDFhM2QwNWJkNmVhZTlmYTA5NWU4OGVjMWQyNjdlNWExYmM2YjE0YjQ4NWRhNjVlNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMTljNzcxOGRhNTcyZmRmYWI4Y2I3MWFiMWVmZTVjZGNjNmEyYWIyNDdiNmRhNTQ4NWY0ZTUxMmU5ZmZiNWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkMTE5NzdlNWM3NWZiZDJjMjc4NmFjNDZlNDhlNGI0NjRhYzM4ZDI3ZGU1NWEwMmExMmM5MzJhYTZjMzZkOTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYxMDQ5YjBjOThlYjgyODljYjFjOWFlOTA3MWYwZTJlODBjNWFhMDQ0YmYxMDNiYjAyNjczOTMwMTI3MWMxMDEifQ"
+        },
+        {
+          "resource": "repo://runtime/thread/CMakeLists.txt#L23-L45",
+          "version": "repo-lines-v1:sha256:04b20cadcf5d8e9a157b503563922143d17679b74aae09b66918480911e69bcf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlNGY0ZGIwOGFlYWQ4MDQ0ZTcwYzQ4OGYyNTI3MjYzZGQ4OTRiZjlmMjJkNTQzM2Q5MTU0MjUyODEwZGE0MjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwYjkxZGY5YzQwNDlmNWE4YTk2ZGUyZDA5YjQ4ZTc0ZDk0NzJiMjE1MTE3NGU5NGE1YjRiZmQwNWQ4MzdmZjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ae05f85601b5470aa4c388f1bdbc3640",
+      "statement": "libjsig interposes signal and sigaction-family functions, keeps a lock-protected handler table, and loads the real implementation lazily from libomrsig.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jsigWrapper/CMakeLists.txt#L23-L60",
+          "version": "repo-lines-v1:sha256:ba6711cf90ac803f3d618cb88616cc4fb70b5f3b73c3b016cee1e5f8cc9b8c06:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3MTc4YWNiM2JlYmE0ZTdmYzJjZDg0ZjliYzU3NDI2ZThkZTMxY2M3MDNhNDQwMjczNDQ1NDU5MjRkOWMxZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmYWMxOGEzYjU0OTg2OTA0YzI3NzhhNDBjZjVkZWM0ZmViYzU2MmNlNWRhOThlNTY3MmMxZWM2NzY5YWI2MTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3NTFhYWI4YWUxNzFmNjRhOGRmOTczYzRjZDg0Yjg4MmE3M2JmNWZmMTA4NWY0ZGNiM2Q1ZjQ5YmU3OWY4YWUifQ"
+        },
+        {
+          "resource": "repo://runtime/jsigWrapper/jsig.c#L30-L60",
+          "version": "repo-lines-v1:sha256:5d9151f130e0ee42668ee4512875a08519d49384afd8c08626ecd2126a8d80ad:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0NDlkNmQzOWUwYzkyZjVjZjMxZGY3YzZmNTIwMjczMWZkYTM0MWFjM2Y0ZWZjOWYyMWQ5YWI5ZGJhZDBhYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwNmIyMGFhYmUzMDFiMTAxNTZlMjIzZTkzNGNjNDMzZGNmZjNjOGM3MTY4ZjgxZWNiOGExNzFmZjEwNzE2MzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyNTk2OWJmNzkwOGYxNDBkODQzNDBmNzBkYmQyNTI3Njg3MzU3NzY3ZWRlNTZhY2VjODc0MGViNTljOGViYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3446508f1a9a43b9b6181330bbaf63ac",
+      "statement": "runtime/omrsigcompat is only a UMA module placeholder; the omrsig library itself comes from OMR, and is built when J9VM_PORT_OMRSIG_SUPPORT is set.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/omrsigcompat/module.xml#L22-L35",
+          "version": "repo-lines-v1:sha256:5569c6fd21047b1d897ed03fcf9dfaf29205388cf6ce9e73a5fe958e7984864d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NmE5MjYxNjNmYjI5MjZjNTQ3MDY4YTNlNTQzYjNlYmRhN2RiMjM0YjM1NjA3MGUyZWJhY2YxYjY2ODQwNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxOTA3YmJiNGQ5YTAyM2Q0NDc3MDVjOGVlZGNlZGI2YWE3ZWEyNTQ1MDAwNTI5ZWZlODZjMjhlYWE5MmY3Y2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyNzU1OTYwYmU2MDYzMDg1MzQzMmM4MGRlZGZlZmVmYzdhZjdhYmQ0MGQ0ZjhjMjk0NGI3ZGMxNTA3YjJjOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_59534ad8eee847c4b5acb567676ae88b",
+      "statement": "j9utilcore and j9zip are static libraries, j9zip links j9zlib, and j9zlib is a bundled zlib built as a shared library.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/util_core/CMakeLists.txt#L28-L38",
+          "version": "repo-lines-v1:sha256:56e7894fd6904fc57e9fc2df6cfa4e3913209019446d00e5a29b907cbc18fd21:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMmI3MmJmMzg4NGFjYWFkZGIzMGYyNzE3YzFmYTc5Mzg1YWJkYmQ3MTZlZjg5YmM2YzkyNDAwNjAxODg1ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlNjk1NzE4NjhlMGExNzQyMDQxNmYxNWVhOTc0MDFmODU3NzU5Y2VkMWZiODUxNTc3MTY5OWIwYzdiYTE4YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://runtime/zip/CMakeLists.txt#L24-L35",
+          "version": "repo-lines-v1:sha256:53df5cd67bdd1f881a46e9d86672924bd7458d32e9e882bb5dcaf7a5ed49ff21:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxNWIxNzhhYjU0ZGE0ZGNmOTZjMjQ1NmE5MjI2NzZhY2IxYjFkNmMwNTlhMTllNTc2YjQ1MTA2MmVmMmU5MGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4MGU4MmExYTI5OGUxMjkxNTk5ZmVmMWEwM2U0NDJkNTg4NjcyZGYxNzhmZDA5NGFlNjI2YjAzN2YwMmY2YTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://runtime/zlib/CMakeLists.txt#L23-L45",
+          "version": "repo-lines-v1:sha256:ac00a479722020c322617dd3fc39fd52282ae583584274f439604aa74b806027:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNjFlNDU2MjhlZjlkN2JjZDhkYjEwNjQ2YTIzZmEwMmY3OGI3YTk3MjdkNzUxMDA5NTRhMzIwOTczY2ZhYzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1NmQ4OTc2MmU2MjNlMDdkZWE1MzAwYTI5MzRhZTM4MWE5OTNhNDZkODBkYzM5OWY4Y2FhYjcwMzExOWQ3NmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4MGFlY2JkNmZjYzY1YzI3NjVkYzVhZmRlZmM4OTdjZmYyOWMzMTFmMDJlOTZkNmQxNjBiMmFlYjdmMGVmYWEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

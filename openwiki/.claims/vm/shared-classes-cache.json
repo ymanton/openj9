@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:c7780b7ac108900fd87800983a1f07b6e7f011014e1096e8183acb7add1539d9",
+  "claims": [
+    {
+      "id": "claim_66fd8cc235ac4b5bbcfb2ea4fcdab3d5",
+      "statement": "At DLL_LOAD_TABLE_FINALIZED the shared classes DLL sets FORCE_UNLOAD on itself if -Xshareclasses includes the 'none' option.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared/shrclssup.c#L402-L424",
+          "version": "repo-lines-v1:sha256:c6805842d172bdb15c2c64c8ede52f4d177dcfb1d3ce6b5a245afc5e327f9cd8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0MGNjMmM3NTI2YzEyNjUxZGZlZjUyZjhkOWJkMTRhMDdmZjlkNDEwZDEwYTdmMTMzMWRkODJjOWVmZmQ3N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwZjRmYWJlMzBmOWQzMzIyY2Q2YjIxZDY4OGQ5MGRkOTBmMzg0NThmMTM5ZDc3M2YwMTJiMjFlZDQ4ZTRiYWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjMmY1N2M0OGI5NjY0ZmU4MjNhNDhkNWJiOTMyZmRlMGVhODk0NzVlNmEyMjAxOGI0YmMzNDViZDM4YTRiZDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_477d8485cfdd458d82e534b3d29e29c7",
+      "statement": "At JIT_INITIALIZED the shared classes DLL calls j9shr_init and, on success, flags the system class loader with J9CLASSLOADER_SHARED_CLASSES_ENABLED.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared/shrclssup.c#L432-L472",
+          "version": "repo-lines-v1:sha256:311e123e96aa03cd9d683cef40847a3f37b55da4292773c8650236f67dfee188:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzMTc2YjZiZDk3ZDdhZmU0OTkxNzdiZjY2YWU0YmY3ZTNkYThhY2M2Mjc1YTE4NDAwMjg2YmVjMzc5MmQ0YmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzOTVkZTMyZDYzZGEzYjdkY2YyYTcxOWMxMzNhYWYxZTIzMzI3MDNlZTFkYTNkMjkwZTU2ZTUzNDc4NjJlNGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg0Y2UzZDY0N2VjZGM1M2M5ZTUxYjZmZjAxOTEwYzY4OTI2YWEyYjNlMGMyM2NkYTg4Nzg2NmQyZTkwNjU4OGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_24629b68af29401c963c841c63099564",
+      "statement": "At ALL_LIBRARIES_LOADED the shared classes DLL initializes the zip library when the cache is enabled.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared/shrclssup.c#L474-L483",
+          "version": "repo-lines-v1:sha256:ace4be7db664f5ec455548f41b017e8bff6a72016a8742f0e55f80e6df1d4ac8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5MzQ1ZDNhZWMwMzI5NjI2OWZlMmE5ZjdlOWYxMWNiMzE2MGM3N2JlOTEwNWU2ZmE1ODA2Y2E0ZmNkOGEwMDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAxYzY5ZThiN2M5MGQ5OThiMWUwODcyNDljOGZjYWIyMjhkOWYzNGI0ZWZlNWE5NjM3ZWJmYTA2Yjg4ZDFmNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyYjY5Njg5ZDA1OGU5MDNlOTg1NzYwMGUxN2UwODE3NWFiNTU5ODM2OTA0YzY2MGI4NWM0Mjc0YTMzOWEyYTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e635492c54ad43cea588227647a0b160",
+      "statement": "The shared classes DLL calls j9shr_guaranteed_exit at LIBRARIES_ONUNLOAD and JVM_EXIT_STAGE and j9shr_shutdown at HEAP_STRUCTURES_FREED.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared/shrclssup.c#L493-L501",
+          "version": "repo-lines-v1:sha256:be198fe8c7521e3a620e3bc1a7ef20a1f284cc9e74bbc649385f451eccdd4703:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODgzZDhiNDdkMjZkZjgxYjNjOTc1ZjAyNDJjYWY2Y2UyNzVmODVjYTlkYTMyMjlmOGFlNzUyZDIyN2VhZjVlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlZmM0OTQxOGQyNmRjZjEyOWIyMmE2YWEyMTEwOGNlZWMzNzY3N2EzMmQwOGU5ZDVmZWUzNWRkYTY2YmI5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDFjNjllOGI3YzkwZDk5OGIxZTA4NzI0OWM4ZmNhYjIyOGQ5ZjM0YjRlZmU1YTk2MzdlYmZhMDZiODhkMWY2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTk4NDYwY2E2MDk3YTBlZTVmNjMyYmE2OTYxMjg5ZTE4Zjc0MjAwYjJjNTkyY2ZhZjc0OTA1ZjI3ZjhmOTA5ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_506a92e7d09f4b83a88bd340a157f64b",
+      "statement": "The default cache type is persistent on every platform except z/OS and z/TPF.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared_common/shrinit.cpp#L4466-L4475",
+          "version": "repo-lines-v1:sha256:0a85334879ffe580a6f0ac00f12d9773717d56cb1607151da6328fd766f3c21e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwMzk2MzU0NjMyMWNiYzI2ZDQ2ZTVhMDgyMGE4MzYzYmZiNzlhOWU2NjBjZjNiMjAwMTFmZjliNDZhYTcxZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2ZGRlMGJjMDA0NTMwN2NlNDQxOWNkNTg2NjZkYWU4ZGNmOWRkNzg5MDNkM2RhMWU4MDM2YjE4NDkzNzBjMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliNjQzNDg2YzEyMjQ0ZjdmOGVjZmIxZjc1OWIxMzg0YmY3ZmJiMTVjN2ZjNzEyZTY4NzVmYjM2MWZjNWIxZWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4667b6e28c4146de9d79432d27d2e9ad",
+      "statement": "SH_OSCache::newInstance creates SH_OSCachemmap for persistent caches and SH_OSCachesysv for non-persistent caches, and does nothing for snapshot type.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared_common/OSCache.cpp#L534-L545",
+          "version": "repo-lines-v1:sha256:4665453ca4a841259ac65ba614bddb5068b7c0303a244d9999f7fd76a245c44a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkM2M5NDc0MDMyZGI4ODcwOGZiYjEyOGJmMWVjNjBlYWFlNTRkNjZkOGEwMGM0Yzc2NDZkYTNhNzkxMzc1NTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2RhODJkYTYwNjIzOGUwNWU2MjM5OTU2OWM1ZWUwMzk5MzQxOTY0OGFlNWQ0M2EyYmY4Y2Q2MzQ3ZjgyNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU5ODNhNjI5NjgwMTZjMDNkOTkwOGQ3YTExNmU2Y2ZjYjA5Mjg0YzBhMGI4MjYyZTgwMmFhYmFiNTQzZjBjM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhZjdlNjE3MDBhMmU0NTc5NWZhODdiNzcyNTQ5ZGRmZTViNWM4YzU4Zjg3ODc4YjkwZDJkYWRkZDBhZTdjNjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2285dada96cc4a9db6a3b46f6baeae60",
+      "statement": "SH_CacheMap sets up a timestamp manager plus classpath, scope, ROM class, compiled method, byte data and attached data managers, and SH_Managers holds up to NUM_MANAGERS (6) managers.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared_common/CacheMap.cpp#L304-L316",
+          "version": "repo-lines-v1:sha256:80b59c3858d197f493d73c64ffb008bd1f214de7263d9e5e910eac0a3acd1b4d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMTVkODIwMTQ5NWZiNzQyYmQxNTg0Njk4OWIzOWZiYmNjYmVmMmNmYTUxMDhjNTY1MmUzYTFmNjNlNWQ2YzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NTM0MWYzODg1MjM2OWMxZDgwMGRlZTlmZjJkNGY3NzVmNDNhM2Y1MzI3MzRkYjhkYWZkYjdlZWJkMTIzOTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2ZjlhOTUzYTA0ZmNiOGI0NDM4OGQ4MDc1ZWZhNDYxMzlkODhlMzA1ZmYwYzA3MjhlZjcwMDZmNDZlZWI2YzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1ZjRlMTA4NzM3YzUxZGFhOWQ5MzY2Mjg4NWMwZDcwNWM1YWEwNmIzNWJhYmJlMTEzZTJhNWQwNTdmOWE5YjAifQ"
+        },
+        {
+          "resource": "repo://runtime/shared_common/Managers.hpp#L35-L35",
+          "version": "repo-lines-v1:sha256:51c32e4339b169606bb485e83423150da4d4cb2bdd30ff27924ae66534315cea:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTFjMzJlNDMzOWIxNjk2MDZiYjQ4NWU4MzQyMzE1MGRhNGQ0Y2IyYmRkMzBmZjI3OTI0YWU2NjUzNDMxNWNlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTFjMzJlNDMzOWIxNjk2MDZiYjQ4NWU4MzQyMzE1MGRhNGQ0Y2IyYmRkMzBmZjI3OTI0YWU2NjUzNDMxNWNlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzk4MjZkMGI3Mjg5YmZiYTU2ZjcxMWM5OWE4MDJhYzRkZWQ3NTYzZGY0MmIwNDhhYTExNjkzMjNiNTAyNGU3NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2YxMjExNTAwNzUyZmVkNTRlYzY4YTA5ZTM4ZGU1OTViYWRkZTZkOWE0NjJhYjY5NzM4NGI4ZmRjNWRhYTlhNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7af36883d4b547d7bcfc6c3058ca9e71",
+      "statement": "Cache record types are TYPE_UNINITIALIZED (0) through TYPE_PREREQ_CACHE (12), with MAX_DATA_TYPES equal to 12.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/oti/shcdatatypes.h#L59-L74",
+          "version": "repo-lines-v1:sha256:b93089eaa6ac6a6980f0ab72870cb1ce5450437f2e077f31f00bac697aefbd84:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3Y2E3YWU3Nzc3Y2UwZTQ1MmM3MmMzNmI1N2U0ZTNkNTYxMWMyZGQ0ZjBhOTE0N2UyMjNiMzM1ZjEyMjBlYjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhZTgzZGZhNmMxMzZhZjE0YjQwMzU1MzY5NzUzYjVkNTUxZTk2ZDMzZjgxYjU5YTljN2I3M2EyNTlmZTA0N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlNTdiYzZhZGJhMzgyMzkxYzlmMmUzYzBmNjU4YWI5NzIzNTk5NDdjMTQ4OGM0NTRiYmU3ZGQ2Nzk0MDI3NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1Mjk4MTExMWYxNDk5NDkyOTc2YzkzM2E4Y2NlNTRkYTJiMDNmN2QxMmI0MWNhZGQ0ZWU4MWM4MjJhNmZmM2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0d12b1327e4491791f9da705f19284c",
+      "statement": "SH_CompositeCacheImpl allocates memory backwards from the end of the cache, except segment memory, which it allocates from the start.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared_common/CompositeCacheImpl.hpp#L63-L72",
+          "version": "repo-lines-v1:sha256:50904c1d8c8fe4497f33930c6256b5718bc8c2377d9c6798d5ad08587faf8b23:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyNDZmM2YzYWU1OWVmMmM2YmM5NTBkNDFiN2EyOTgwZjEyY2I1NDMwZmFjNDNlNjhlZjZhNzU3OGViZDE0NzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlODAwOGQwZWM2MGZjMDlhZjEyZDRhYTIzYzExMzhjZmU2YzA1MjMyMjEwNDlkMDc3MTE5NjE2OTg1OGUzZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmMWU2MGY1MDZmNTY0MTI4ZGYyYjFjNmE0NGI3OTcxNDFiNzU0ZjIyOGE4MzRhOWRiM2EzYzhkNDgyZTIzOTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_513d7ff01e0641358aa9ae733650c356",
+      "statement": "The shared classes implementation is built as the static library j9shrcommon, and the j9shr shared library contains only shrclssup.c and links j9shrcommon.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/shared/CMakeLists.txt#L22-L34",
+          "version": "repo-lines-v1:sha256:c0e59e8fa15cbfa440ece88eec61de5d6dbbf27121976071ef63ad889f381ddc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMDRmN2MxYjVhZmRhNzJjNmEyMzIxZTUyZTQxY2I5NjY3MmYxNWRjZTM1ODVkNTkzOTBhZWE5YzkwNzA5ZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiZmY0MmQ2Nzg4MGE1NTNmN2NhNjE0MDY4ZTM1ZWQ4NDc4MDZlNTljZDJhNzU0N2U2NjJjOTBhM2NmZGY4NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxNzkwYWMwNjBjYjBjYmUxMzYyOGRhZGU1ODI1ZWNjYzMxNTM2N2I2OWE2NzNhNDVmZWYyZWZhZmJjNzFkNTEifQ"
+        },
+        {
+          "resource": "repo://runtime/shared_common/CMakeLists.txt#L22-L58",
+          "version": "repo-lines-v1:sha256:deb0f5c4de5fed4d8ff671ed0ee109f7f53746af436467c5635a04a31cb2380b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjMWFjZjViNGIyYTdjMmY4ZjM4MTljNTkxOGZkODZjY2E5ODQxOWIyMjQzOGViNWI2Y2M0YWU3ZGI4ZmJiNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiZmY0MmQ2Nzg4MGE1NTNmN2NhNjE0MDY4ZTM1ZWQ4NDc4MDZlNTljZDJhNzU0N2U2NjJjOTBhM2NmZGY4NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxMzQ2MDkxOTRiNjg5NTY4ZjBmYTRkZTdkZTA5Yjk3MjViY2JhMTQzNjJjNDBmMWNkMjY3Y2I3NjMxMTQ0NzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f966550c14ca4662b29c5b6407e0f697",
+      "statement": "SCC offsets of ROM class data are relative to the ROM class section, other offsets are relative to the metadata section, relocation offsets are shifted left one bit with the low bit selecting the section, and the JIT accesses the SCC through TR_J9SharedCache.",
+      "evidence": [
+        {
+          "resource": "repo://doc/features/SharedClassesCache.md#L25-L55",
+          "version": "repo-lines-v1:sha256:169d13b7e3bc769636e3c477c1a91b66408c7c13024b2efbc76e3afd1f210151:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2NGEwOTdmNTlmZjQ3MzQ0OTRlY2I3NmY5YjczMzdiOGYxNDBhZjMxMmI2Yjc2YjFiNmFmODI2ZTk2ZGM1ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5OTliMzA2MTRiZDVkZDVjZWYwZGY0M2RmN2Q0ODEwZGI5M2QwM2FlOTY2MDM2ZTRkMmFjZjkzNjQ3ZGQ5NTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxOTBmOTEzNGMyNGM3OWQzZThlN2FhZjQ3OGM4NzFkM2VmOTNlYTY5ODk4MDk4NTZlNWE1Y2U5MmIyNTk3ZTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3213f4d69633431da48fc7c6c54f3434",
+      "statement": "Module openj9.sharedclasses exports com.ibm.oti.shared and provides SharedClassProvider via SharedClassProviderImpl.",
+      "evidence": [
+        {
+          "resource": "repo://jcl/src/openj9.sharedclasses/share/classes/module-info.java#L29-L31",
+          "version": "repo-lines-v1:sha256:46177fa07eaf0ae11e23995cf9523f6f9b8f4473e0fdbcbdf8a132da687b1fd5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGYxMzI3ZTM4MzBkNTkxMzg2OTUzMzMyNWY0MTNkMTFhNzNhMDZkZDI4NzBhOTczNTYxYjY5MjZjYmJmYWJiYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNjOTgxNGMxYzdmZDUxMDVhMWE3MTU4NzVmOTQwOWZhYmFhOWMyOTljNTVkMWIyMGY3MWM2MjkxNTFiMThhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTIwYzBkMGI1YzYzZGEyYTY3MjUzZWI4ODljNWM3ZmY1MGRkNjY5YjhhZDBjMWQ5ZDVkZmJlZTE2MDkzOTNmZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

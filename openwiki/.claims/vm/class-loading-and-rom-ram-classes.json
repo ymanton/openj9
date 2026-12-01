@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0e76dea5e1634e81855f9ee3269fd0b876426c0f3d4b83b7088eb1817c206645",
+  "claims": [
+    {
+      "id": "claim_1b67b776050e4ca3a64db36bd6b65b59",
+      "statement": "internalDefineClass is the common entry for defining a class from bytes; it calls internalLoadROMClass, which uses the shared cache where possible and otherwise builds the ROM class via callDynamicLoader and createROMClassFromClassFile.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/bcutil/defineclass.c#L121-L135",
+          "version": "repo-lines-v1:sha256:efb91f4b028fa60c7e315e8a642b35fa2cb1e6401f6d1608df332176d7999162:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxOWI0MjY0M2I2MWY1MzY5MWFkZjVlYWY0ZGEwNjk4YTMzOWQxNGQwODJlOTk3MWMyYmQ1MDMzZjIwOWEyNTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiOWEyZTgwNzFlYjliZDQxMDYwNDhlOTVhOWI1NThlYzBhNDc0YjdlYzNjZWZmZDQzNzI2OWI0OTZjNzk5MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiZWVhNDY4MjBiZjhjNDUwZDY5NTc2M2U1ZjU0MTljNmRhZDM0YjNlZDljMTEyMDA0MTJmYTQ1YjY3NWQ5MTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzNDk4MDUyZTJjZjM5ZDdjNzBkMWZlMjdjODM0YjAxODdiNTc4ZGI5MzBiMzUxMGVjMzVhMDFjOTkyZTUzYWEifQ"
+        },
+        {
+          "resource": "repo://runtime/bcutil/defineclass.c#L470-L470",
+          "version": "repo-lines-v1:sha256:896ecef6403e910f1677a035c13c7f9eab5230b3cd8f770230ab2953bd5d3ae4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODk2ZWNlZjY0MDNlOTEwZjE2NzdhMDM1YzEzYzdmOWVhYjUyMzBiM2NkOGY3NzAyMzBhYjI5NTNiZDVkM2FlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODk2ZWNlZjY0MDNlOTEwZjE2NzdhMDM1YzEzYzdmOWVhYjUyMzBiM2NkOGY3NzAyMzBhYjI5NTNiZDVkM2FlNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzFiYTEwMGE5ODZhMGVjMDY3NjMyNzVjNDBhOTAwOTFkZDRkMDZlMzAzMmM5MDAwYTlkNGZiYjc0OWRlZGFkOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTgzZjBmNTMwMTA3ZDE5OWQ1N2E2OTQyNjU5Njk5ZjY4NTUzMWMzNzYwZjZjMmNkMGQwNWI5Mzc3MDNiMjM0NSJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/defineclass.c#L829-L829",
+          "version": "repo-lines-v1:sha256:dea8ce6904726933b4a712f7595da579cb098272b3912f7181e02b2c9ba52495:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGVhOGNlNjkwNDcyNjkzM2I0YTcxMmY3NTk1ZGE1NzljYjA5ODI3MmIzOTEyZjcxODFlMDJiMmM5YmE1MjQ5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGVhOGNlNjkwNDcyNjkzM2I0YTcxMmY3NTk1ZGE1NzljYjA5ODI3MmIzOTEyZjcxODFlMDJiMmM5YmE1MjQ5NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDg5NzNkYzA0ZGVjYzlhMmM3NmY3N2RhNzg0ZjQzYmYxZWYxOGE0Zjc3YzIyMGQzMmRkMTdkNWFjZGRkZjU4ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjQyYjQ5NGYyMDU3N2ExOTIyZjc2YjRmNGQxNWMzNWIxOWY0ODhjMjZlM2YzZDk3ZDYxM2RjZjRmNDI2N2FlYiJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/defineclass.c#L981-L981",
+          "version": "repo-lines-v1:sha256:6243fe8d669932aa9c8b4ef356ca1079811420e4ffbb1c1fdb308eafbe13d788:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI0M2ZlOGQ2Njk5MzJhYTljOGI0ZWYzNTZjYTEwNzk4MTE0MjBlNGZmYmIxYzFmZGIzMDhlYWZiZTEzZDc4OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI0M2ZlOGQ2Njk5MzJhYTljOGI0ZWYzNTZjYTEwNzk4MTE0MjBlNGZmYmIxYzFmZGIzMDhlYWZiZTEzZDc4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTJjYmUwZjc0Mjc3MGUzNGY3Njk1NTAwYzYwZGY1NGMwZmIwZGFhM2MyMTc4MTczOTAxYTIxODIxMzAwMzA0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2ViZDk5ODE4MmNmZjc0OGVjZmI3MWNkZjZmYjdhNTc3MGVmMmQzNGRhMDMwNDU4MDg2NzgwZGY2ZTNjMjA2MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f284c7b6e5c540ba8ab381aacc59bf19",
+      "statement": "Concurrent loads of the same class are arbitrated with a contended load table so only one thread defines a class while others wait.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/classsupport.cpp#L1131-L1131",
+          "version": "repo-lines-v1:sha256:6d8844e329f9d0214dcbfd84e54e52e602e7eb63c0349dee59df440d7b86913a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ4ODQ0ZTMyOWY5ZDAyMTRkY2JmZDg0ZTU0ZTUyZTYwMmU3ZWI2M2MwMzQ5ZGVlNTlkZjQ0MGQ3Yjg2OTEzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ4ODQ0ZTMyOWY5ZDAyMTRkY2JmZDg0ZTU0ZTUyZTYwMmU3ZWI2M2MwMzQ5ZGVlNTlkZjQ0MGQ3Yjg2OTEzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2VkNDM5NjZkYzBiYTc1ZTY0ZjBkYWRlZGNlYjEwYmU1MjE4MTQ3Yjg5MGUwMzkyN2RhNWU1Y2JhNDE2Zjg3ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjI2ODk0YjYzY2EwYjFlYzU3OGExZDNjNGU2NGZjYzE0ODk5Mjc4NTU5NDYyMmE3OTI4N2NkM2RkYTAzNTAwOCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/classsupport.cpp#L1577-L1723",
+          "version": "repo-lines-v1:sha256:3c5e9699c245de949595a2c8ea37d193e1f4f871787517c9ecc17a6d8e3154b1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQ3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIzMTE2MGU0OWYyN2M4ZjNlMDRiMjQwYmRkNGQ5MzZlMzFjYTgwMDU3ZGU3OTA0Y2RkMzZkOGY0MWZiMzI5ZjAxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1OTI0NWZmN2MyMzY2OWFhZGRmNjExYWM0YzY4MDM0MWIxMWRkYmIyMGUzNDk1ZjdiMGEyZGZhYmViZmRiYzZmIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmNzUwZTlhNmFjZjJhNDY2NTk2YmQ4MTNjOTkxNWJjMzQ4NDkzZjg2NDMzMTVjOTQ5MTI1MjcxYTg2M2Q2MjkzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI3MjU3MTM2MzRmMmU2NDU3MjJlYTU4OWU2ODNiNzJlNDZkZGZlMTNhMTI5MGMxOThlMDVkZmEwZDI2ZDk5MTZjIn0"
+        },
+        {
+          "resource": "repo://runtime/vm/classsupport.cpp#L949-L949",
+          "version": "repo-lines-v1:sha256:582af0714c39cca27eb6b214201874f7b23d2a8e8560887a2744df948f0dd51e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgyYWYwNzE0YzM5Y2NhMjdlYjZiMjE0MjAxODc0ZjdiMjNkMmE4ZTg1NjA4ODdhMjc0NGRmOTQ4ZjBkZDUxZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgyYWYwNzE0YzM5Y2NhMjdlYjZiMjE0MjAxODc0ZjdiMjNkMmE4ZTg1NjA4ODdhMjc0NGRmOTQ4ZjBkZDUxZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzcxNmZmNjk0M2VmZWIzODVhZDViYTI3ODA4NmY4NTg3ZmY5YjJjNDhjYTU4YTcxYThmMGM3MDFlOWI3MTJhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDQ5MDFjYmVmYTc2Mzk1NWI3MzBiNDNiMDc1ZTlhMDljNThmODYwZDhkNWFkNDI5ZjAxNDQ5NDNkZjMwZTFlZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_590c5eec3e4e425a8fc521ff5527d3cd",
+      "statement": "The bootstrap class search in dynload.c looks in modules, the bootstrap class path, patch paths and class path entries, and reads classes from the jimage through the libjimage wrapper in jimageintf.c.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/bcutil/dynload.c#L207-L337",
+          "version": "repo-lines-v1:sha256:4133e5bc4c0eadfd6f1785599990323c20bb1d7c53b594dd8f666368e359c6e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI5ZWRjZGZkYTA2NGY1YjY2ZDg1Y2M2MTVkYzgxOWFhYjgxZmU3NzEwYTc4YzMzMjJkZTZhYmVlM2E2YTIyM2U3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI4ZmY0NjQwYzllZThiOWNlYzU3YWVjYmJhM2Y4NWVhZjM5OTFmMGZmY2Q5ODdhMTU0ZjYxNTJlM2JlZmU2YWNjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmNDNiMjdmOTMxOTE1NjNiNGQ3ODBjZDc3MDEyNWUxYjY3NDc1Nzk1NDUyZDdjMWVhZmJiYjA5MGRjOGU5ZGUzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJjOGQxMWQxOTk2YWJhNmRkN2E4NmE4NTM3Nzg1NGQzNDEwZWFmMjU3MzkxNTQ2OTk1OWE2OTg2N2FhOGNhNDc3In0"
+        },
+        {
+          "resource": "repo://runtime/bcutil/dynload.c#L636-L636",
+          "version": "repo-lines-v1:sha256:581e855cd5f16a0299a0bcf6fc54ced510f36e9756fe044c39ce85b27361c093:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgxZTg1NWNkNWYxNmEwMjk5YTBiY2Y2ZmM1NGNlZDUxMGYzNmU5NzU2ZmUwNDRjMzljZTg1YjI3MzYxYzA5MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgxZTg1NWNkNWYxNmEwMjk5YTBiY2Y2ZmM1NGNlZDUxMGYzNmU5NzU2ZmUwNDRjMzljZTg1YjI3MzYxYzA5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWI4M2M4MTE4NDA2MTQ5MTY2Nzg5ZTY3ZjU5ZjkwN2NlNDAzNDAyNjBlMGUxNmIxMWI3MGNmYjdkZWFjMjU1ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGY0Y2NmM2IwMzAxOTU1NTlhYmY2MzQ5M2RkZTQ1MDcxNWQxMmRiNTI3YWFmYzEzOGE4MjM3NGEzY2RlNGMxNCJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/jimageintf.c#L129-L129",
+          "version": "repo-lines-v1:sha256:ce856c6f29a378d138ec09ba5939674f511b61926a4df27fe2f6a95cf8203374:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U4NTZjNmYyOWEzNzhkMTM4ZWMwOWJhNTkzOTY3NGY1MTFiNjE5MjZhNGRmMjdmZTJmNmE5NWNmODIwMzM3NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U4NTZjNmYyOWEzNzhkMTM4ZWMwOWJhNTkzOTY3NGY1MTFiNjE5MjZhNGRmMjdmZTJmNmE5NWNmODIwMzM3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDVlNWMzZGMyOWNkZDQ5MjI5ZmFmMzhlNjdhNDM3ZWE1NWJkNWM0MDc5ZWRjOWVkM2E4ZDNmNTJkZDI0MDNkNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWU1NTUwODM5M2ZhYWRhZTFkZjlkZTM2MzNmMWQ4ZTAzN2FlOGI4ZjFjZTY2ODU4ZDM4ZTI3YWQ0ZGFlOGI3ZiJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/jimageintf.c#L244-L400",
+          "version": "repo-lines-v1:sha256:fce9c64b133608508e9ed7f491bd27b25b1539fa0ec33aeb504b032c3bc54488:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiOWMwYWNhNzU3OTU1NzhhODljOWNhOGU3MTJhM2RkOTc3NDk5ODU2OGUwYjcxMmExYjI5MDQwMTk4N2FkNzNmIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyZWE1NDM0MzkwZTNhNzE3Y2Y3ZTU1MzBhY2Y2YjU3ZDMzOWUzZTg4NmQzZGFlMzJhOGQ2YWFmODE1ZmZiNmQ2IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2Yzk4NWRiYTU2NzU5ZWM3Mzg3YTc2ZjA5ZDliYTI2N2JmMjlhYjY5M2JiYjEzMmJkOGRjMTEzYzU0M2FkN2NkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmMzEwODc3MWRiMWUzNWQ4NTljYWRhM2ZlZjBhYzc1Mjg0MTE3ZGNhOTczMTUwZDI1ZjFlMDg4Mjg4ZWI5NzYxIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_213f54fcfe464eca8c839a823605d25c",
+      "statement": "ROMClassBuilder::buildROMClass drives ROM class construction through prepareAndLaydown and finishPrepareAndLaydown, and receives j9bcv_verifyClassStructure as a static verification callback when verification buffers exist.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/bcutil/ROMClassBuilder.cpp#L101-L101",
+          "version": "repo-lines-v1:sha256:145c493ab977a6710366414a8a7e1c54ed448e717da9a9efc506861c69047c79:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ1YzQ5M2FiOTc3YTY3MTAzNjY0MTRhOGE3ZTFjNTRlZDQ0OGU3MTdkYTlhOWVmYzUwNjg2MWM2OTA0N2M3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ1YzQ5M2FiOTc3YTY3MTAzNjY0MTRhOGE3ZTFjNTRlZDQ0OGU3MTdkYTlhOWVmYzUwNjg2MWM2OTA0N2M3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzk5MDljYzdlNTg3NTZiMGZhMWI4MDQ3OTUyMDI1NjE1OGUyMzY2NjcwYWM5YzJkMmExMWUxMzY4YjYxNjY5ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmExYjg5ZDZmZjNkMjhkMWI5ZGFiNmJhMmFhMzBmOWE2MzA3MmVkZWI2YmNjM2Q1MGQ2MzI5NmQwOTk5Mzc3MSJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/ROMClassBuilder.cpp#L1080-L1080",
+          "version": "repo-lines-v1:sha256:e547b434159de9f60d1a25921a0120cb7b5fe00877f75f5fb709ee9dbf7a5266:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTU0N2I0MzQxNTlkZTlmNjBkMWEyNTkyMWEwMTIwY2I3YjVmZTAwODc3Zjc1ZjVmYjcwOWVlOWRiZjdhNTI2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTU0N2I0MzQxNTlkZTlmNjBkMWEyNTkyMWEwMTIwY2I3YjVmZTAwODc3Zjc1ZjVmYjcwOWVlOWRiZjdhNTI2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzUwMTBhZDY1MzM4MmNkN2RiOWM2ZmViMTI4OWEwMWQyZjdjMTA0YjI4MjRlOWJkYTNjZjg3MGFiM2M1OGY4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjU1MjI2N2U5NGUxMzE5N2E4MDE3YzRjN2I2ZTdhZDQ2ZjE3NWJhYTZiNTA4ODgwMzU0OWMwNmE0NzM5ZDg2OSJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/ROMClassBuilder.cpp#L212-L212",
+          "version": "repo-lines-v1:sha256:f79aade871c80ded7b00ff0863da4792453bccf50479ba44dc543fad80c6d161:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc5YWFkZTg3MWM4MGRlZDdiMDBmZjA4NjNkYTQ3OTI0NTNiY2NmNTA0NzliYTQ0ZGM1NDNmYWQ4MGM2ZDE2MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc5YWFkZTg3MWM4MGRlZDdiMDBmZjA4NjNkYTQ3OTI0NTNiY2NmNTA0NzliYTQ0ZGM1NDNmYWQ4MGM2ZDE2MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGM5ZGE5YTY4ZjNhYTZjMzBjNGU2NTRmZDZiMzA0NGY0ZTNhMmUxZDg5ZTQ1MjVjYTJhYzlhOGQxODdmYWVhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDljYmJlNmNlYWM3NDQ1MTZhNzgzMWUwN2MwZDEyNzZlOWNlZmNkODQzMGZmMjQzYmIxZGQ5MWMyNGQ3MTlmZSJ9"
+        },
+        {
+          "resource": "repo://runtime/bcutil/ROMClassBuilder.cpp#L551-L551",
+          "version": "repo-lines-v1:sha256:15a8780f6dce7daf6183d15bf9626018842bff3a5e9d2b0e8f28b5281261ee54:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTVhODc4MGY2ZGNlN2RhZjYxODNkMTViZjk2MjYwMTg4NDJiZmYzYTVlOWQyYjBlOGYyOGI1MjgxMjYxZWU1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTVhODc4MGY2ZGNlN2RhZjYxODNkMTViZjk2MjYwMTg4NDJiZmYzYTVlOWQyYjBlOGYyOGI1MjgxMjYxZWU1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGM5ZGE5YTY4ZjNhYTZjMzBjNGU2NTRmZDZiMzA0NGY0ZTNhMmUxZDg5ZTQ1MjVjYTJhYzlhOGQxODdmYWVhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDI2ZmI0Yjc1ZjI0MDY5NjU0ZTk0ZjBjZTM1NjdiYWJiMTY0ZmRmOTBkZDNiNmQwMmMyMzNmZjQ4ZDRkMzM5NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8e1e08c1f00549199a41d4632dd5f5ea",
+      "statement": "Bytecode verification at link time is performed by performVerification in ClassInitialization.cpp, which calls j9bcv_verifyBytecodes using vm->bytecodeVerificationData.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/bcverify/bcverify.c#L2545-L2545",
+          "version": "repo-lines-v1:sha256:55ff5c98c01deac610171015f11aced006fb403d97e7d980d876e4f454c6c557:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVmZjVjOThjMDFkZWFjNjEwMTcxMDE1ZjExYWNlZDAwNmZiNDAzZDk3ZTdkOTgwZDg3NmU0ZjQ1NGM2YzU1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVmZjVjOThjMDFkZWFjNjEwMTcxMDE1ZjExYWNlZDAwNmZiNDAzZDk3ZTdkOTgwZDg3NmU0ZjQ1NGM2YzU1NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmJlNzRiZjU3NzM2ZGNlYWU2Y2E5NzkyMGJlNGE3OWJjODc4MDI2ZDAzZTI3NTUwZGQzZTJhZDFiZWFjZWE5ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTE1YTI0ZjI0ZDVkYzNhZGE3ZmZmZjMxYmNhOWM1ZDI5N2U1OWNlMDg2ZTA1YjQyYWUxYjk2NjQzNTFmZjg0MCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ClassInitialization.cpp#L145-L180",
+          "version": "repo-lines-v1:sha256:9501a5c9d4a14de7ae041b9a265331c745082e7c2d4a7409c1f92b04dbc74075:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3Yjg4ODAyYjM2ZDc2OGZiMzdiNjc1ZmZlMzcwYzE4OGE5MmZmYzQ5ZDg2ZmU1MDBkODFhMjllZjhjZmM2OTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5MGU1OGU1ODM2NWJkNGZiNGI4NzVkYmQyMTdmZjUzYzgwOTQ1MzgxYjQ1MGUwYmVhMjkzNzAyODRmOWVkNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY0OTlkN2Q5NGZiMzE5OWQxYmU3OWYzNzNjZThiMTgyNTU3YWJhMGFhZmI5Yjg3YjMyYjc5ZWVkNDMzMTExNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkYzI1YzNlNGU3NGExMWRkNGQ0YmI3Y2QzYzVhOTYyYmYzMzk3ZTA5ZGQ1YzBhOWMyNzc1OTg4MGNlOTdmOWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5a27e9f9805e4f5e89d4e06956a5277b",
+      "statement": "ClassInitialization.cpp implements the class state machine (classInitStateMachine, prepareClass, initializeClass) with an initialization lock and recorded init status.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/ClassInitialization.cpp#L279-L358",
+          "version": "repo-lines-v1:sha256:59f40152bbf124ac7c67b9c7ab87abdbd0770de603e7d2fdf429a5a03503de84:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczOGNmNTYzMzY1NDJiOTcyMDhiNTUxODk4NDVhYTllYTUzNTJiY2FmZTEzMWFhYmVhOGJlMzM0YTMzM2E5NGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwYjAwZTRkZmQyNDU2ZDhiYmNjYTk5MDA3NmY4NzAzZDQ5NWE5MzRmNTEzZWI4MWEzYTFhZjJhMjgwYmVjODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1YzYwNDI5OGMwYTMzZjRiMzk1YzgyMzM0MTVmYmU2OTZiZTM4OGQ5NzViOGI1MjY5ZmJmMzQzYmYwMzhjNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzZmRiYzQ2YWUzNDY1M2RiNjRkMDc5ZGEyOWYyYTllNjc0OGQyZTMwYWNjZTM3N2U3MGJhMWI5NDUwMjMwMjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6fee77f023d64ca8bb428444c690771b",
+      "statement": "createramclass.cpp builds RAM classes from ROM classes, computing the vtable (computeVTable), itables (createITable, initializeRAMClassITable) and JIT vtable slots (fillJITVTableSlot).",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/createramclass.cpp#L1197-L1197",
+          "version": "repo-lines-v1:sha256:528c92ba188764e04c7150326a4793154de9b491deccfd97a4591995b1fa742b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI4YzkyYmExODg3NjRlMDRjNzE1MDMyNmE0NzkzMTU0ZGU5YjQ5MWRlY2NmZDk3YTQ1OTE5OTViMWZhNzQyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI4YzkyYmExODg3NjRlMDRjNzE1MDMyNmE0NzkzMTU0ZGU5YjQ5MWRlY2NmZDk3YTQ1OTE5OTViMWZhNzQyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTMyNzlkOTE2OWI1MTIxYWE1ZjkxMTlmZWRkMjc4ZTM0ZjYzOTIwMDJjODcwZmUzZWViZDEwNjE5ZDIzZjVlNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmRlZTM2NmQ2NzUxNmUwZWMzMzNmYjU3Yzc0ODUwNjA2OWU4ZGMzMWVmNWFlNjQ2M2ZlNWFlYzVjMzU3MmU2YSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/createramclass.cpp#L195-L203",
+          "version": "repo-lines-v1:sha256:47833ad651b416a9d3c5afa46c41878a7707200c3e77766b23ab5d9e72ded998:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2Q4MDBkMTFmNDQ0YWJiNGUzMmVjZTg5NGZkYWFiNjUwODM5Y2NkZjA5MDhhMjdmMWVmZGJmYTMzYTczZDFkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2Q4MDBkMTFmNDQ0YWJiNGUzMmVjZTg5NGZkYWFiNjUwODM5Y2NkZjA5MDhhMjdmMWVmZGJmYTMzYTczZDFkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjUwZjhiOTc0ODQ3MWQ1MjFhM2NkOTM0OTQxMWE0OWI1ZTZmNDY2YzJkNjQ0NGY3YzRiMmYxNjk5M2VmMWExZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTQ3MzExM2M2NTE2OTM0Zjc4NDQwODVmMDFlYmE5ZjFiMWNlNGNjYjE2MDIzNzFlZjExNDk0YTg3MGExZjRjMSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/createramclass.cpp#L420-L442",
+          "version": "repo-lines-v1:sha256:18a9f4d6b0bd61211af0bb356c45d16cc44c2cda73705e03432e34b3e8a55a0e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3NzMxMTZlYzY1OTY3MTY3YTQ2NjJmZTg4OGViYmFlZTFhM2U1MjNmNjU4MGYwY2U5NjIwOTA4ZmM4MWZmMjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkYTQxOWU5ZTE2YjNmNDY0MTUxMzA2YTM1MWE5ZmRhZjlkZTQzMGZjOGVjMzBmNmYwZmM3M2MzYzkxZDY2YjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjMWQ0MDk3MzE1Mjk2N2Y3YTQxN2MwY2UyODM1MmEyMGJiZDkyNjk5MjE2NmQwZDFhMGY2ZWZhODI5ZGI4MTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjMDQ4YWZhNDFhYWM1NzkyY2MwYmYxOTkwMjI2M2ZhMTFjNTM3YTM1ZTUxYTJjNmZmMzNhODhhZDY0OWM3ODcifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/createramclass.cpp#L804-L804",
+          "version": "repo-lines-v1:sha256:caa7b3e8ad64101eea5055782c0f1d1780dccf29330f47752edffbf6f1a85517:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FhN2IzZThhZDY0MTAxZWVhNTA1NTc4MmMwZjFkMTc4MGRjY2YyOTMzMGY0Nzc1MmVkZmZiZjZmMWE4NTUxNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FhN2IzZThhZDY0MTAxZWVhNTA1NTc4MmMwZjFkMTc4MGRjY2YyOTMzMGY0Nzc1MmVkZmZiZjZmMWE4NTUxNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDUwZDg5NDEwMDNkNTlkOGYxZTRmNGQyOWFjMTY0NWJlZTM3MmU3OGJjZGI4MjExOGVhMTgyYmZjNjU4NjRmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzc3OTZlOGFhNWMyMWYyZTliNWUxNTg2MzJiMjI0OTJiYWYyOGZmMjI2MTJiYzc1ZTVkY2ExYmRlZTk4OGYzNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d1c575122d3745b687d740c756483637",
+      "statement": "ModularityHashTables.c defines hash tables for module names, module pointers, packages and module extra info, and findModuleForPackage maps package names to modules.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/ModularityHashTables.c#L110-L262",
+          "version": "repo-lines-v1:sha256:beb69f4bd56a497553268e4de2d004e4c8bb03a39ce5027178dd2cad58b50eea:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlOWQ1NDcxOWZhMTMyNjk1NzE4ODJmMGFmNDA0NGMxZjk4NzdhMWNjNmU1ZGE0YjIxN2Q2N2ZhN2NmNjRjYjE0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiYzdkY2NjYTU4OTFkYmRiODhmZTBjMDEwZmY5YzEwOTdlOTgzOWQ1NWI4YWYzZTFhMWI2ZDlmYWM1YjU0ZjMwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0YzJjMTVlN2Q2ZGRmZTgyY2Y1N2VlODBjNzdjOWNhZWNmNzczNjZmNTViYTAwNjljYmEyOTgxMGI0ZTI2OTI5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyMTUyMjk5MDI4MTYxMWMwYTYyNDE2NzdhY2I3YzA2NmZlNmVmMGU2YTJmODM5MmZhNzY3Y2Y0OWFiNDFiMTRiIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_27c6bbd7635346b1b3fd74479d386836",
+      "statement": "The bytecode verifier registers bcvHookClassesUnload to react to class unloading.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/bcverify/bcverify.c#L3020-L3020",
+          "version": "repo-lines-v1:sha256:28508a0caf35363806b991a063d406be4f50a034a8e5848bffd961a6d2127fe2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjg1MDhhMGNhZjM1MzYzODA2Yjk5MWEwNjNkNDA2YmU0ZjUwYTAzNGE4ZTU4NDhiZmZkOTYxYTZkMjEyN2ZlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjg1MDhhMGNhZjM1MzYzODA2Yjk5MWEwNjNkNDA2YmU0ZjUwYTAzNGE4ZTU4NDhiZmZkOTYxYTZkMjEyN2ZlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTg3NTM3NTY3MjVkOGFkZDgxZDAyYmQ2NDIyZDFkYTA3MjU5MWVmOTM4NzBkM2JhYWQ5OTQ0OTk0OWMyMWM2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTUwZjAyNzgwN2E0MThmZDBlODgzMDI1N2MxYjExM2ZiZmYwYzUzY2NiNmI3YWI4ZGUyYTljNmJmOTczZGMyYyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

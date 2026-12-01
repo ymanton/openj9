@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:179aa3d950b5ae15c5ad1414b233d62d1635cfd071edbcbdf10a58421abf8a3c",
+  "claims": [
+    {
+      "id": "claim_714e723582be43a082f210bc09bbeb24",
+      "statement": "The JIT assigns count, bcount and scount invocation values in the jitHookInitializeSendTarget hook; they are stored shifted left by one bit in J9Method->extra, with the LSB set while the method is interpreted.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/CompilationControl.md#L51-L87",
+          "version": "repo-lines-v1:sha256:116c3a11d846d6922121f8d30e13af28123ca7347bb958e0f821650e75c6aa48:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmYzQ2NDgwMWU4YTVlMTUwNmJhMGI2ZjA5ZTBkMzhiZjMxMDYzNmU2NGUzMDI1ZmVlMmYxNTg1MDQ0M2IwMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0NDFmZTRmNjgzMjVjYTI4MmM1MmM4MzBiNzRlMzZhZGJjM2NjNjU3OWRlM2FhMjk1YTUxYzkwZmE5Yzk3NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhOWZhZjNkN2QzYzY3Y2MxOTBkNmNkNTA1ZmU3ODhmNjUzNDY1MGU0ZGE0MzMzODMzZWQwZmE1ZDllMjU2ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRhMjE1ZTg5M2U2YzYxZDE0MjZhMjlhZDAxMmFlZDhjMmYwNGMxZjIxZTQ0OTg4YjdiMDVlMDBjYjJhZGQxMDIifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/HookedByTheJit.cpp#L399-L399",
+          "version": "repo-lines-v1:sha256:bf304b5f3e1f9cbaccc1fbc7d40d5a8898a4f64ec9b1a7e77d706849ffc53134:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmYzMDRiNWYzZTFmOWNiYWNjYzFmYmM3ZDQwZDVhODg5OGE0ZjY0ZWM5YjFhN2U3N2Q3MDY4NDlmZmM1MzEzNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmYzMDRiNWYzZTFmOWNiYWNjYzFmYmM3ZDQwZDVhODg5OGE0ZjY0ZWM5YjFhN2U3N2Q3MDY4NDlmZmM1MzEzNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjY1YmRlODg1MGY5NzJjMjVlMWY3NzJhYTA5ZjZlYWQxMjY4ZDIwMWZhMzE5YWZkNGZiNWRhOTIzODkwZGZjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmE0ZWMyNjZkMzRmOWJmNDZjMzczYmZkYzZlZDljYTlmOTFjZWRmMzQ3MGMyODFmN2IyMTY2YTJmOWFhNDY3OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3cfc71d9889543c189833b846469839d",
+      "statement": "The JIT state machine has IDLE, STARTUP, RAMPUP, STEADY and DEEPSTEADY states defined in the JitStates enum.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/CompilationControl.md#L257-L279",
+          "version": "repo-lines-v1:sha256:9ceedb69e1a471179c2234bd5e7f605eb021a2d7cd095eda7ccde63e5b741661:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwY2U5MTY1NzhiNzUxYTZkNzJiYjgzYTc3NjgzYWY1MzVlODkwNDE0NzEzOGQzMGFjOGZiYTNlNmMwMWJlMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZmUyZmYwY2Q1ZDViNWI0YzY1YWI3YmNhYjkyZDg3ZDZmYWJmMmY3NTlmMGY1YjAwZTEwOWJjNzk3MTljZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlNThlY2U5MzJmODBlOWZiN2U0NGYwMzI5N2MxNGFmMjg2OGU5ZWEyMmZjNjVmZTgzYzk2ZDc0ODhmYTk0ZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU0NTI4YWE3NzEzZjIwMWUwMjhkOWJjOTc3MWQ1ZDliYzZhODEwOWQ4N2E0N2Y2NGE3ODI2YzcyNDI4NTM5NjIifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/env/J9PersistentInfo.hpp#L52-L62",
+          "version": "repo-lines-v1:sha256:a9ed3117e980ccebaae5b97d7b7d0c3e8fc6bf88db98df26c3efed5b0304b294:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDRjNGFjZGE0MzhhZWIxYmY4OWI3OTdjZGFjZTU5MDVhZjA5ZGQwMGU5YzM0NjBiZjFlZWJiNGI4MTcwOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmOGVjZWE3YjZhNzA0ZTA0NGQwMjczZjcyZmNjMzMyYjkzZTkxNmU4MTkzNGJjMDgwMjg5MmFjYjJjZDM1ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiYTMyNjI4M2MyOTQ2MmFjMjczMGQwMDY1ZjdkNjc2OTIwNzA2NDM2ZTliMmMyMThhNTllNTI1NTk0NDVjYTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_463ccf8d5a0b4fe29a64f615b1c2aee5",
+      "statement": "JIT options are processed in two VM init phases: onLoadInternal at JIT_INITIALIZED (calls processOptionsAOT and processOptionsJIT) and aboutToBootstrap at ABOUT_TO_BOOTSTRAP (late post-processing and option sets).",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/OptionsProcessing.md#L29-L60",
+          "version": "repo-lines-v1:sha256:ffd09599b9b8095e0187271e693ea6c0ffb279664f9e145a0528bb8cad1d7019:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1MDk5YzZiOWU2N2JkYTBhMGY1MzU0Zjc5NDU5NTdlYjg3ODhjOGUxMDY2NzM2ZDhjZTk5MGQ4NjcyNTU1MTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyNDVjYmY5MWJlYWYwYmVjNmNkYzFkN2NiNGZiYjg3MDhjNDI4NWFmNjYzYTViOGViYTE5MWY2ZmIxOGIzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4NWIxYWI1OGIyYjU1NzhjYTNlM2QxODU0Y2YxODNhNWI2MTFkZjllYmFmZDJiYWQxMzkxYmRhOWE4MzIyNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2YmVlYjAxMjRiODE1YWU0OWUzNTQ3NzRlOWRjMDcxMzY2N2YyYjE0YzlmZDAzOWYzMWE4YmZiZWUzN2Q3ZDMifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/rossa.cpp#L1209-L1223",
+          "version": "repo-lines-v1:sha256:71ee3c223c306484abf00451025b4a372023c3f495cb322fc80057b96b58022a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzNjIwOWE5MGRkNGYxYTcyNDQyMWZhYWNiMGY4MWYyNDAzY2JmZjZlMjg1NGZkZGVjZDE0OTRkMDkwNzVmMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1OTk4YTVmYmVjMDhhYmJiN2NkODIxNTZiZTI1NGUyOTg5MWIyZGIwNWIyMDk4NTBmY2ZiZWNlZjU0MDdhYTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjNDdhMDdkNjBkMWRkNGE3MmQyMThhNDkyYzcwZGJhMDlhNzU1NzkwYmM5NWE2ZWI2NGM3NzM2ZDY0OWM4MTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhYmNjYjcxNjdhZmY2ZjQ4MmVmYWJlZDA4ZDIzOTYwZDAxMzIxN2FjYjViNDFlMmVlMjNmY2EwOTdmMWFkMTkifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/rossa.cpp#L1833-L1833",
+          "version": "repo-lines-v1:sha256:2c3df2b65139399caf46a31a64794ddcbe6278ce6000ba8c61e7eef6fb92494d:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmMzZGYyYjY1MTM5Mzk5Y2FmNDZhMzFhNjQ3OTRkZGNiZTYyNzhjZTYwMDBiYThjNjFlN2VlZjZmYjkyNDk0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmMzZGYyYjY1MTM5Mzk5Y2FmNDZhMzFhNjQ3OTRkZGNiZTYyNzhjZTYwMDBiYThjNjFlN2VlZjZmYjkyNDk0ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjY1YmRlODg1MGY5NzJjMjVlMWY3NzJhYTA5ZjZlYWQxMjY4ZDIwMWZhMzE5YWZkNGZiNWRhOTIzODkwZGZjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQ1OTY5MzEwYmNlMjI1ZGI1N2ZlMmE3MjM2YzRmYzZkZGQyZjAxMTBmZWQyZTQ0N2MxNjZlZWZlMzBjOGFkZiJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/rossa.cpp#L969-L969",
+          "version": "repo-lines-v1:sha256:6250ae366dd0271f6adae7d83135969aeeef1fe9f4f564f68cd59a0b5090d880:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI1MGFlMzY2ZGQwMjcxZjZhZGFlN2Q4MzEzNTk2OWFlZWVmMWZlOWY0ZjU2NGY2OGNkNTlhMGI1MDkwZDg4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI1MGFlMzY2ZGQwMjcxZjZhZGFlN2Q4MzEzNTk2OWFlZWVmMWZlOWY0ZjU2NGY2OGNkNTlhMGI1MDkwZDg4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjhkYjdkYWM2YmNhNjVlY2Y0OTg0NGUwYWI0NzUzOTIyZmJhNjNiMmFjODY4M2M3YzBjNzJjYjhhMDhkNjg4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWMyZjBjMjNiOTBiNGQwNGM5MjM4MDUzZmNhNWRjMzIzMzBhYzQ1MzU4OWI4MzQyNDg5MWRiOTdiMzBlMTk2NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9aa8117db14e4de6a426a6dc04e776e4",
+      "statement": "The JIT uses J9HookDisable rather than checking whether events are hooked, so a late-attaching JVMTI agent cannot request events the compiled code cannot deliver; enabling debug events such as breakpoint or single step puts the JIT in FSD mode.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/runtime/JITHooks.md#L32-L55",
+          "version": "repo-lines-v1:sha256:c042758198884ff1e0d93726db9d3ad0f2775fb767ccfbe356f3ff3c5911a3da:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmNTExNmI1ODRmNTMzMDEyY2Q2ZTBhYmEyZDM1MzcwMThlNmYzODM1ZmE5YWIwZmYwYjM1ODU5NjQ1MzRlY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmMWJmZjc1NGY4MjE2OWQ3ZTBmNThkYmU4NjJiNjg4YTY3NmEzOTI3M2IxMWUxMDJlZDI1MGMyMjBjNGRhNjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhZTI0ZjdmODY0NmZjNzJlMTgwNmQ4MDVjMzhkMTBmN2M0ZDY4ZjNhNDEwOTk5NjgxYzAwNDk1NzQ0MjI0OWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwNDYxNGUwZWM0Yzc3YmU4ZDM1ZmEyMzg2ODUyMTFkMmZlZjcxMWU2YWYwMDU1MGViYTdjZDI5Y2RhYzNmNTAifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/J9Options.cpp#L3318-L3325",
+          "version": "repo-lines-v1:sha256:42ff7421631b7fa812feb6ef8fb863c013e3c1a4ad1400a774e3ec1c6801f702:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWEzNDliYmQxYTIxMTA0ZjA1MWUzNGIyYzhhOWU3MGNjN2ZiYjUwYmMxOWE2Nzc4MWYyYTE0MGMzODZkOTQzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjE5OWU5NjM5NzNmMzUwYmE3Y2Q2YjU1ZjIyODc4ZjIwYTI1NzM1YTYzNjQ4YjJmZjRjMjFjYjNlZjgzODZjZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmM3ZjFmZjZiZjk3NDY5MGZlNTBhM2Q1OGUxM2YyODhmYzAyMTZkZTg0NDgwZTEzZmM1MTJmYmM5ZWI1YWFiZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmQ1NGZiOTY4ZjBiYWJkZjg4YThhMzI5NzQwODNhOWZjYzQ1MGJiYmIyNDc4MDcwZGZhMDZjZTgxMTgwMmE0MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c02333688af54158a339ebd06f23d801",
+      "statement": "The JIT code repository defaults to 256 MiB divided into 2 MiB code caches, and each compilation thread reserves a code cache at the start of code generation.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/CompilationControl.md#L198-L222",
+          "version": "repo-lines-v1:sha256:9c2f728b4249ed5a4021020706242d3f405d26443debf7568d97835d36914578:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhZWRlMjM0MWNkZTYwNGYxYWE1ZDAwNTgxM2ZiNGVmYzE0M2E5NzU1Y2E0ZDBkY2MzOGUwMTJkMzk4ZTY3NTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5OWE0MTZiMjIyZmM4MWQ3NzRmMGNmMzlmY2Q5MmY5N2MzZThkYTEwODY3YjBiYTAwMjU3YTllYzE2ZmU4MjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmNGVlNGQ0YTI5NjA4MDExOGM2MWU3ZTAwNjRhYzNiY2FiZTZiMjVhZTE2OWE1ZmExNmU1NmZiOGNlOGFiYWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_acb2761fd5694f02a7e0e7e70d087b66",
+      "statement": "Code cache reclamation is two-step: stale bodies go on a faint cache block list and jitReleaseCodeStackWalk after a GC cycle walks thread stacks to find dead blocks, which jitReleaseCodeCollectMetaData then frees.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/runtime/CodeCacheReclamation.md#L41-L61",
+          "version": "repo-lines-v1:sha256:5fd85996ae55f78abd6beea5fc8d6fba57e624c686f435ad005ac62ea7e79fa2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzMGE3YmRkODI2MDMwYTNiMWE1ZTNlYjg2YjQ0NjFmNDg2NTFlY2FhODZiOWZhODRhZjQ1YTVlM2NmY2NmMzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3YTg1OWU2Y2FiOTU0M2Y0MzkyZTAxMzM2NmQ4NmE0NjQwMjJmM2UyYjEwNzc2MTRjYzcxNGM3ZjNiMzJkNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ZjBiOTMzOWQzYjE0MmIzNTgxYmQxNTRiMWQwODc0NTkzYWU0YTIxYTZjOWEzZGY3YmZhZjU4N2UyMjMyMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc2ZjJjZGJkYjFkMDhkNGNiNDI0NmZiOGQ2M2UwNmQwZjg2NjY1MWZjYTVmNWUzMzllY2I4NWQ4ZmVlZmRlN2MifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/HookedByTheJit.cpp#L7097-L7161",
+          "version": "repo-lines-v1:sha256:363e8a75522ab190abc5e4dd3c7bfe8701417846e7d4d19190d278bf21232f32:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4YTc2N2Y5OGM1MmU2MzNlZTVkM2VjZDg5M2I5ZDc1ZTIyOGJlOTZhMGQ4OTY0ZjRlYzU5ODE2YTFhYTgyMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkMWYwYjIyMjhlNGVhZWU2YTJjMjUwYzg4MWIyNWMwYzhkMDM2NjE5ZDI3YWMzYTAwYTY2MWIwZGU5ZDcxM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3NTgxNGVhMzE2ODdjMDQ1ODhmYjUyZjVhNGY0ODA5MjliOWRlYWZiZWJmYjc2NzhiMjg3ODExMDQ1ODdkN2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1YjY0NGYxMGRkMzdiYzk1NTlkYzVlMzZiNWJlOGJmYzRlNzQzOWZiODM5ZGE4NjgxODczYzYyNGY3Y2QyNmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_63ff345b904b4b88a52c36b3f09a69c0",
+      "statement": "Recompilation can be triggered by sampling (jitMethodSampleInterrupt), guarded counting recompilation, EDO, JProfiling, OSR, or mandatory invalidation.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/runtime/Recompilation.md#L30-L118",
+          "version": "repo-lines-v1:sha256:c1bd9be7322995d96b0e7facaf3e787d69bdfdcd8da59fc887d30b9602a01e63:eyJzZWxlY3RlZExpbmVDb3VudCI6ODksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjZjM3MDBiMTQxNzcwNTIyNmIwN2M1ZWU2ZjczOTEwYzg4NzRlZjgyMDQ0ZWIyOGNmZTYwMTUyMTBjZDIyNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjNzg1ZDMxZDhjZDdhZjRiM2MzNjI3MzA5YzNkMGVmNzE4MjFiNzJhNjA2OTIzMGQ5NmQyZWE5NDg4ZTJkNzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjMmQzMjNmMWU5YWFlYmY1ODAyZmExOGJjYjM2MmJlZjc2NjFjY2NiNTAwN2JkYmY2NGFmOTMxZDcwOTRiYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViNjYwZjIxM2I3Y2FkMjZmYzE5NzEyYzhkNWM5YjQ5Mzc3MzE4OWFjZDdlNWVhNzg3MzIxNTNjMmQ1MTU2ZTQifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/HookedByTheJit.cpp#L1314-L1314",
+          "version": "repo-lines-v1:sha256:aa980c96b954367f3454e40fc4648d950e0d6fac8530578b05413d87f64be4a7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWE5ODBjOTZiOTU0MzY3ZjM0NTRlNDBmYzQ2NDhkOTUwZTBkNmZhYzg1MzA1NzhiMDU0MTNkODdmNjRiZTRhNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWE5ODBjOTZiOTU0MzY3ZjM0NTRlNDBmYzQ2NDhkOTUwZTBkNmZhYzg1MzA1NzhiMDU0MTNkODdmNjRiZTRhNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTllNzYzNTVjZjExOTk0ODBjM2Y5OTgzNmIxNDg2Yzg0MWQ4OTFmYWFkOTA0YzYwOGUwOTMwMjJkMzc1N2FlZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWM3ZjIxOGQyOGQyMzQ5YzA4YTQ2OWZiNmJjOGM4ZmNiNGQ0YjM1ZGViMGEyOTI3MTJhMjVjMGRjNGZhZTE4MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_51993ba301f947f1835ce460fe4ba721",
+      "statement": "nextGenHCR implements Hot Code Replace using OSR instead of per-inlined-method HCR guards, and disables itself with -Xjit:disableNextGenHCR, disableOSR or TR_DisableHCR, or when OSRSafePoint VM support is missing.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/osr/OSR.md#L260-L278",
+          "version": "repo-lines-v1:sha256:70a812ebd787648233b1d77b81efb820a82d99e32425aa417201a0126d038869:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlYWM2NDJhZjZjODJlOTJkNzg2YTlhMDMwMzgzYzUxYmNjOGZlN2IyNWUxNTA3OGU2ODk1ZjM0NzkwNjQwMzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxZjY3NDU3MGM1Y2Y4NWYxYjYzNTFjZjI5ZDhiZDc4MDI0MjgxOGYxOTQ3M2E3Njc0NzljODNmNDE2MDczZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDg5M2E1MDFmNjIyY2NiYjQzY2FlMjE0NjViYmY0ZWY4MDE4MDI5OTgyYzY4M2NmMDU5NzRiNGQ5YzdiN2YifQ"
+        },
+        {
+          "resource": "repo://doc/compiler/osr/OSR.md#L27-L50",
+          "version": "repo-lines-v1:sha256:9aec4ffc368f7cafb0cb0b27f7331f3f248c3090609c084d6ef65fb356824c5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0OWY0YzExMmE2MjQzN2MwYmNlNGNmODAyMjFkOGQwM2RlYjAxNTA3YjhlZjY0NzFlOTFiN2VjZjE5NGU0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAyYzg3MjMxMzE5YjQ0ZTkyZDA3NWZiMGJmMGFhNWY1YjJmYTkzODU3OTA2MmJkMmZkMmM0ZTUwZGYzZDY3ZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjOTAwYTQ1YjFlMGM0MzA0ZDdmMDVjZTMxYmZjOGNlMjY0YzVmOTlkNTFkM2UxZmI2MjgxYmQ3OWUzYWIwMmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3768fcb76a5044589513657f1804c3cc",
+      "statement": "JProfiling value profiling records only the most frequent values plus an other counter, and a single JProfiling thread maintains a lockless singly linked list of persistent profile info for resetting and deallocation.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/jprofiling/JProfiling.md#L194-L215",
+          "version": "repo-lines-v1:sha256:a3fae63fae1164f5f3b7f370dc447aacb07501e47c286032080befb5f3ab467f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1MTU3MjE3MWNhMzljMjBlNTIwZGFlZDQ0OTQ2MDg0NzU4NTQ3NzkwYmFiMTMxZTU5MTdhMTllNTk0YjRkZWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NzY0ZGNjNGY1Y2VkYzIxNTJmNjM1ODNkMTM0ZGI2MjFhNDBkMDQ0NTRjNTBlNDUwNWUwM2NhMDA2YTFlNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkYWVlODFiZWQxMGE3MDM4M2RlNmM4MWUwZWY2NjhmYjQwMzM0ZDA0ODhmZTNhNTY5M2I2ODk0NDE2ZjY1OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3NjkwMzQ3ZWM2NGJmYWRmZTc4M2I1MzllM2ZiMTE2NWJjYjVlMzMzNmE3Yzg1ZGU1ZDQzN2I3M2Q5NTdiNTgifQ"
+        },
+        {
+          "resource": "repo://doc/compiler/jprofiling/JProfiling.md#L23-L34",
+          "version": "repo-lines-v1:sha256:223cc23379625d35ad1d1c4442a200ee54ea5ae5c150574384190b9059c389c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljN2U5ZTUzYjNhZGQ0YzVlOWUyNzEzYzhmOWQzMzFlYTg5ZjU3ODRhZmY4MzUwNzUyNTJiMmYzZGE2YzY1MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzNTk2Y2ExMjNhZGY3NmM0MDg2NTk5Zjk2MGYxMzE1Y2UyNzM0ZDZhMjA3ZjcwNzgzZGNmMTZiNjJjN2RiZjYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

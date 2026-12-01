@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2e8d2e2785b0dfe64362d3b6b11a3dfadfd3120379b7fca0b7c0d3913d964e4a",
+  "claims": [
+    {
+      "id": "claim_057e4b044d8c49aba9ab9f7daeb47b41",
+      "statement": "configurateGCWithPolicyAndOptions maps -Xgcpolicy values to configurations: optthruput, optavgpause, gencon and nogc use the standard flat or generational configuration with different scavenge/concurrent-mark/concurrent-sweep/LOA defaults, metronome uses the realtime configuration, and balanced uses the incremental generational (VLHGC) configuration.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_modron_startup/mminit.cpp#L2877-L2945",
+          "version": "repo-lines-v1:sha256:aaf06be0157e168b7cbdf1370560a263dff5c3887ea92a5a5959268b8f9b5c8e:eyJzZWxlY3RlZExpbmVDb3VudCI6NjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxNTFlNmZkMjBjNzRkMjkzYzEzYTUxNzQ1NDRiNmIxNzJjZTEwMzhhN2RhZmM0Mzk1MDI1MDkzYzcyNGI5MjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxZDE5NmM1ODU2OWM0ZmRmZWFlMjhlYzAyMDFkNTQzY2NiZTc3ZTliZTM3OWNjMzczNWM4ZTMxNjA3YzEwZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzMDYwMDRlNGU0NmM4YjY0YzI3NzVkMjIzNTgxMzEzZDkyOGE3YTA5YzYzNjVlMTE4M2ZhZmU4YmIwZWE5MWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1YmNjZWEyYWNiZjUyNWYxMmIxNjI5MTExZDVlYzE0M2UxNzdhZDU0ZGFhMmM3MGVjODk2MTA0MTFiMWM0YTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f1c2f65597664ea891a4aa4b5add9431",
+      "statement": "The standard GC configuration is generational when the scavenger is enabled and concurrent sweep is not, and flat otherwise; hardware-supported Concurrent Scavenger first estimates maximum nursery size to derive page and region parameters.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_modron_startup/mminit.cpp#L2801-L2870",
+          "version": "repo-lines-v1:sha256:890faf2a771406b4e2f930bdb70347ad6f2b9e333f7daa5851c12b6a1d10ba43:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3NDI2NWE2ZWJjNWQ0ZjQ5NjUwODIyNzFhYjU5MWI0MzVkMTExODU1MWYyMTI1OTg2M2I1YTlhZDJmNzdiMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzMDYwMDRlNGU0NmM4YjY0YzI3NzVkMjIzNTgxMzEzZDkyOGE3YTA5YzYzNjVlMTE4M2ZhZmU4YmIwZWE5MWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiYjgxODM5YmRlNzk2NGYyYzBhZmYwMDQyY2NhN2Y2ZDY4NTFmODYyNWIxOTUwZWMxMTc2NzY2MWNkY2E0NWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c16eccb2dbe24d45ab79af745683a5f9",
+      "statement": "The GC DLL initialises defaults and parses options at ALL_LIBRARIES_LOADED (needed so -verbose:sizes works), creates heap structures at HEAP_STRUCTURES_INITIALIZED, expands the heap from shared-cache hints at ABOUT_TO_BOOTSTRAP, and shuts down at INTERPRETER_SHUTDOWN after JIT threads stop.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc/dllinit.c#L54-L130",
+          "version": "repo-lines-v1:sha256:e2be973bf61b78f10d68ae16ae931eb650dfcf1a2221949e88e022cb82b094fa:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNGNmMjFmY2Q0ZjA2ZDUzMTNkNGY0ZjM1ZGUxN2U2Mzg4MGQ2NWU5NWM1Mjk4OWJiMjE2NTVkMzNkYzIzYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmZjA2NjM2MjEwNjlkMzVjMTIxNjE0ZjJjYTc4MTRiZWQyNDY5OTE2MGI0ZDA1YTc3ODk3ODk4Mzg5MWQwNTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkOTcyZTA3OTg2N2Q3ZjRjYjBkYTE1ZmRjMWVlZjdjMDc0MmFhODc4MDcxNDQyNTg2OTU0OTIyN2QyMzRjZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2OThhY2RkYTViNzcwZGEwN2Y0MmYxYjJmYmQ0ZjllNzYzOThmZWUwODRmZDYxNjcwNjBkZDBhZmVhNjIyOGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aba259b9ffe449dfab86187c02c64cb3",
+      "statement": "The slow-path J9AllocateObject builds a mixed-object allocation model, calls OMR_GC_AllocateObject, initialises the lockword where applicable, and returns NULL once when excessive GC is detected so that an OutOfMemoryError can be raised.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_modron_startup/mgcalloc.cpp#L452-L560",
+          "version": "repo-lines-v1:sha256:e78f67bb0e8bf62376c7ad91c166a382f5d73c594bf1b31931777367ae25a5ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyZDhiZmFiZDYxNDgyNmUwNjUwYTQ4YjQxMzJhOThhMWNkNjQwMTNiZTA5YzBlYTg0YTlkNDU5MTU1MmY2M2RjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMjAyNjA3ZWM1Nzg0ZWRjZjI0NzA3MmRjNzI0MDZlYmVlMjhiNjU2MTE0MzMxOThlZWI2MjU5MWM0Y2RkY2EwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0MGYwYzgzNmJmNThlYTQ1MTM4ZjhlOTg2ZTAyZGNhOTAwNmQxODJjNDRhODI5NDMzODdlM2I2Y2NjZGM3OWIwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI2YTUyYWVjODU5MWUzZWNjZTE5MWM0NzQ1OTNjYzRiZjE2MWVjNTI4YjFlNDNiN2EwNGJiZTE5ZDlhYTEzZDM3In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_43baac30fe6044c09bf2d106000fddc8",
+      "statement": "GC_ObjectModel classifies objects into scan types (mixed, pointer array, primitive array, reference, class, class loader, atomic markable reference, ownable synchronizer, linked mixed, flattened array, continuation), with special classes flagged by J9AccClassGCSpecial.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_glue_java/ObjectModel.hpp#L100-L125",
+          "version": "repo-lines-v1:sha256:eb06714ba1c3b8a5f92de4121d017ca9d934513c9953cf429a3c4589d8ead485:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwYjUzMDVhOGVjODBkNDYxMjBlODliZjc3NmMwYjMxOTkxYzFiZGUxZTgzMDQyMzgxZTg0ZTZjMWZhMTI0YjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjOTgyMzE0Mzc0ZGIyNTM5NTQ4OTY0YWI5MmZmYjJmY2NkODViM2U2ZTBmYmM5YzU1OTBhNTU3MDdlODkxOTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkMzVlNDZkYmQ0YzQzODIwZGJiZDUxNGQ2OWQ0ODFmMjQzZmI1MzgzN2Q0YzEzNDUwMWI5YTgzY2NkNjRiY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhMGQzMjc2MTNiYjRjNjY2OTZlMGM0YjVkZjVlZDRkMjk4YTY2NWY1YmI3MDhkNGU3MDAzYjhiYTdlMmUyNTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b97be7d345f448e2b5ab829b62c12037",
+      "statement": "Metronome (and balanced) GC policies are rejected when CRIU/CRaC support is enabled, and metronome is additionally restricted by platform.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/gc_modron_startup/mmparseXgcpolicy.cpp#L55-L100",
+          "version": "repo-lines-v1:sha256:eeb6a6c1da3443fc4267acec64c649e2cdab27188f21b3b5546b3e8450f0c0a0:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhMzQ5YmJkMWEyMTEwNGYwNTFlMzRiMmM4YTllNzBjYzdmYmI1MGJjMTlhNjc3ODFmMmExNDBjMzg2ZDk0MzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMwYjVjZmEzNTI5YmI4M2MwZDJiNjIyM2IwNTY4YzEyOGU5Y2Y2YWIxNDRiMzdmMDIzNTRmZDAyYWNiNzAxOTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkZmMxYzMyYTg2YjBlOGU1NzVhNDk3ZWNhNmFkZjMzNjAzZDQyMjA4MGUwZTFjYjU5OGFiZDU4MjMyOGZkMzAifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

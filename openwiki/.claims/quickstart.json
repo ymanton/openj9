@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:41aa1a8d00104666fb1990a19bab3db03a9a1f941165003bc1f1d66e5ff10c38",
+  "claims": [
+    {
+      "id": "claim_87942aedb28948aea389350de4673add",
+      "statement": "The OMR project is not part of this repository; runtime/CMakeLists.txt adds it as a subdirectory from the external J9VM_OMR_DIR.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L364-L364",
+          "version": "repo-lines-v1:sha256:7a6a4a25ddfdd941c9569c4bf147f977f94f9547ecfcde9164a9d22bc2f08dd2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E2YTRhMjVkZGZkZDk0MWM5NTY5YzRiZjE0N2Y5NzdmOTRmOTU0N2VjZmNkZTkxNjRhOWQyMmJjMmYwOGRkMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E2YTRhMjVkZGZkZDk0MWM5NTY5YzRiZjE0N2Y5NzdmOTRmOTU0N2VjZmNkZTkxNjRhOWQyMmJjMmYwOGRkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmVhNGYyNmY4ZGYzYWY1YWNiY2YxMjYzZGI4MmEzNjk2NjhlYzdiYTcyNGQ3MWI3NGFkZGY3NTQ0NGUxMmExYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzQ1OWUwZjYxYzRhMzUyNGUwOGZjY2I4YjhiNzM5ZjhkNjMyNTdkNmQ2YTcyZTkwYmNmY2YxMjliYWYzOTFjYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_241b9f6db95f4f7dabd49fc3f0e5b494",
+      "statement": "OpenJ9 is an independent JVM implementation that combines with the OpenJDK Java class libraries to form a complete JDK.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L47-L54",
+          "version": "repo-lines-v1:sha256:6167ddcae00e7ba10b206b38ddd6df92609d3e1600f7db66c18e593f0dfdaa3a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjUyZTBmNTI1M2JkOTIxM2Q1NjhmMDg0YzFjOGIzMTAwYjdlNTIxMzhjNTJhZWJkZWZmMGIzMzZjODYxMWU5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNiZDY3ZGRjNDg5NmY4NTY2NzM1M2YxMmIxOTI5OTIxZDgwMDVmMDQ3NmRiOWVmZGE3YmRiZjUwZmI5NTllNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjkxZTFjYTIxNmY0YjE0YjdmYTJkODA4NDIyZDM3N2FjY2VjOThkMDRiNjg3Mjk3OWZlMTFmOTZhOGQ1ZWZjNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTc4MjEyMTJmMjFkMjgyOGY0NDE4MDIxMWUyMmMyMjk5NDIzNGNiZDM2MzQyMjc0YWQxODE3N2Q1NDZlZDVkZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

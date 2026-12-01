@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:13c49a11afefeb05c3477ae06e8b1bbab206c40d8771962260d5cd4ae7e95072",
+  "claims": [
+    {
+      "id": "claim_f80b0522f0a449218d299d864ed6d8a1",
+      "statement": "The JIT compiler in runtime/compiler is built only when J9VM_INTERP_NATIVE_SUPPORT is set and the architecture is not RISC-V.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L588-L590",
+          "version": "repo-lines-v1:sha256:215224ba7ec6cd2b45bb9ccfd0aa79eb9a002604e0153ce78406412e71fce6a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzRjNTQyYWFlNTExMzA2ODllNGJiZTc5NGI3NjdhODVkNDE2MzljODRiNTMzZTJjMTQxN2NkNzZlMDkwZmM5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDM3ZWZhMDExMGRjYmI0MzI2ZTUzMzMxNzgzNjE0NDUwMzY2ZTg4OTgwNGRhZGI4M2RjZmRmMWEwN2Y1NzY1NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTBjMDcxMjkxNzg3MWU0MDZmYzc3NDIyNDFjMzNhZjgyNzUxNTVjNTkxZmM4MTkxM2JmYWI5ZTY4OWU5OTY3MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5d95457e3ed5479eb4334f26293a2629",
+      "statement": "runtime/compiler adds the subdirectories codegen, compile, control, env, il, ilgen, infra, optimizer, ras and runtime, plus net for JITServer and the host architecture directory.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/CMakeLists.txt#L142-L162",
+          "version": "repo-lines-v1:sha256:787ecfcc5c2fad2bc90c680adca50e81d58d9f7510f26858f046006fd8e4b253:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1NzE3MzcxODA2Y2ViNTI0Y2QwOWZmZDQ0OWZhMmUzOTBkYjhhMmE4MjFiNDk5ZjYwN2UyM2ZjOTJjMDg4MjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmZTk1MmRlNGI2YzU3NmQ2Y2Y2NWZkM2EyN2JmODIyZjRkYzY3ZDZmODM1NDA3ZTQ4MTkzMTUwMDExYzc0ZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzY2VjZWEwMDgzZTBkN2Y3ZWM2ZTlhMTI5ZmZlYTIwM2JhZDU4M2RiNDEyN2UxNjg0MzYxNjVmMmNmNzNlZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4YWU5ODJlYzY4M2M3ZmQwM2JiZTlmMWZhNTI5ZDdhNzRmYzZiYTZmYWE1YTQzZWY3YmFlMTIwOWE1NDY3ZTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a5e0e6015ae647e7bdb660fca9a1bf84",
+      "statement": "The compiler's CMake build removes several OMR source files (such as CompileMethod.cpp, FEInliner.cpp and PersistentAllocator.cpp) that OpenJ9 replaces with its own versions.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/CMakeLists.txt#L165-L178",
+          "version": "repo-lines-v1:sha256:3c69353a7766e23e69662bc4dccc11a69ff9d44c00c619cff435126c692a2b60:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1OWRiMDY0MjcxMDcwNDc3ZWM1MGY1NDE0ODFkMDdjNzFhMjI2MmUyNDUxZjdmMjUxYTVjM2QwZWY5ODNlMzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyZmZmZGRmNTJiMmVkM2U5ZGY0NWYyZmMxZGY4MjdhOGY2Nzg5YWQ5NzExZTExOGFjM2EyYWVkMWI0OTk1NzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5OWQ3MGQ0NTAyYmQ0ZDFmOTlkZWY1YTI4MjMwMjQxZDM0MGVkODQxYThlNzc3MDZkYTdmNGUyMDJiZTA1ZDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1NjQ5NDg1N2U4MWU1Yjc4YjVmMGE0NWQ0NWNkZGFkZTU5ZDIzODEzNTUzYTRlZDJlNWIyMmQ2OWZkOWY2ZDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e5e97ef351df469e9d9f44382b37b8f2",
+      "statement": "J9::CodeGenerator extends OMR::CodeGeneratorConnector, following OMR's extensible class pattern.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/codegen/J9CodeGenerator.hpp#L69-L69",
+          "version": "repo-lines-v1:sha256:0233f9dc979d398818c494331bfe8c3d0f25a71ab1503402b3d9e3131594782a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDIzM2Y5ZGM5NzlkMzk4ODE4YzQ5NDMzMWJmZThjM2QwZjI1YTcxYWIxNTAzNDAyYjNkOWUzMTMxNTk0NzgyYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDIzM2Y5ZGM5NzlkMzk4ODE4YzQ5NDMzMWJmZThjM2QwZjI1YTcxYWIxNTAzNDAyYjNkOWUzMTMxNTk0NzgyYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RjMWMzY2Q4NDI0YjQyMzA3OTIxZGFiYWQ3NzRhNzYyMTY1NDY3ZjgwNDllY2QzOTY2MWY1OGY0OGEwZmMwOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzk4ZTQwMjQ5NGMyOGI1YzliYTk4ODczNDY2MDg0YmNhMjIzOGIwN2NhNzUxY2M0NTVhMjg2YTcwZGZkZjNmOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b2ea4311f40e46efa96976d50acd578c",
+      "statement": "The compiler front end hierarchy is TR_J9VMBase (derived from TR::FrontEnd), TR_J9VM, TR_J9SharedCacheVM and the JITServer variant TR_J9ServerVM.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/env/VMJ9.h#L1896-L1896",
+          "version": "repo-lines-v1:sha256:146a827e18dafede1b59d2fc9c6c2bdf3f08c4c24f2cab282249cc4cd46114dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ2YTgyN2UxOGRhZmVkZTFiNTlkMmZjOWM2YzJiZGYzZjA4YzRjMjRmMmNhYjI4MjI0OWNjNGNkNDYxMTRkYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ2YTgyN2UxOGRhZmVkZTFiNTlkMmZjOWM2YzJiZGYzZjA4YzRjMjRmMmNhYjI4MjI0OWNjNGNkNDYxMTRkYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGZjYjUyZmRkYmUwODVhNGQ4NzA3MjBkMjcwOGFlYjM2ZDdmYTU0NTcxNGFiOGIwMTA1YTk4ZmEwYmU4MDA3YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTc0ODU5MjFjZTc1ZTA0YTJhNDVjZGVjOWY4ODFiZTBlOGM1M2YyZTAwMTUwMDkzNWVhYzk2M2E0NGM4MWE3OCJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/env/VMJ9.h#L1998-L1998",
+          "version": "repo-lines-v1:sha256:99822f138454b7b76629b4c0da827979150a62564872dca1dc3ee6090b4a8f0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTk4MjJmMTM4NDU0YjdiNzY2MjliNGMwZGE4Mjc5NzkxNTBhNjI1NjQ4NzJkY2ExZGMzZWU2MDkwYjRhOGYwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTk4MjJmMTM4NDU0YjdiNzY2MjliNGMwZGE4Mjc5NzkxNTBhNjI1NjQ4NzJkY2ExZGMzZWU2MDkwYjRhOGYwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGY0YTUzN2Q0YTQyN2Q2ZDgyZWJiM2E4NTgxNDM2YjI4MmZkM2E5M2M5NDFmMzYzMjdjOTZhODlmNDQyZGJmZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWEwZjdhYzE4ZTliMDAxNDBjNmI1MGUyOTdkY2Q0ZjY1MDgyMDRiZmI1ZDhkZGEyNDQ4N2Y4MWU5MzEyMTNjOSJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/env/VMJ9.h#L219-L219",
+          "version": "repo-lines-v1:sha256:8ca0ae93959fa0f35d3071eb738dd91d2bd4b2a9a758eb0abe1001091d9e3b3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGNhMGFlOTM5NTlmYTBmMzVkMzA3MWViNzM4ZGQ5MWQyYmQ0YjJhOWE3NThlYjBhYmUxMDAxMDkxZDllM2IzYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGNhMGFlOTM5NTlmYTBmMzVkMzA3MWViNzM4ZGQ5MWQyYmQ0YjJhOWE3NThlYjBhYmUxMDAxMDkxZDllM2IzYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDFiYmM4OThmZDY1ZWIwODdhNGY4YjhmNzAwMjFiYTUyOTllMTcyYzNlN2NhZmZjNWFlNDE0ZTRlMTBiODE3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmIyY2Q1OGUyNmVhOWY0N2E1NDhjMTAwNTQ3M2RiODFlZWZhMTQ3YzJjNjg5NTUzYmI1ZjRkZmQzMjk5NWM3MiJ9"
+        },
+        {
+          "resource": "repo://runtime/compiler/env/VMJ9Server.hpp#L42-L42",
+          "version": "repo-lines-v1:sha256:5f475aa3a1700e303086884e56a9596154962f38157c40bcc16f27dbdf982fd6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWY0NzVhYTNhMTcwMGUzMDMwODY4ODRlNTZhOTU5NjE1NDk2MmYzODE1N2M0MGJjYzE2ZjI3ZGJkZjk4MmZkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWY0NzVhYTNhMTcwMGUzMDMwODY4ODRlNTZhOTU5NjE1NDk2MmYzODE1N2M0MGJjYzE2ZjI3ZGJkZjk4MmZkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI0YjA0MGZlYjFjM2U4ZTc2YWNkZmY3NzZlMjQzZjA1OGU4NDkzMzE3YjlkMjAwMWE1ZmQ0MWU2YWI4ZDE3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzFjNDE3ZTA0NTk5OWVlYWE3OTJkNzZlNDgxYzczMGZiMjk0NjI4ZmIwMmEyYjY4ZjIwNThhYmVkZGJmMGZkOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c668d3f9aec84257959c702341685103",
+      "statement": "The JIT does stage-specific initialization in J9VMDllMain, which the VM calls once per init stage.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/runtime/Bootstrap.md#L23-L40",
+          "version": "repo-lines-v1:sha256:0a2529c44861dd5c914cda48c45f5c0577b7d81f27a11ed13784a821bf6a5afd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZTI5NTYwZTg5NjYyYjNkZDg2ODJkMDU2ZTBhODgxMDY0Mzk1NzE1MjlkZmY3ZDViYzBkOWZiZjM4ODFlY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljNjhlZDc5MzAxMmM0MjMwOTgxODIxZWY4M2VhNjhjYTYwOGI4ZTUwYTRmOTNkY2RmNGNjMWFkZGQ4ODljMGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlNzIyN2QyYTczMTRkMjNjNjczOTNjMzQ2OGMyZDVlMjJmNTU4NWI3NzZmMmNiYTliOTdlYzZjODA1MTcyZGEifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/DLLMain.cpp#L201-L201",
+          "version": "repo-lines-v1:sha256:d73022f439db9994c3c038edce7476f71dea6b2f9556d41ab26f80f6b452c5e9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDczMDIyZjQzOWRiOTk5NGMzYzAzOGVkY2U3NDc2ZjcxZGVhNmIyZjk1NTZkNDFhYjI2ZjgwZjZiNDUyYzVlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDczMDIyZjQzOWRiOTk5NGMzYzAzOGVkY2U3NDc2ZjcxZGVhNmIyZjk1NTZkNDFhYjI2ZjgwZjZiNDUyYzVlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmJkYjAwZjc3YzJhYTBjMjYwZTAyNDA0ZDY4ZDNlNzMyYTY1ZjdkMTkzMzljNzJkZDE2ZDA1M2JiZmQwOTBjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDdhYTJmMGQ0Y2EwZjExNWM2YmEyMmY0NzU1NThhMmZjMzk3OTgxZDJhYzZhNTE4YWRjODFkYmFmMGU5ZWFkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_12f26cc31d2a47ef83f42093cac727e4",
+      "statement": "runtime/codert_vm builds the static library j9codert_vm, containing the compiled-frame stack walker, JIT hash tables, decompilation, DLT and FSD support, and is excluded on RISC-V.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/codert_vm/CMakeLists.txt#L25-L38",
+          "version": "repo-lines-v1:sha256:9505e869a7b0f323aeab723c11a92733619097dd9f3d7a00ae25cc5a02c8f253:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwMzk4OTMyMWJhYjk3YjliZTFjMWU0MGJiZGUzOWIzOWJhZWI2MDE4Mzc4MThlNjczYTJiYjUyOTg4YmRmZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2NTQ5YTRmYmE4NGU1ZTg2YWFkOWI2NDkxZjY1MWEyMzQwMDIyMDdlYzI0ZDQzOGFhNmJlZWRjZWU1MmExYzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUyMGQ1OGYyMTQxMWM1YTYyZjliNDMwNjFhYmFjN2ViZWNmY2NjYzg5ZThkNmI5ZGY2MzYxYTQzZWYwYWFhZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjMWUwMTc2NjIyMDgyYjIxYWQzM2Q5M2ZlMDI0MTMyNWI3YWFmZjY4NGMxOTc4YzlkZmY5OWY0YjU3ZWI2NTMifQ"
+        },
+        {
+          "resource": "repo://runtime/codert_vm/module.xml#L22-L26",
+          "version": "repo-lines-v1:sha256:6d4f58cb414c76e6fb51317773626e3a501c0d8a418a8795d77427210ce9e0a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg2YTkyNjE2M2ZiMjkyNmM1NDcwNjhhM2U1NDNiM2ViZGE3ZGIyMzRiMzU2MDcwZTJlYmFjZjFiNjY4NDA2YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDAyMDFkNjcwZDM2YzgzMGQ0NzU0MDU1NzBhMzJlNmJhNGIwNTRiNzllNjA1NmNkNjE5Zjg0YzE3ODkzZDJlZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzdlNTUyNzFhOGYyM2RhNDgwNjBjNTM5YTgwYjk2NzUyOTFkNzZkOGRjZTEwMTM0MzE2ZTc5OWUxYjlmYjVkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzMyMGM1ZDc2YjFlY2EyNTRhOGY0NmRiY2FkZmI5YTUxMjMzZGJhOTgzZDZhMTg1Y2EwM2FmNWUwNWNhZmJjZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_df28b6c3c63c4b4cb7a5e43ca0c7c08a",
+      "statement": "runtime/jit_vm/artifact.c maintains an AVL tree of JIT code-cache hash tables used to find the J9JITExceptionTable for a compiled body.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jit_vm/artifact.c#L31-L80",
+          "version": "repo-lines-v1:sha256:e95700fdc84e1979e93ac5e4c8c1e3a9d19c6f5cd787d821654fad3d2441a312:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwYzBiMzM5NWNiZmJmMTBkNGZlMDg2Y2NiZWE2NmQ2ZmExZWExNmZjMzkyZjNlYTNhZjQ2ODA0ODEzZDVkYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwMzk5N2QzYTNjOGU5NDJhMWQ5YTM3NDJmODhhY2NlYjE5NGI5ZTM5N2Q1OGNiZmE5MjcyOGVkNjZiYWRlNmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1MzNjZWQ5M2M2NzcyMmEyOGZiODk4ZWNkN2I0NzdiMDM4MGI5OWYzOTIxNDNjZWIzM2ZmMGY1NzBmODhhYzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ed1224057e14346860e8f7370b2afa3",
+      "statement": "The OpenJ9 compiler memory manager uses JVM APIs instead of OS APIs directly so all JVM memory is accounted for.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/memory/MemoryManager.md#L23-L36",
+          "version": "repo-lines-v1:sha256:047c17c9b26cf45d825f001e97c3bbf44e23f410fa896b513c1d2e7830129065:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlMzZhMDcwNzQ4MDlmMTRjNzMxZDQyNDZmNTBlZmI3NWM0M2Y3MzQ0OTQzZTU3ZjRiODc4ZmZkNTdmZTAxMzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMzdiMGYyNTA3OGEzNmU1MjA3OWJiMjUwNTY1ZGEyYzZiOTNhMGEyNzQwOGQ4YTg4OTdhZGI2NzE0OWM0NGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkZmM1ZDBmODAwYWViZDQ0ODg1MTZlNDIyMWVmOTIyOGFkYjM0MDg2Y2VmYjEwZjEyMDY5YTQyODZmNmQ3Y2IifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

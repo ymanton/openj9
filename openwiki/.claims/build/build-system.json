@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:89cbf6a831aa2ea85862a79db184be80e0215c7be36f730a740b3f4388310c26",
+  "claims": [
+    {
+      "id": "claim_6c6c44007e954c0ca01fcb52f0e86e95",
+      "statement": "The default runtime makefile forces the OMR build (phase_omr) to run before UMA phases such as phase_core, phase_j2se and phase_jit and then includes the UMA-generated makefile.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/GNUmakefile#L23-L44",
+          "version": "repo-lines-v1:sha256:0d9c76d10c4cb50a62fd9f2c51619f33184b7e6cb7efcadc9759cfaa9f46a0d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhMThlMzE4NDQ5MTEyOWRlZmFiNGE3OWM0ZWQwMDdkMGQ4MDM3MjJhYTUzN2QxYmJhNzM2M2VhMjBiZGVmYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjYTg4MmQ4ODY2OWQyNGM0NTFhZTQ4ZTE1NjkwMzVjZWYzYzQzYjg3NDQxYjQxNWY2YTNmZTE4MWNiYjI1ZmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1ODcwMTAwYTc4OGU1OTI5MDkwYzZiN2Q3MWQ3YzYzZWU5YTZhODkwNTFhZmM5NzYzMjQzMDhkNDdhNzJlYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMDAxMTJhY2JkNDhjOGYwY2RiZThkYzBjZjE2ZWU5NzcxY2EwZWM2MDkzOTRmMDQ3MDg1NzlhYmM4YzQ0MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_77eeaae1a67447028f11ac152e77aef6",
+      "statement": "The legacy build path runs buildtools.mk with a required SPEC, builds the Java tools and OMR's tracegen/hookgen, and then runs the UMA tool (com.ibm.j9.uma.Main) to generate makefiles from module.xml files.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/buildtools.mk#L174-L200",
+          "version": "repo-lines-v1:sha256:eb9ed6c6e822d56ec7c2ce13cad594169ebef0731479946d11db4b76cc6bfb74:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3Y2FmYzJjMTYwNmQyMTBjZmM2MTEyZWRhNjEyN2JlOWY0MDQ2ZDA3ZTc5ZDgwNjk5ZTY3ZTg2Yjg3MTFjOGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyYmI4ZTgwOGNjZWIxYjBmY2JjNWI2ZjA5MWIyZDczYTkwMzI4YjFiNTdkMTYyOTlhOTQ4MzVlODljOWQ2ZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyYTM1ZjVmN2YwNmQ3MWNlODY1ZmFhYWNjZWFiMmJiNjU5YmJkMjgwNzZhZmM0Y2RjODU1ZDAwNzEyZGQ3ZTYifQ"
+        },
+        {
+          "resource": "repo://runtime/buildtools.mk#L30-L40",
+          "version": "repo-lines-v1:sha256:ec3eec335289f0ae86723ef3ba782f21862c005f9a08ec78c21796b2ba22841a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyZmQ1MDQ5MTdiOTI0Y2U0NjUwZDNkODUwZDQ2ZTdlODdjZTUwNjg1ZTM1MmRjYjJiMjQ2OGIzNjZhZmU0M2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMmM3YWNkZDQ5YjBjZjc2ZWI5NWI4YmU1ZDQwNzcxNWU4NjNmYTQ4ZWMzYzFkOWViNmNjNTIyM2M1NGM5MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0OTIyYzAzZDA1YzcyNDhiNmZjYjQxOWYwNDE4YTAwYmNhNjk5MTRhNGQ5NDBlM2U0MWY0Y2RlYzQwZDYyYTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3NjhmNTM1OThjODYyNGU4Y2UwZjAwNjMwMTdiM2RkODdlNDdjMzdkNjBmNTVhMDVmMGU2Mjg4YWRmY2NhYWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7716a34b403d4b74a39e0d08d4eeaa3f",
+      "statement": "The j9vm_shadowed_option helper creates a J9VM_* option that force-sets the matching OMR_* cache variable so OMR's GC build stays consistent with OpenJ9 feature choices.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/cmake/options.cmake#L23-L45",
+          "version": "repo-lines-v1:sha256:eb9c65ac64ce47cea902b9a0b629a4017772a44d91880fdeceb3a710ace1056b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3YWM3YWM2MjhkMWU1YTFkN2Y2MzYxNWU5YjkwZjc0NmFjYzMyZGQ2ZTNmNGYzYjY3ZWNiMTZiZmE2ZDA0OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmZDAxNzIwYjMxYjFkZTQ2MjA5MDBlNjZhOGY1NTY3MjM5NDBhYzE3MGM4MzFmMDQ0YmViZDBkOWEyZDg3MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU4MWU3ZDQ2ZDg2ZGIzY2NlZjc4MmY2ZWU2OTI1MGFjOThmNDYyOTEyYmMxZmJmNzgwNjAyNzRlM2JkNWJhNTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_756a7edbc78f457b98549e3127035a00",
+      "statement": "jilgen builds a constgen executable that is run at build time to generate oti/jilconsts.inc and oti/jilvalues.m4.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jilgen/CMakeLists.txt#L20-L52",
+          "version": "repo-lines-v1:sha256:504d484b9062e1e77e27b6c17eeac3b0e52cdea5b229019cc3c2f983fe5b10bb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5MDc2ZTA4NDlhZjU5YmJkNTcwODI0ZWJjNjIyYzViZmIyOWQ0ODk5ZmVlMzJmOGI4MWI3YTYxMGJiYTRjZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlYmMzOTg2Zjc3MDJhY2ExYzY5ZTkwYjk4MDVjYmI2ZmY5NWZhNDZlMGE5NjM3ZjI0NmVkNzIyZWJhNzU0ODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwNjQ2MzYwMzJiMWE0MTA4ZjU4Y2Y3NjJkMmUwZDMzOGY1ODgyNDg4ZWMwOGQ5ODA5MTBmNjg1MDFiZDNkNGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhNGZlMmYwNzk3MjZiOWYwY2M3NjRiMjlkNjE1MGQxZjk5OGQ5ZTgyYjkwNmY0MWNlNTU2YWE4ZDcxZjIzMjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f34d6ab3d7a240f19351427db9cc9565",
+      "statement": "Hook definition (.hdf) files that lack a more specific home are processed by omr_add_hookgen in the top-level CMakeLists, and OMR's omrutil_obj is made to depend on j9vm_nlsgen and run_cptool.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L129-L137",
+          "version": "repo-lines-v1:sha256:2646b3c05b9f20d4888780476f73234b9977ea36ef1981600e92b970338907f8:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc3MWI2ZDI4MWVhZWQ4YzU4YzVkY2RjYjA5ZGU0MTQ2MDRiN2U2Nzk0ZmM5ZmExMjgzMjU2YzYzMDg2MzFmYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjU3MTk5NzIyMzY2YmFjZDBkN2UzMDk0YzViZjA1NDg5NjM1NGMxMjZiYTIyY2QyNTA2NWE2MWUyNzI0ZDYzYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmY1YzYwYzIyODYxM2RkMjE1MjZmMzZlZDQzMjg4N2NkM2M3M2U2NzVkZjVhZDhkZTkxOTQ5OGJlYjhhMjEzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmNmY2IyZWNhZTQ0MjE5M2IwZjExYjM5MTI0NTlmMjEzZjJlNzY2NTBhNzliMGQyZjdmNDRlOTUyNzVkZGY4NyJ9"
+        },
+        {
+          "resource": "repo://runtime/CMakeLists.txt#L423-L423",
+          "version": "repo-lines-v1:sha256:cef739f0b70fcbee8fa90f569ef485be86884ccb85d5877b75efe282cedf8748:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VmNzM5ZjBiNzBmY2JlZThmYTkwZjU2OWVmNDg1YmU4Njg4NGNjYjg1ZDU4NzdiNzVlZmUyODJjZWRmODc0OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VmNzM5ZjBiNzBmY2JlZThmYTkwZjU2OWVmNDg1YmU4Njg4NGNjYjg1ZDU4NzdiNzVlZmUyODJjZWRmODc0OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTQ1MDQ0ZWZhODU1OTUxNjE3MmNmMWY4ZWJlNjY3MmI1MGUwNTg0MjU2ZTlmYTk0ZTg1OWZlOWNjMjM1MjMyOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTljMTIyODVjZGFhNGE5ZDNlMGUxMjI2Yjk3YWI4YjQ0NTJlNDNhZTlkYzFhMzZkYjgwMTgxZTBjYTAzMTZiZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ca71914602274ffeb8b1da8d982ce809",
+      "statement": "j9vm_gen_asm converts .m4 sources to .s files in the build directory, adding platform -D defines (LINUX, OSX, WIN32, AIXPPC, J9ZOS390) and caller-supplied defines and include dirs.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/cmake/J9vmGenAsm.cmake#L1-L60",
+          "version": "repo-lines-v1:sha256:5d7bc4b3922ddfce379867e50fd2189a167d885e93751ebf5326a7554ec55d59:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0YmM5M2JhOTY1NGNmZjM4NzIzOGQzOTNkM2RkODA4NmIxYjEzZWViMjFiM2IyMGNlNjAxMmZiOTI3YjhiMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxMDMzMDc3N2NhZGU1ZjQ4ZjNmMjEzNjZkYmM2M2U5YWEzNjE0MmIwNzE4Mjc0NDBhZmE2NDRiNTBkNjJjMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhZmE0NmQ2YzIyZTU2OWFhYjJhZTMxZGMyYTBkZmIxNDhkMDVlZGJlNWQ5YTM4ZWQ1ZGZkZTA3ZGY4MjdmNzQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

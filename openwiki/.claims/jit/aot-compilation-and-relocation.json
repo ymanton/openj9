@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1dff6b3176ae59bf4aa17b6480ff4098b6d8716d4c32063068a844fd8e2c99d0",
+  "claims": [
+    {
+      "id": "claim_2367484c26274b6a8a4fa69e4db00dac",
+      "statement": "OpenJ9 uses dynamic AOT: relocatable code is produced by a normal compilation during VM execution with extra validation and relocation data, stored in the shared classes cache, and loaded in later JVM instances instead of compiling the method again.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/aot/README.md#L22-L45",
+          "version": "repo-lines-v1:sha256:7807495f5760b73a90506f2168deee2761af448b0add2c07920ce0c2c60c1c09:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjOWU4ZTk0NzIwNmQ5MTk4ZTU2MTE4MGRjYzY1YTk5Yjc4OGMxNmJhYjdhYzcxOWYwNjQ0MThjODc1OTViMTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NjY4NTIxOTBiYjMyNGU4Y2FmNDVlNGY5YmYxOTc2YTdlMDM2MzA3ODE0OTVkMDhlOWM0YTVkZWNlOTBlNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU5YmMzODQ2NDdiYzIxOGQxYmQ4ZTliNjdkNDdjNjE2NzA0NDM2N2YxY2UxNjc1NDA0NDFlYzQ0OWY3YjNiZDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9b9ea924d2f84b4491e1f464267a5d6b",
+      "statement": "The Symbol Validation Manager assigns environment-agnostic IDs to classes and methods and records how each was obtained; at AOT load the same queries are replayed in order, mapping IDs to values in the new JVM and aborting the load if any value conflicts.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/aot/SymbolValidationManager.md#L22-L110",
+          "version": "repo-lines-v1:sha256:6c7fc0d4f7101e4c49e0c9fb4b38c0b52ae0faa385f29952dba1d98a7a6772c2:eyJzZWxlY3RlZExpbmVDb3VudCI6ODksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZTFlMmFiZDgxMGI0NGYzMGE0NWJlYmJiNGYwNTBiNGU2NGFjMzZjMTJhMmVlYmI5NTM4M2EzOGJlZmUwMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NjY4NTIxOTBiYjMyNGU4Y2FmNDVlNGY5YmYxOTc2YTdlMDM2MzA3ODE0OTVkMDhlOWM0YTVkZWNlOTBlNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhYzZkNWJiMmE4MjgxODc2MWMwYzljNTk0M2MwNWQzYjIwZmVlNGJiOGIyZjdkODYwNzcxOTIzNmI5Y2MwZDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9f0060c68edd4e04b09f5d29da0e8d0f",
+      "statement": "A class chain is the list of ROM class shared-cache offsets for a class's superclasses and interfaces, and AOT load compares a candidate class's ROM classes against it, failing the load or disabling an inlined site on mismatch.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/aot/ClassChains.md#L22-L75",
+          "version": "repo-lines-v1:sha256:977efeba0cbdd546876258ec7b5a50a6ebaa4eabd28e9c3f4a29629808a14395:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NjY4NTIxOTBiYjMyNGU4Y2FmNDVlNGY5YmYxOTc2YTdlMDM2MzA3ODE0OTVkMDhlOWM0YTVkZWNlOTBlNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllYmQ3OWEzMjgyNTIwNWU4M2E2YjQxMTQ3NDFjMmEwZjZhN2IyMWFhZGM2MTE0NzMwMzJjMWQ5NjQ3MjNkYTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ede9c62fea94e6aa068b0f5997a2b74",
+      "statement": "Inlined-method relocation records are emitted in reverse order so the first inlined site is validated first, because later inlined callees may only be materialised from earlier ones.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/aot/InlinedMethods.md#L60-L100",
+          "version": "repo-lines-v1:sha256:b21c2cdf930fc391b91e9cf6a2c08b18200d094db4cb300609f85ec8abc10b07:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzNTNjZTQ2MWRhOTRhNjA5MWJiYWVhMjVjOWI4Yzg1NDNmMTZmNGMwYjdjYWNmNTQ4Y2FlZmQwZjAwMjFiYWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MWMzODAwZDliNTU1MzBhZDgxMjA4MjcyMGEzNjhkYzg4MzFiNGJlZjA2ZGNkYzM0YmFhYmIxYzY2OTJlOTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiOGFkYzg5OWJiOTJlZmFkZWEzMmNiOTAyYTE3NWMxNWNiMGM5ZDU1ZmZjMDgxMGMwNmEzODhiMjM3YTZlOWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjYTQyZjFhMzZkZjQ2MGViYzYyNDRlOGExNzZlOGZiZGM0YWFlYTBhZjQ1OTVjYTBkM2E5ZTgzODM1NTJmNjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_264e1b8b1ba04ec5864f629fdb636e15",
+      "statement": "Count-based AOT loading gives methods with a cached body a lower initial invocation count (-Xaot:scount, default 20), whereas dependency tracking (-XX:+TrackAOTDependencies) records required class load/initialization dependencies and loads a method once all are satisfied.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/aot/LoadingByDependency.md#L1-L60",
+          "version": "repo-lines-v1:sha256:38d604fe2a551c03dd5970b2b5e39c9df1576bb94dd5ff0ad6311e707814d39a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkMWY5MWE2ZjU4NzA0ZDU1NmM2NGEyMTBhNjY5Y2Y4ZDhlMGFmNDNjYTFiODgwZjcxMzlhMDU2NmU1ZmUxY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkMmRmMzQ2YmY2YTJiNzE0ZTYyYTQ0MmY2MGE3NmY4NDAwYzI4NmQxNjMwOWQ4MmUwNTg3Y2VlNjg3MzI1ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2ZGE4OGFjMzYwOGI2MzNkMDM0MmE3OGMxOTYxYmRjMWMyNGE0ZjA2MjMzNGJhZmZmMmM5ZWMyZGVhNzU2NzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6f2878fa85b64ae6aab8bc2250d09f45",
+      "statement": "TR_RelocationRuntime validates and prepares AOT code in prepareRelocateAOTCodeAndData, applies relocations and metadata fixups in relocateAOTCodeAndData, and performs relocationFailureCleanup when a load fails.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/runtime/RelocationRuntime.cpp#L254-L300",
+          "version": "repo-lines-v1:sha256:70fd8ee64ac50c2b41be5fe7259c944a2f282737c44d76598880e21f91cb9a50:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjN2VkNzQyNmQ4ZDA5MzBhZWZiYjg2ZTUxYTBhY2UyNGVkMGI5YjQzNDIxYjJkMGFmYWQ2NjA5ZGRhMjRlOGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYzI5NjJkOWE1MjZmNWM0NDg5ZjQ0ZjE5MGFhZmZjODVjNDkwNmUzNmRkYjQyNWE5NTM4NTY4ODkzZjI0MTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkOTA4NDczYmI0MWNlMzBjMmY4ODA1MmJlOTY3MTUxNGFlZWQ2YTBkNGE1MWFlZDkzYTBiNzQ1ZDg4YThlYTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjN2YxYzlhYTdmZGFjMWNjNjI2MjI0YzllMjgyNWZjZWRjNmVkNTFmZWRjYTQ1M2NlODk3ODdhMjE0ZWViZDgifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/runtime/RelocationRuntime.cpp#L493-L570",
+          "version": "repo-lines-v1:sha256:407f5fdc1cd274077445032ac68f6e75acf6108c278fcc18a373869563d7b1dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxNTgyYWJhOWQwYmUyMTMxMTMyYzU4NjExYTk5NGYyYmNjMjI4YTViOTg4OGMwZDUyNGIxNzUyYzg4NGQ4NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZjRlNWU0NDY5ZDAxM2Y0MjI3OGMxNjdmOTdlNjEzZjFiY2IwMjRkNGE3NjVjZTk4Mjk5Mzk5ZDcxODc4YjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4ZTA0NTVhNjk0ZWE4OTVmMDdmOTcxMjRjMjFiOTJmYmZiZmExMTY1ZjdjMzI3NDFiMGNkMDEyNWMwNTg3YWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2MjkyMDI3NTYyZWFlYzM5Zjc4MTU4MjVkMjlhNWYwNjYxZWMxMmMzMGY5MGQ3ZWRlYTcwM2MwNDZmMTc1YzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_58966dc9dbb242beae156c84e1beede3",
+      "statement": "An AOT header with version, processor and feature-flag data is stored in the shared cache and validated before AOT code is used.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/compiler/runtime/RelocationRuntime.cpp#L873-L1050",
+          "version": "repo-lines-v1:sha256:28b0034f1ce408553e37bc39fed6862a9b019f50d9472f22b876f6011334092f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTc4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI1Njc2ZDMxODUxMGQ5NTJkZjFmN2I3OTU4OTljMzY0ZmY1Mzg3Y2JmOTA4MmU2YjgwY2RjYmUxOTkxNzI3MWIwIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiYWVmMTEwYmU5MDRjN2U1NWQwZDI1MjMyNTNhMGViNWMyMjkyMDg3OTVmZDM1MWJlNWQ4ODQ2YTE0NDQwOTVhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI0YzZmYjRlOWVmMjU4OTc5OTYyODc1NmQ4ZDUzYmU1YTk2Njg4OWE1ODFiMzBjYmZlYjljOTgxZTdhNjA5NTM5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkNjc1MzBlNTkxODQ4MTU0MTE0OWVkYzUwM2NhOGUyYzRhNDlhODUyNGIxYzczMjY0YjdiZTg1ZWRmZGY5N2RhIn0"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

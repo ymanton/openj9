@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4cdee48458d5ac322630a9786f2bc87e5864f40faff96fc6eb5628a5be4dd2a9",
+  "claims": [
+    {
+      "id": "claim_32e2856c7772444dbca4870634238acc",
+      "statement": "The native JCL support library jclse is built from runtime/jcl/common sources and linked with sunvmi, omrsig, j9hookable, j9thr and utility libraries; its tracepoints come from several jcl*.tdf files.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jcl/CMakeLists.txt#L20-L100",
+          "version": "repo-lines-v1:sha256:a85edc79db5597f875d12b74ef59bdbd9e8e8461851faa37d189192cb6043fcf:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5MDc2ZTA4NDlhZjU5YmJkNTcwODI0ZWJjNjIyYzViZmIyOWQ0ODk5ZmVlMzJmOGI4MWI3YTYxMGJiYTRjZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3ODdjYmJlMDIzNjEyMWE0MTNhNDZlMTg5Y2NhOTY4ZWYzZmJjMzdiNjY2ZmViNDdhYzllM2U4ZjM5N2YxYTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwNjQ2MzYwMzJiMWE0MTA4ZjU4Y2Y3NjJkMmUwZDMzOGY1ODgyNDg4ZWMwOGQ5ODA5MTBmNjg1MDFiZDNkNGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3OTM3MmE5ZjVjODUxZDJkZTc3NjkwYTY0NGY1MmU0ZjlkZWIxN2JjOWNjZGQ0YzM0Yzg2NDk5OTFiZjE2MWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5b8937fa63d240ea855737dec4658a21",
+      "statement": "j9vmconstantpool.c is generated at build time by the VMCPTool (com.ibm.oti.VMCPTool.Main) from oti/vmconstantpool.xml, the CMake cache and the Java spec version, and all targets linking j9vm_interface depend on this run_cptool step.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jcl/CMakeLists.txt#L56-L90",
+          "version": "repo-lines-v1:sha256:9faa00bc624d32c5203acf6ab6d1093da2f13003ee57b1594fb345b0bf6b56c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiNzA0Y2VlZDk4YWViZGRiODIyOWYzMTNhN2E5OGI1YWUyOWNlMTExNzljZjgwMTM5ODE3NzZiNTI3MTNkOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4NTFjZDg5OWIyY2YxZDA1ODM3YmM0Y2YzYzY0MzFmM2MzOTQ3YmRmM2JlZjVlYTRhY2NkNjM5ZjczMzA3ZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5ZjEyMDc3NTQ0MWYwNmI3MjQ0OWFhYjJlODA0ZWNjNzFkMTZiMWJjNTg0NDEyNDBmNjYxYmQ0Y2UyNmMxZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlMWU1Mjk1MjRhM2U2YTZjOTdiNmY4OGEwYTAzNjMxOGRjMDhhNWYyZjc2NWEyOGUzZTQxMTlmNDAzOTdiNjIifQ"
+        },
+        {
+          "resource": "repo://runtime/oti/vmconstantpool.xml#L1-L60",
+          "version": "repo-lines-v1:sha256:e464afc15f3294e634b600c16216b53d24e89723666554eb229ef2715ccac344:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlYjY0MWRjY2YxMDYwY2Y4MjgzMTc3OGFiMDRiMjcwYjk3YjI0NzgwZDA4OTVkNWIwMGQ0ZWIyMTdmYzhhMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlZWM4ZGNlZDZmOGNjY2ZjOGI5M2MwZGVhOTRlNGJmNzI0OWQ5NDRhZmIwNTk1YzAwMDY1NmE1ZjlkNmI3ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2YjY5MWYzZWY2Y2ZlZmZjZWE2YjQ0ODdhZjY2OGY0ZGZiODhkNzJmMTY3Njc3MTI5NTgzYTk2MDdiY2NlOGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5cee6d9ef57f425b9cd5aaded0ab4b38",
+      "statement": "jcl/jpp_configuration.xml defines JPP configurations that list the jcl/src module source paths and feature flags (such as CRIU_SUPPORT, JFR_SUPPORT, INLINE-TYPES, OPENJDK_METHODHANDLES) used when preprocessing the OpenJ9 Java sources.",
+      "evidence": [
+        {
+          "resource": "repo://jcl/jpp_configuration.xml#L25-L75",
+          "version": "repo-lines-v1:sha256:007e0a834c9b47cba18a14045128285421d94542c7c60d1b6fc93e9e88743dc3:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0ZjMxYTk5ZDk3MzgwYTcxNmFmNzNkZWNjNDkyM2FkOThiM2M1ZThjMjVkMTAzZGM1NzYyNGMxM2Y1OTdkN2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5NzJkYzg2NTdlNmI5OThhMzhmY2Q1ZTg1MDJlZDNjMzAyZjkxNDgzY2ViYWFkNmRkYThlMzlmMWM4ZThjNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyMWZjNTk0ODBkNWRkZjMyY2QzMDRiYjQ2NWQ3NGY5ZGNjOGEwYzU3ZWJlNzQ0MWVjNjRmODNmZWEzYTk3MzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2df4c80c4b1b4e3fb581fb44133935f4",
+      "statement": "The JCL library's J9VMDllMain initialises unsafe memory tracking at ALL_LIBRARIES_LOADED and runs scarInit and completeInitialization at JCL_INITIALIZED.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jcl/common/vm_scar.c#L321-L415",
+          "version": "repo-lines-v1:sha256:958b1c9dd2920294868fcb097e106bad188ce6f232ca3ba33e52d7e32e72057a:eyJzZWxlY3RlZExpbmVDb3VudCI6OTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNGNmMjFmY2Q0ZjA2ZDUzMTNkNGY0ZjM1ZGUxN2U2Mzg4MGQ2NWU5NWM1Mjk4OWJiMjE2NTVkMzNkYzIzYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1YWEzMzljN2Y1MzE1NmRjMjVmODkxZDc0YzZkZDM2OWE3YTBmYWJiNjM2ODAxZDQwMTA1ZTA0ZGY5NjRmY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhYjNhODIxY2ZiZGFhODM3YmM1MWQzY2JjMmYzMjQyNzMyNWI3ZDA3MjgxNGI0MjNhMGY3MTZlZGJmODc2ZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTI5ZTkxZTBmOTljM2U4MjVkZTY5YjQzNWZiNjQ4NGQxYjBhMWRmMmY0NjU2MWFiZjFhMjlmMDQxODhiODgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5a58eb7f3af04a45891c71d8a74ad2ef",
+      "statement": "sunvmi implements the Sun VM interface (JVM_* functions) used by OpenJDK native libraries, with launcher-side forwarders provided by the redirector.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/sunvmi/sunvmi.c#L22-L45",
+          "version": "repo-lines-v1:sha256:c61c3c10a137ada2a501c7348c96228d3b8f674eed907eaced96e32ffbb81c42:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0Mzk2YzcwOWViNzM2ZDZlYTdmZDBmNTUxMWZjNDU2YTNhODc3ZmE5ZmNiZWIzNDU5YzMwOTIwZGI0YTI4YTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5NzJkYzg2NTdlNmI5OThhMzhmY2Q1ZTg1MDJlZDNjMzAyZjkxNDgzY2ViYWFkNmRkYThlMzlmMWM4ZThjNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4ZWI0Zjg2M2NlMzg1MzQ3ZTcwNzlhMjZlMjc5ZTk4NTY1Mjg3M2IzYjg5MTA1NGM1MGNhODY2NTAwMDFlNDgifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

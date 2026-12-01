@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:6b765542f6d009ab0190280fa0afdf9aa3f95d7c5991d8b762224c9e76c472d9",
+  "claims": [
+    {
+      "id": "claim_b3b0b833d5194c9eb34008a84394c3ee",
+      "statement": "CRIUHelpers.cpp is built only when J9VM_OPT_CRIU_SUPPORT is set, and the snapshot-specific OutOfLineINL_com_ibm_oti_vm_VM.cpp is built only when J9VM_OPT_SNAPSHOTS is set.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L214-L218",
+          "version": "repo-lines-v1:sha256:a776ec4c09c594da1e2bf2ac7bad3dabf29c5368a99278c329d47f1aa89cff66:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWUzMTFhZTBhMTRkM2M5MjBmNTI2ZmNhZmM4Y2JkNDViZTUyYzJkNTNiMzYwZjUzMzcyZGUxZmE5NjIwZmEyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjQzNTcwMmE2MTI0OTY3NWU4ODhkMTIxYzA5Y2ZiZmVjOWEyNjg0MTAzOWY2NTUxNTk0YWIxNWJjZjkzM2FjNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGY1NjljYjQ0YzAyNjM4ODk3ZDk3ZTU4OGI4YTMzNGRjNGNkZmU5YmM2MjQ1OTc3ZDI4ZjE3NDY2ZjdhMjhjYyJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L234-L238",
+          "version": "repo-lines-v1:sha256:f25140fa2c7297618d6fbe1e56ba9c0ce69272735ee02e59f9227e4cc5e0adac:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjYxZThhNzQxYjcxZGMwM2MzZGYyY2ViM2YwMzY0MjdkYTdlYmM3OWQwN2VlMDNkYmM3YjI2MmZjYzkzYjUzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM1MDk5ZjNkZGRkMjg0YzJmYjU4YmU0ZDdmZWMyNmRmY2U2OWY0ODQ0OWQ5M2YxNTJhODQ0YTM4MjVmZGEyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjlkNzA2Yzk4MWNlMTM2OGJjNDg2YWM0ZDYzYWZlZmU3MDM5ZGUzMjdmYTIxZWM0MjNhOWM1NGNjZjQwYWE2ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a83d9f04634a41c7b07e8cd7d190975b",
+      "statement": "criuCheckpointJVMImpl runs the Java pre-checkpoint hooks, triggers J9HOOK_VM_PREPARING_FOR_CHECKPOINT, runs the internal checkpoint hooks, then calls the criu_dump function pointer.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L1907-L1924",
+          "version": "repo-lines-v1:sha256:c922240c265c457042623247bd5ee0a16fe690ea3faaac485ebcd37b2da5d716:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2YzE5ODY1ODA0ODQ1ODFlZjY1N2Y3ZjYyOThjMGM1ZTBkNTQ0YTYyYTZhMTU2NDY2ZmM0MzUwYjYxMzc4NGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlZmUxNGEwNTRiNmY2ZjJiMzhkNjVkMWI0OTY5MjJhMjZlNjg5ZWFlYmJhYmQ3Mzg1MmEzNzk3YTI5N2I5MzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmNDk1ZTMxNDAzYTk4ODY3ZWZlY2NmMzJmM2JjN2U5YWYzM2M4MDVhOTZhMTcyMDAyYmUwOGQwYjhlNmRlY2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4MzFjNjMzYjJjNjhkZmFmNjc5MmMzOGU5NmExN2YwOWIzYzk3MzMzNmM4NjMzMTEwMTgxOTRkZjgzMTNmNTMifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L1939-L1939",
+          "version": "repo-lines-v1:sha256:fd3818310a6e573e842484bf6c57e58c40fecdbe71313b39434d65785c6a327e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQzODE4MzEwYTZlNTczZTg0MjQ4NGJmNmM1N2U1OGM0MGZlY2RiZTcxMzEzYjM5NDM0ZDY1Nzg1YzZhMzI3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQzODE4MzEwYTZlNTczZTg0MjQ4NGJmNmM1N2U1OGM0MGZlY2RiZTcxMzEzYjM5NDM0ZDY1Nzg1YzZhMzI3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTRiMzMxZDkxNzc5Nzk4MWE2YmQyNjgwNTQ0MmY2OTQxZjc2ZDJlYzYyNDg0N2YwYTgwNDBiOTI4OGMyYjUzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQyMTRiYzU3ZGVhMGRmMjk5OGUxMDQ4OTk2ZDgxNTU5M2JiYmQ1N2UyNjQxMzcwNTJjY2NiY2ZjYzMwZjVmNCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L1978-L1978",
+          "version": "repo-lines-v1:sha256:4ec2292914b662007ec4681ef8d8f19691dcd7bfe639d3edda364229021ebe57:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGVjMjI5MjkxNGI2NjIwMDdlYzQ2ODFlZjhkOGYxOTY5MWRjZDdiZmU2MzlkM2VkZGEzNjQyMjkwMjFlYmU1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGVjMjI5MjkxNGI2NjIwMDdlYzQ2ODFlZjhkOGYxOTY5MWRjZDdiZmU2MzlkM2VkZGEzNjQyMjkwMjFlYmU1NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODc4Njk1NGEwYTRiMDM1NWRjM2NkY2MzZmY2M2Q1NWQxM2UzZjVmOTczNjY5M2Q0YTM0NWNjOTNmNWVmNTZlMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmFiNjczNGVjYWFjMmQzOGJhYzdmNTNkMzE5YjcwYTc0NjdkODViMDE3ODM3MDdlNzI4ZDk0MWRlOTU4Y2NiNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_37a8ec4f491d4880ba21d50808a40f29",
+      "statement": "After the dump, the restored process loads restore arguments from an options file and environment file, runs the internal restore hooks (which trigger J9HOOK_VM_PREPARING_FOR_RESTORE), then the Java post-restore hooks.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L2039-L2066",
+          "version": "repo-lines-v1:sha256:c92e3735b6bafaa751bbc58c0d2e5b614f27c316ae0fec1c03fb96a4ac6bdaa6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MTg5NmU5NmU0NWUxMmVmNWYwZDMzYjEzM2UxZWRiODU2NTc5MGQ2MDM3NDMyYWZhOGFlMzUxNTg0NDg1YzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4ZTQ2YjE3NzYwOWFkOGQzZTFlYWQ0ZGQwNzBmZjUxZjBmMTk0ZGY4OWU0NTRjYjExZWRiNjllODAyZjEyYzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3NGU4ZTg4YTM5YTAxNmI5Y2QyMjJiZDEzYWNhMzU0ZGRiMWU3OTFkN2ExNmY4MmU5ZmZkYzc4YWQ4NWQ3NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNGI1YWJjNjU2MDllNDMwMTMzNTQ3ZGZmYmIyNjRlNGYzNTg3NTEzYTZkMzdlMTM2Yzc3NTJlNDhlMzVmOGYifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L2131-L2131",
+          "version": "repo-lines-v1:sha256:4d439c9d4e9a462401b69da81ae06dbacdd8f58bc25f615199306cae72da532c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ0MzljOWQ0ZTlhNDYyNDAxYjY5ZGE4MWFlMDZkYmFjZGQ4ZjU4YmMyNWY2MTUxOTkzMDZjYWU3MmRhNTMyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ0MzljOWQ0ZTlhNDYyNDAxYjY5ZGE4MWFlMDZkYmFjZGQ4ZjU4YmMyNWY2MTUxOTkzMDZjYWU3MmRhNTMyYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmNkNTg3OTdkZDc3NmE5NmY0NjBmNmFjYWY1NzhmNjE0OGU3NzAwNjYxODlhMDE0NzUyYjM1YWQ1NDg2OTIyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjJlY2JiN2Y3ZjRmZTQ5ZTFmMWE0ZTIxMWZiYzU5NjcwNjE4YjRkZGYwNmNiZDFkN2E2YzIzOTllMWUyZWQzOCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L719-L719",
+          "version": "repo-lines-v1:sha256:2cbf5b6c28892725b156c9c44e31740a98c4ec7f22664eaf1487939a72d8fdb0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmNiZjViNmMyODg5MjcyNWIxNTZjOWM0NGUzMTc0MGE5OGM0ZWM3ZjIyNjY0ZWFmMTQ4NzkzOWE3MmQ4ZmRiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmNiZjViNmMyODg5MjcyNWIxNTZjOWM0NGUzMTc0MGE5OGM0ZWM3ZjIyNjY0ZWFmMTQ4NzkzOWE3MmQ4ZmRiMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTJkMDUzNTkxODkzMTI2MDI5YTc2YjU3MjM0YTE1M2FkZTM4NjEyMzIzOWJjMDExZjgwNzk3YTA5OTU4NmQ4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjdjYjExNWJjNWU4NTlmMGZkYTZhOTNkYzdkZDU5OTA4NTAwMWIyMjRjYjUzM2Q1YzY5MDQwOWQ4MWI0ODU5NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3709080858424ae89de2ad71a64de36b",
+      "statement": "Before checkpointing, the VM walks thread stacks to ensure no frame is in a not-checkpoint-safe method or class initializer, retrying according to checkpointState retry and sleep settings.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L1338-L1370",
+          "version": "repo-lines-v1:sha256:6091c665729198ecae04090ebf117537bd9e2b466b9faad0b2db56e58d2a97d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5ZDAwNjY3NjAwNTdkY2M2NWFjMDZkZDdjMTI0MTYxOGE4ZDRiZTI0ZGY3NTFhYTM0ODAwNzVjYzBmOTQ1MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiODJlZjY2NzUxZDQ4NjVjYTQ3ZDcyYzgzZDBkNzVlMzU1MjE3ZjIwYmZjYjQ2ZDljYTE1MDgzNDA2ZGUyOTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg0N2RmMjMxZGNkZDdkNWZjNDg5MzllZDQ3Mjk3MGQ0N2U2ZmViYWE1MWUwMTJhMDcwNDE3NGYwYzg3YzIxMmYifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L1700-L1710",
+          "version": "repo-lines-v1:sha256:e0dea97c4298e26e518408c759d790571f3f0c666cbdbfeb7823d698ac679bf4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlODJmYmRhNWZlOTQ1YWNlOGU4OThlMDU3ZWI3NDA2MjY4MjczMTdiM2UzMGJiYzg0M2FkNWUzNzliY2IwZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0NjhkOWEyYmRiYjYwZDU4ZGYyZDgyMmE2OWNhMDJkNzI4ZjE0ZGUwNzY4NDk5NThkYTJkNmM0NTM0OTk0Y2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkMjRhYjNkZTE4YzI2MmE2NGIyYTVkMjkyN2FhNGE1MzFhNTE2YWVjMWFmNjQ5ODZlNDM4Y2U1YjIwZGI0NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlhYWZiOTkwMWFhNGFhNWFhZWM3ODcwZTRhM2U5ODQ4ZTZhMTNhOTJkZTUxMGU3MWUzMDcxZGFkODkzMThhYzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6b2226515b7147278941e7ff0cabe734",
+      "statement": "The VM registers internal restore hooks that reseed java.util.Random, reinitialize trace, -Xrs handling and dump agents, and disable the shared class cache.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CRIUHelpers.cpp#L547-L556",
+          "version": "repo-lines-v1:sha256:7bc009035fc1715486115aad951b850652bdd4dcebeee448415a0fa58cc97f94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzNTI2MzY1ZGRmOGM4YTU0NTMwOTc2ZDNhMzQzZWQ3MmE3YjU1OTg0YmE5OGRhODEwMWM4NzBiMDYzYTQzODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4N2JmOWYyNGFlYmQyZjM0Y2U1NWZlMzgzZjM3ZmY3NTAwMjI5N2ExZTgzNWQwMzlmNmVlMjJiMjUxM2Q3MzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwMjFjNTUzYmVmYzRjNTFiMTk0YTUzYzhjZjJmYmVhYmY4MWQ3ODFhZjNjMjRlZWU0NDgxM2I0YTgwYTY4ZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmOGQ5OWQwNGU0Y2Q4ODYxYzYxZGJhZTcxMmM1MTNmYzllMDFmNDNmMmY1ZDQyMzAxNmNmOGYwZGM5ZmUxMzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_12aea872f2a2413d887afe3b5d2f6c49",
+      "statement": "The JIT registers jitHookPrepareCheckpoint and jitHookPrepareRestore on J9HOOK_VM_PREPARING_FOR_CHECKPOINT and J9HOOK_VM_PREPARING_FOR_RESTORE, which call TR::CRRuntime::prepareForCheckpoint and prepareForRestore.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/CheckpointRestoreCoordination.md#L40-L60",
+          "version": "repo-lines-v1:sha256:fdd5432ad4ed0763961f0c8c4bc3c77f501ef090b6551e707b33c777821a443c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4YWViNjExMTE0MGQ3ZDRiOGVhZWUyY2U5OTk4NjQxMzQzOTNmZjZlOGMyN2Y0ZjYzOTkxMjEzNThhZTAzODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMDc4ZTNjY2NmYWY4NWEwZTNiYzgwM2Q2YzBiZDI5MDVmODMyM2ZmZjNmMTVjOTM4ZmQwZGMwNTM5NjAxZDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNjdhZTU1ZWQwNTZkY2M2MTRjNGIzZjNlMTFjMTk2MDRkYjJiMTcxNmVhNzI4OGIzMDA3NThlMjI4N2ZkZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIwZWFjMjZhMGVhZjNmYmNmZTFmNGNhY2E0YzFlODliMmQ4Yzg4NjNjMTM2NDBjNTE3YWMwMzQyYjkxOTgzNWQifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/HookedByTheJit.cpp#L1858-L1869",
+          "version": "repo-lines-v1:sha256:0a42868f611fa423ade6b87a5f74b7ca4e1eed235cd35b270c5a94b643cca8e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5OTVhYzI2OGY5ZjM4MGRmODIzMWI5ZjFhMjFkZTA5OTY4NTM4MzNlZWUxNWRiOTZjMzBiMmU5MTExY2I2NTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3YzBhYjI4Zjk3MmNiYzBmOTA4YWM5ODI0ZjQ3YjNlOTMzZTlmYTVkZjE5NjRmNTBhMDQxZTk3YjMyYmNhNzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmZjVhZWNmZDQ5ODA2MTVhZDI2NmJmNTk1MzQ1ZjNlMmViYmM5YWM2YTAwNmZlN2I3MjI1MjlmZTc3MzkwNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyNGZkZWQ4OWJiMWFlZDUyMzlmMWI5ZTI2ODk4ZjcyNTNjZTcyOTM4MTMzZTBkYTVhY2M3NDA3NGQyMDU1OGEifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/control/HookedByTheJit.cpp#L7674-L7677",
+          "version": "repo-lines-v1:sha256:2ea2bd0ba5beeb5873f3cde667b4212a85e5ed62edb23fc53b426420b8b96dac:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ViNGQxZTQzYmQyNTMwZjZkZjk4Yzk3Njk2OTk5ZmUwMWVjNDIyMzdmOWIyMDdmMzYzNGM4NDA1ZmY2OTA0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFmNTQ4YmEyZTU4OWMxN2ZkMzZmMzkyMTVjNjMwOWE1M2I4YjQyOTg4NWNiOTYyZTBkZTM2M2ZhYTg1OTE0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODBiZDFiM2VjOWIwOTdmY2FiNGNlN2YzNTk0YTliY2ZmYzU4NWEzNDZhNzY2ZmJkYTBjNDgwMTM3N2QxYmQyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWNkMDEzZDk3NWFlZmMxMmIyODEwNGQzYzVjYWI4NWM3Y2ZlYTUzNTJiZTkyMGVjMmNjYjZmYWNhMWE5MjgxMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c6abb7af49ed4b808b831738de4fbf6d",
+      "statement": "prepareForCheckpoint compiles methods before checkpoint unless disabled, suspends compilation, sampler and IProfiler threads, frees JITServer SSL context if present, raises the ghost file limit, and marks the checkpoint status ready.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/CheckpointRestoreCoordination.md#L62-L108",
+          "version": "repo-lines-v1:sha256:d77cf53478e5c823b965a17e1ee68c10ebbda529da350d7ee0ae3f930a4241e9:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkZTI1NmNkZTJlMzQyZTU5MDIyODY1ZTRiZjkxYWY0YTUwZTI0YzNiMGE5MmUyNGEzNjBhMDdjN2IxNGQ4NmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3NTM2NjlmM2QzOTZkY2Y2MDEzYjBkZGZmNTBkM2U3NmVlYTlmMjRlYjVkZTUzZDUxYzZkNTRiMDgzMWE2YTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlY2IyZGJmMzYyZDM5YTgwMGM0OWMwNzA3YTcyNWVhNDg5M2E4ZjA1YmQ0NTkyMDJlNGNlMjkwMmMyMDIxZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxNDcwNGIwN2VmNTMzYTg1MmRlZDg3OWY5NmNkZGMxMGFkOGU5OWE1Mjk5NjI4MzI2NjAzZGQ2MTQ0ZDFiN2UifQ"
+        },
+        {
+          "resource": "repo://runtime/compiler/runtime/CRRuntime.cpp#L644-L712",
+          "version": "repo-lines-v1:sha256:4791a12d42b9fae0f9496d3a448e823718901b97dfc9210cd3cd9b171f09a13e:eyJzZWxlY3RlZExpbmVDb3VudCI6NjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhOTcyYjMzZmI1ZWI3MzJhMmQ0NWU4ODNiZmIwMjlkZDUxNTY5M2JhOWU2ZGUxNWVlYjlhZGFlZWU3MDc2ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmYmE0MTM0ZTdmNGViNzVkZGY5NWM1OTE3NWEyZjkwN2Y4NjE3N2NkZWNiOWVjODRmZjY2Nzc0ZGUzNDk0MjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5ZTc2MzU1Y2YxMTk5NDgwYzNmOTk4MzZiMTQ4NmM4NDFkODkxZmFhZDkwNGM2MDhlMDkzMDIyZDM3NTdhZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyNDNmYjRjMzI1NmVhZGU1ODZiNjFiMDZjNjNhN2RhZjcwNTM3OTkzYzAxNjU0OGIwNTY3YzU4NzIwZTM0NDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_13757e958ed3432e9118c6fb08b0f997",
+      "statement": "TR::OptionsPostRestore processes restore-time arguments from vm->checkpointState.restoreArgsList, searching -Xjit/-Xnojit/-Xaot/-Xnoaot first, and -Xnojit on restore invalidates previously compiled code.",
+      "evidence": [
+        {
+          "resource": "repo://doc/compiler/control/OptionsPostRestore.md#L23-L62",
+          "version": "repo-lines-v1:sha256:23f096faee67abb888fd907d8c206702c5ca21091ef799a3276db4e909d13ea7:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3NWRjZTBlOTk3MDc1MjVmZDdjYjA2Yjg2OTFmZjVkNzgzZWY4ZTExNWViZDQ3MTY0ODg1ZWRiMmU0MGM5MDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2NWE4YmFlNzE2OTE0ZTk5ZDRiYjE5NjZhYjliOWQyMDZmZjBjMmQ3NDBiNGIwMmY3NzM3MWMzNmFjMWUzYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZjgwMzI4YTkzZjBmMDE2ZTE5YzYwZTcwN2VmZGQxOTI4MzRiNWRjMGYyYjFkZDE2ODVjZTRlMDVjM2Y5M2UifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_40ed008670e34ecaa48e0328d871e3c6",
+      "statement": "VM snapshots use snapshot-run and restore-run modes (IS_SNAPSHOT_RUN, IS_RESTORE_RUN, enabled with -Xsnapshot=) implemented in VMSnapshotImpl, which reads the snapshot file and restores saved J9JavaVM structures on restore runs.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/oti/j9nonbuilder.h#L7445-L7455",
+          "version": "repo-lines-v1:sha256:67c869c26a1d6033abf990f5e00d1de1f51691d160b9d0922ccc8351ce742769:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzNjhjOGRlZmNkMzk3YzgxNzFlMDE3NTJkMjE3ZDZkZjY1ZDM2YjM0MjE2YjcxNmJkYTkwMjRlNTAxNmRlYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3OTRiMjc0ODI3NWMyODZiOTRlNjQ3YzM0YzFkZmQzYzNiMmMxNTgzNzY0ODQxMzlkMjUzOWNkZmU0ZDNjMTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0NDEzMWMyYzY0YjgzNTYzNWE2OThkNzkzMmE1ZWIyNjNiYTRiNmUxY2E2MTI5NTdhMWUyMzVmOWRkNWRmMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlYzkwOGYxMmU0YmJlNjNmMDk3MThmZWI2ZDdhOWU5NzU1OTc4YTcyOWQzNmY0MGM2YTZmN2E4MjU2NzIzY2IifQ"
+        },
+        {
+          "resource": "repo://runtime/oti/jvminit.h#L265-L265",
+          "version": "repo-lines-v1:sha256:a00a806e87eb781be113d8b76449b50ee1eff3a96556ce28dbb329d2714051da:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTAwYTgwNmU4N2ViNzgxYmUxMTNkOGI3NjQ0OWI1MGVlMWVmZjNhOTY1NTZjZTI4ZGJiMzI5ZDI3MTQwNTFkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTAwYTgwNmU4N2ViNzgxYmUxMTNkOGI3NjQ0OWI1MGVlMWVmZjNhOTY1NTZjZTI4ZGJiMzI5ZDI3MTQwNTFkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGJmZDZjNDAzZDE4ZjQ0MTM1MmU4YzFiNDI3MGViY2IyYjBlYTdmNzczYWQyNzBhMTQ2NzZmNTJlNzdmYTNlOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjdmNDE4OWY0OGJhYzhhMTg3MjIzYzYxYzc1OTliMjgwZWJjMGFiODQ0YTk3NzU4MzljYmI5YTVlMDYwMWE3MSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/VMSnapshotImpl.cpp#L160-L222",
+          "version": "repo-lines-v1:sha256:f01eed110bb521b2946f5872f022b44ca3bd4a29ca54d9f4367143c8fd7da402:eyJzZWxlY3RlZExpbmVDb3VudCI6NjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1YWI2MWQwYjdjNWMyNzVlNDE4NjY3Yzk1NDY0YmNhNDZhYjVkOTFiN2Y4ZGQyNmYzNzQxZDE2NjVhOTQ0ZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwY2NkMGZiYzM2M2RlMmE0YzVjNTY2NDVkNGVlNGM4ZTcyMGU1YTBkZTQwOGFiMDc5ZTBmZjE0NDM0ODhjMzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MzU2OGM0ZmYxMWNhZmZiMmVkODE0MzUwNDFhNGZiMmJiNmM2NzZhMGNiZTA2MWJlOGFhNzFiZDRiYjMzMTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkNjNlZDhkYTRlMzNjMzA2YTczYjY5NjIwNDAyYjBlY2EzZDA0OTgzYWE0MDk4MmZlZTQyYTFlNjRhZWI0ZjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cae085e1a3514d2984e17c9142fb298b",
+      "statement": "The openj9.criu module exposes org.eclipse.openj9.criu.CRIUSupport with a builder-style API, hook registration with SINGLE_THREAD_MODE or CONCURRENT_MODE, and checkpointJVM().",
+      "evidence": [
+        {
+          "resource": "repo://jcl/src/openj9.criu/share/classes/org/eclipse/openj9/criu/CRIUSupport.java#L38-L60",
+          "version": "repo-lines-v1:sha256:d0d8979dd9989372aa28ad0fe7ad0eeff28da1429319d76c069f3b2d24247c0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzYjgzMTliNmNmYWI1OTBjMzcxOWFlYjM1MjgyM2MyZmJmZDIwZjYyZGRmYjAzYTkwZmMwZDZjMDI5NTQ1YWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhOGIwOGQxZDlkZGMyMWYxYjljYzhhYTI2N2ZkZmU4ZDQ4ZjkyYTcxMDQyNjUzMzgyZmJlYjMzMTIwZjBkMWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkM2Y3MTYxYTlmYjg3YWM4OTUzNmFlMTFlY2I1YTE5NDc1NWZmMmY4ZjI1N2RmZmM4YTcwNjlmOGQzNDY2YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjZWMxM2NiNGRmZmIzOThlODhiYTk1YmM2NzIxNWFmMmU4Mjk0MDNlMzZiZmUyNjEyODUwMzdjMWVhZDQzMzcifQ"
+        },
+        {
+          "resource": "repo://jcl/src/openj9.criu/share/classes/org/eclipse/openj9/criu/CRIUSupport.java#L591-L591",
+          "version": "repo-lines-v1:sha256:c49977f6cb25bf3d8962569dacef5ca7287ad55ecb7de53ea2d86ea65378fbc7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQ5OTc3ZjZjYjI1YmYzZDg5NjI1NjlkYWNlZjVjYTcyODdhZDU1ZWNiN2RlNTNlYTJkODZlYTY1Mzc4ZmJjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQ5OTc3ZjZjYjI1YmYzZDg5NjI1NjlkYWNlZjVjYTcyODdhZDU1ZWNiN2RlNTNlYTJkODZlYTY1Mzc4ZmJjNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTI2NmViZWJiOGZiYjEwZDRmZWI5YjQ5ODZmMTA1MDk2OTJhYjA1YjMwZTJkOGUwMzFjZTYyMzZlNGY3MzAzOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGMwZjY5Y2I4NjI2MzY3Zjk0MTkyYjA4YzNlOWEzYWY2NGExNDNiZGMyMWIzMzBmYjA3ZDkyNmY5ZjEzZTcyMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

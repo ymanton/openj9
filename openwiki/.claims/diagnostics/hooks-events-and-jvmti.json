@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:e41bf6ba84af9810ff087a6b09f6a8c99c2b34fd34ff9c2c94588be5df06205e",
+  "claims": [
+    {
+      "id": "claim_d5477f0d4f534d20b31a7d8781e972d9",
+      "statement": "The j9hookable shared library contains no OpenJ9-specific hook code: it is built from OMR's j9hook_obj objects and re-exports OMR's recorded symbols.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/hookable/CMakeLists.txt#L23-L45",
+          "version": "repo-lines-v1:sha256:e9a5c158c6be17f3bfb17fe773178ce96b04910853d6a7ec870fb2e7aab9228a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkZmY2ODBkOWUzYjE5NjM4YjBhMjQ5Yzg4MTIxZWUyYWMwNjU4ODQ2MGY4ZjMyZTk0ZjI2MmVmNDVhZGFjY2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlYTAwNDU1M2JmMzEzNmI3MWFkZTVkMGI0MzJiYjk5OTZjMWYyMDcwNDA3YjBkNTY3ZWIyZWUxOTZhZTRmYzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYTc2ODExYTA2NWI5MThmOTk1YjdhOGFiMDE4NTRlZmZjZTk3ZTkzOTlhZjA5ZjU2MTZlNjVlZDFjZWRhM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_89832be5236246539954e51e1a85b255",
+      "statement": "The VM hook interface is initialised in vmhook.c, which registers a hook-registration listener and an about-to-bootstrap listener, and is shut down via J9HookShutdownInterface.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/vmhook.c#L35-L70",
+          "version": "repo-lines-v1:sha256:21d25ef7a68669ebb35f2e918504532a407fe52c5c73a699d0e32af69e000643:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1OWZkZjc3OGJmYTVhZjQwNmJiZWJjNTJmODMxNjY4NTIyMmQwYWY2MGNmZThmMTQzNDY4YzBhNjczNzBkMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyODg5MjEwOTAzMThlNmNlMGZhODA5MTg2NjU1OGIwNTM3OWVlNzU3NDVkYTRjNWQ1ZGJjNTc3NjViNGY5YzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmZTgxZDRiZjIyOGE0MDNjN2ZjMjIxNTBkOWZmNmJiMjBmNDM2YTZjY2E5Zjk5NWM5ZTNlYTVjMDU3MzRmNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0NWIwNGFjZTUwYTFkZTEzMmE0NDdmOWU0ZmRiMTE4OTIwZGMyMDMyMzc3M2UwZjVkMzVkOWUxNzUyNTY3NjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d29113cb9b8e4b68a882b2b353520cfc",
+      "statement": "Async events are signalled by setting a handler-key bit in the async flags of one target thread, or every thread in the VM thread list when no target is given, optionally interrupting it.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/hookableAsync.c#L25-L60",
+          "version": "repo-lines-v1:sha256:167c7b546f52baeb6d3ec9b296410a5c0dcedd1f5b895333b4a75bac39a4be7a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmY2QyODA4YmM2ZDgzZjViZDFlYWZhM2ZjNDNlODQwYmM5ZjNlMzFhZTc2NGM2NzVhNjA0NDRjZTRiY2NkMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNjQyNDRiZTA0ZmRkNWNlMjhjOTFjNjgzOTVmMjc0MDI4ZjBlZWE0ZTQ3NmE1MWY1MGNmMDc3ZjhhOGUwMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZTY5ZmZiZTE3NDc4OGYwYzVhNmUyNjA4MzAzNjIyYzQ2YzliMzZlMjAxNmY4OWFhNDViNjlkNTcyYTczMmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmYThmZGEwNzFhODlhY2I1OWUyODA2ODFiNzg5NzVjYTA4ZjM5MjFjZDhhZmVjNDY2NTEzODNhNDYwMWE2MjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_09ed360a6eaf40ffa0e5074e39368c5a",
+      "statement": "JVMTI startup is staged through J9VMDllMain: agentlib/agentpath/Xrun agents are processed at ALL_VM_ARGS_CONSUMED, and agent libraries are loaded and global events hooked at AGENTS_STARTED.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jvmti/jvmtiStartup.c#L395-L445",
+          "version": "repo-lines-v1:sha256:37d90aac0247123b2e3468dcee20ae7690f6f8450acff4b8b97e92d3dc72c468:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3MzAyMmY0MzlkYjk5OTRjM2MwMzhlZGNlNzQ3NmY3MWRlYTZiMmY5NTU2ZDQxYWIyNmY4MGY2YjQ1MmM1ZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3Zjg4NDkyZTFmNmY2OWI2NmQzMzc0MTAzMzc0MGM3YTEwOTE0ZDIxNWYxN2I1MDkwZmRhMjNhOGE1NTM3ZDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5MTRjNjMzM2VhY2IzZGM1ODFiZmE3OGQzZDY2NjgxZmYxYjU2OThlYTgxODZhZDUyY2Q0NjEwZGRjNjZlZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4YTU2ZWZjNGVjMTVhNjFjYTM5MjdkNzkwMjEwNzZmMjQ4ZDlkZjA0ODM2YzQ5MjgyMjY0OTY3MjlhZWE2YzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_222e9f7254454465a60a571367b47fdc",
+      "statement": "jvmtiSetEventCallbacks is only legal in the OnLoad or live phase, ignores callbacks beyond the VM's known callback table size, and swaps the callback table under the JVMTI environment mutex.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jvmti/jvmtiEventManagement.c#L25-L70",
+          "version": "repo-lines-v1:sha256:51e98b9e30f612a2db1dbe1aac91f7bd9241917937aaf1c11b420bcc856a3bcb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjN2RmYjg2MmZiZDQwNjMzNzhiYjIwODZlNDlkYjA4NTczMjJjM2RlOGNiOWQ1NzBmMTc1ZGExZDI1M2E2ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiOWFiOTA2OWI1NDhmMWQwMzI3Y2UzNjlhZWQ2N2Q0NmZjZjlhMTE3NTJlNGQyM2IxOTRiMTk4NmM2ZWYzNDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2MGQzZjljMjg1M2UwYzllODVkMmMzYzliYjcxOTA4MGNiODEwOTA0NzNiYjQwNzg1YTNhYWU4NzFhZWZjMGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM4YzExMDdmZDcyNzQ1ZDI0OWY3YmEyMWYzNzdiNGY3YmM3ZGZmODZiNTVkNzcyNGI0OGVkMDBkMWM0YTQ5YzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_64b737a6492849eeb0195f3eda662ecf",
+      "statement": "-Xcheck:jni installs checking JNI wrappers and tracks global references in a hash table in vm->checkJNIData; -Xcheck:nabounds is accepted as an equivalent option.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/jnichk/jnicheck.c#L120-L200",
+          "version": "repo-lines-v1:sha256:3ae84bddc52ff7d4a7a5d6ba3079497b3bdd607f54fa5cac15152ea4218ee33f:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2ODA2ZjE1NWM1YWMxYWUyNzIyY2EwNmYyYWM5Y2FkY2I4ODFiOTEyM2NiNjI0YTNjMTA0NzViNDQ0OWRjMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiMTY4NjU3ZGVhMTNkZWMwNDBjMGQ1NzVjM2Q0ODliMDk0MTAyZDIwMThkMGJiMGE5YzViYTc4NzA4YTQ1Y2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhNmQwYmRmNGIxNGJjMjc5NTEzYTM2MTgxNmUwYTZjYmY4ZWRlNWE0NjhiNGVjZDZmNDhmNDA2ZjczMmJjYTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2853f55ecc56458482b8c65608b56e14",
+      "statement": "-Xcheck:vm is parsed at ALL_VM_ARGS_CONSUMED and hooks GC cycle start/end and VM shutdown to run internal consistency checks on VM structures.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vmchk/vmcheck.c#L30-L100",
+          "version": "repo-lines-v1:sha256:82c590812f809d15948cd0c29587946dc5b8bded1f4983e9cf0ceeb2a10ac407:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNzliMDhjZmM1N2VmMTYzNGMwNzJiMWMwMDg0N2MyOWFlYWVjYjg0OWNhZWFlMzE3NTlmN2RiOGM0NTk4OGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4OWY2ODc4OGU3NWRjM2QxNWMxNWZiYmM4MTQwM2Y0ZTAyMjM4MmU3Nzc2NjgzOGViYjU5ZjA0YjlhZDdmYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2ZDliMzFhMWQ5OTI3MGRlYmFiZjc0YzM0MWMzMTU3ZTM3ZGYwYzg2YWFjNjc4Nzc2NDA0NzExMjFmMmFiZWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee0fb38c754141c795284e94cbbc0854",
+      "statement": "The runtime/mgmt library itself contains only a JNI_OnLoad stub; the management MXBean natives are implemented in runtime/jcl/common mgmt*.c files.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/mgmt/mgmtinit.c#L25-L38",
+          "version": "repo-lines-v1:sha256:c7dc628264ca3d239f22b4a1e8cc06f2b8eae880e8d91fd767892ec2d2c70356:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzYWRjZDlkMmYxOGU3ZDRjZGQ5Nzk3ZTU2NGUzNTMzMjZkZDRmMmMwMDRlMjEzMzhjZWQwMTJiMjM0ZDQwOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwNjNjZDAyZTlmZGY0MTM1ZTc0YWI5NzdjZWI4Y2E1YTZiM2E2MWYyZWU4YTM5YTZlZmZjODEyZjI5MTM0MjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

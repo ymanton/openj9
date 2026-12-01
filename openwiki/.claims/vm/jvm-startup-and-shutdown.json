@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d298131e160ff2536f9dda3d803284e3cc822570a34c57383547f12a59979bf9",
+  "claims": [
+    {
+      "id": "claim_1582e7a28ab74d2899b3531408224fbf",
+      "statement": "The redirector exports JNI_CreateJavaVM and resolves the real implementation by looking up the JNI_CreateJavaVM symbol in the opened VM library.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/redirector/redirector.c#L1186-L1186",
+          "version": "repo-lines-v1:sha256:679ac4258453d76a8b4ac66ca65c6c68febea2a2e54e2132c343b7cb4712b94a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc5YWM0MjU4NDUzZDc2YThiNGFjNjZjYTY1YzZjNjhmZWJlYTJhMmU1NGUyMTMyYzM0M2I3Y2I0NzEyYjk0YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc5YWM0MjU4NDUzZDc2YThiNGFjNjZjYTY1YzZjNjhmZWJlYTJhMmU1NGUyMTMyYzM0M2I3Y2I0NzEyYjk0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGRlZDgyZWEwYjZlNDUyYThlMGZjOTA0NTBlMWI4NDE2ZDMwYzYxMjhhNWUzZDlhYmE5Mzk5NDVhN2E5ZjA3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjQ2NGVlMjBiZTYzZmViMjYxMDMwYmIxYzI4ZjVkOTkyZmIxZjgzZmZiZDkxNDdhODZmNzI1OTQwNGNlZDVjYSJ9"
+        },
+        {
+          "resource": "repo://runtime/redirector/redirector.c#L739-L742",
+          "version": "repo-lines-v1:sha256:dae141b91a6c19c87f1f74c917b7af242a4a3cc4ad5368449fd7a776185b717a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTg0MGI0ZTE0YWMxNzk5MzZmMTEwN2QwYzBhODEzNjE2MTYyMjI3ZDAyZTZlNGQ3MmJjMGFlZjhmZDBiNGVkOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGFmODQ3YTc5NzgzZWNiZGJmMjczOTRlZjE4OTYxMGQ5MTcxNGYyMjZkMzQ2MGRkMzYxODhlYjljODk1MTVkZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ca22e30ee5864a03ad8e9c3d36c06ef2",
+      "statement": "J9_CreateJavaVM rejects JNI 1.1 or invalid JNI versions with JNI_EVERSION, attaches the OS thread, and calls initializeJavaVM; unless J9VM_OPT_MULTI_VM is defined a second VM fails with JNI_ERR.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jniinv.c#L113-L152",
+          "version": "repo-lines-v1:sha256:097700ff7018c130c39b11e647c1cafc89627f27ee09cd1bd98706f964380713:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZjdhNzBlY2E0ODUyOWFiNjEwZDEwMjYyZjA2NzlhYzQyMDUyY2VjNzM0YWY3YzkyOTE2MGQ2Nzk3MmM2NDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZDY1ZjAzODY3NWQ5NmEzNWZhNjYwY2JjMGIxYWIzYmU0NjVmODk4ZjZjYjlmYmI3YmI5MGNhODliNWMzMTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmYmNiNGQzOGI0MGY5NjU4MjYyN2NjNjU3MzdmZjk2MjNiYThkMTc0MTlhYjVmMWNjN2IxYzZiZDExOTA3OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhYWFiZGU3YjUxMjFmNTU5MTUxYmJlN2UxOThhZjYwMzRhNThjNzdjMTUxNWM0MzkxYTNjNGEyMDJlNzRmMzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_66f14c02bf544b9b93620ee938404fa1",
+      "statement": "initializeJavaVM runs protectedInitializeJavaVM under j9sig_protect with a structured signal handler.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L1314-L1319",
+          "version": "repo-lines-v1:sha256:2fb3c283c03c588fb7df9d0eecc710f6d509cc9ce6378ffa1fc6b0c4c25280dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDBmZjBkM2JmYmZjYWJmMzFiNjEyNTcwN2EzNDE3OTBkN2NlYzFmMGU0ZTIwZDNkNTM3YjM0YmMwODI4NmQzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTM1ZGEyMmZiZjBhYTE4NDgwOTE5NThhODliYWE5NjM5YjExYWRiM2FhNGIwNjdhMzM2ZTU2NTYzOWU1NGZmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2FjYzY5ZDI3ZDExY2E1ZTc5YThjMThhZGM3OWE1NGRmNDI0MzVjOGMyMzA3YmZhMzc0YzQ4OTliODZiYjJkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGE5MmFlNjg2ZjA3MWU3YmQ2YjdmMDdiYjlmMWNmMGEyNWY1OTY4Mjg3YmZhMWY2NzdhNjE0NzY1YmMzZDlkNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4e3b2c9f04d242c39ebf061cd4590760",
+      "statement": "The INIT_STAGE enum in jvminit.h lists the stages from PORT_LIBRARY_GUARANTEED to GC_SHUTDOWN_COMPLETE, and the negative pseudo-stages LOAD_STAGE through POST_INIT_STAGE are defined alongside it.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/oti/jvminit.h#L182-L186",
+          "version": "repo-lines-v1:sha256:330ea8321addaf28ccacb20593cd98a8ec1e6d64de619690473b9f5e2793c923:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzI5YTI0YTRmYzQ3ODk2ZTY3ODAxYTMyNjMxY2UxMGNiMDExZmEwYzMzYTI3ZTU0NzUzYTM5MGI1N2EwYmZjNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjA3NTYxOWRhNjU3OWRhYzQ4MWU4MmZmOWI1ZTMwNDE0MTEwNDg2YjdkN2Y1MmU0MTQwZGVjNGY2NWI0YjMwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjdmYmQxODk3NjcwMWQ1OTZkNDk2MDZjNzg5ZmE4NzA0NzE2NjdjNjNkNmQ4MDFiYmM2MGRhYjkyNzYzODVmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzgxZjQ3YjM3NjM3NzljMWFjMDFmOWNlZjM1YWY5YjU3YzgwMTZmOWY3NjI3MmJlMGI4ZDIwNjVlZjFkY2I5YSJ9"
+        },
+        {
+          "resource": "repo://runtime/oti/jvminit.h#L192-L214",
+          "version": "repo-lines-v1:sha256:40b75c046e7d78323a35bf3335a71f21cf858ce374ba5842f12df15c6ace1462:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhN2Y3MjMzOGE1NDBlYWFkOTgxOGE5ZDBiY2FjZDhlZmNiOWE4OWM5NjZlNDg2NGE1MjAyZTRmYjQ0NjgwOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkNmJiYjBjNTkzMTZhOGZiMjRlODAwNjFmNjY3Yjg5OGYxMTBmNGU2YmE1NjRmZDMwYTk0NmI4YjQ0ODZmYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjYjgwZWQ0MjAxYTRmYTdhN2ZkMDcxMmY3ZDUyNjM2YzY4MzRlNDY4MjQzOGJiZjU5N2M3ODA4OWZjMmI2ZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiZjAxMWQ5OTlkMzc2MDk0ZDFmMDhkMGU3NjI5MGYxOGQ1OGMwMWM0OTUxYzkwNjFhMjViZTRiYmVkNTRiNTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_059d953acdca4370932f9eb77466ded7",
+      "statement": "protectedInitializeJavaVM runs an EARLY_LOAD load stage and then the initialization stages in order, interleaving LOAD_BY_DEFAULT and FORCE_LATE_LOAD load stages, up to VM_INITIALIZATION_COMPLETE.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L8463-L8497",
+          "version": "repo-lines-v1:sha256:45ed4bcefb171f44e072b31708f1cdab492bcfaf88621fc5009e87ea0ea73ac1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5ZGI1ZjI3YzczNTA1Y2UzYTVhOGQwNjYyMzMwMDA5YzlmOGQ1ZDRkOTE4MmZhZjUxYThhNDVhNTE3MzQ0NjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMTE0MDRkOTM5OGU3NjE3YTZjY2Y3ODdlMmI3NDFlOTQyNmFlZDIwODQxMzYzZTI0ODUyYjI0ZjQxYzI1ODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA4YjZmNjQ1OTY0MmYyMzJhODdjYjJjYjFmZDg0MWYyMGFhNWM1NGMxZmEzZDBmNDI1OTU3ODdhYTg5MTk3MTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmYTZmMDBlMzJlZGRlZDdkNjY0ZmY5MzE0NzM0M2Y2ZmNjNTRmMWZiOWE5NDk3OGJiMDI3NTQ1ZDRhNzFkMzcifQ"
+        },
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L8697-L8697",
+          "version": "repo-lines-v1:sha256:7daa6610e5b9e7389cbb943f23606648274367de23dc4a75ddcd94d57737763b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RhYTY2MTBlNWI5ZTczODljYmI5NDNmMjM2MDY2NDgyNzQzNjdkZTIzZGM0YTc1ZGRjZDk0ZDU3NzM3NzYzYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RhYTY2MTBlNWI5ZTczODljYmI5NDNmMjM2MDY2NDgyNzQzNjdkZTIzZGM0YTc1ZGRjZDk0ZDU3NzM3NzYzYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzdiYmU5ZWU0NTA1MzBlOGNmMGMzOWVkNWQ4YmY5ODk4NjJmYmEzNjg2M2Q1M2I1NmFjM2E1MzIzYjFiMWVmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDE1NTlhMTU3MmM4MTYyMWViNjQ4YWZiZWU5NWZiMzkxNzRkZTI1Yzc2NjZkZjY3NGVhNjEwOGEzZmUyZTBmYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3f9e71044eb4b0d82dd9ad9760e8606",
+      "statement": "runInitializationStage releases the main thread's VM access if held, then calls runJ9VMDllMain for each entry of vm->dllLoadTable via pool_do.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L4856-L4890",
+          "version": "repo-lines-v1:sha256:8f82ceb2189e86cbaab897279fbed31c75828ffe4f3b1c19fe9f582fe65b2e4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxOTcyNjU5YzNmMWY1M2JjYjNmOTVjMGRjOTBkNzE5ODc2YjQxMjFmNTU0YmM2MWZmMTVkMzAzZTM3MTBmMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4YTc0NTRmOTVlOGI1MGRhMDY4MTMzNDgwNWI3ZmQ0YTVlZmY4MDk1MjY3M2RkMzgzMWJhYWRmNjg4NDZiMmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MWViZjMxZjk5YTRjYmI2Y2Y3OTY1NTgyZWViMzUyMmI1ZjI2ZDIyYjE1YjEyOWE4YzBjNmFlNDFiY2UxOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyNWE2ZWRkN2YyM2M2NTAxMzkwNWQwYTc1NWQ0YmU2ZTk3YzIwNGNiNDc2ZDc0YmUxMDRjMzk2YzMxMzNkNzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_101eae011d254aeebd8fbaccdabe31b2",
+      "statement": "The built-in stage handlers zeroInitStages, VMInitStages and threadInitStages are registered in the DLL load table as NOT_A_LIBRARY entries.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L1541-L1546",
+          "version": "repo-lines-v1:sha256:e7fccbb67c29f971cf73ea5c68ed6266d3e1966cf684094d7acde19da842b61b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTllNWE2ZDg5Y2ExOTQyOGE0YjVkYzZlOTQ5Yjc1N2Y3MjU3ZjRkZWMxNThlZmVjMGRjYjk3YTJmNzIxN2NkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjlhZTYyYWU4MWFmNjZlMzdiNzRmNDk5MWQzYjViOGY5ODNlNTgxZjYxY2Y2MmFlZThkMTYwNTRlN2EyZGI3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDhiMGY4MzUxZGI5NGEyMjkxNmZkNTZiNGE1OTI0ZTE5NzBlNTYyZWUxNmQ0ZjZkMTgxY2E3ZmI2MGVkNTRmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTc1ZmE2NDExOTRlYjk0OWFjODdkMGY0Nzk2OTkwMDlmYjM1ZGY0Yjg0YjJmNTQ1ZDYzOGQ1NWIwNTIzOTgyOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_910510fdf19b45d1ac98f63f249d579f",
+      "statement": "jvmPhaseChange forwards J9VM_PHASE_LATE_SCC_DISCLAIM only to the shared class config, and otherwise stores vm->phase and, on J9VM_PHASE_NOT_STARTUP, enables the fast class hash table and notifies the trace engine.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/vmphases.c#L28-L66",
+          "version": "repo-lines-v1:sha256:536b2bb6e89377ba865d790f4e06a1e9e6da72aba4fcd81f7856edad915eefa1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkYmEwYmU3NjdmOTZlMWJkYzJlNjQyNjQxODU5ZWI0MjlmMDg0YjU2NjBjMzcxODQ0NDFkYmUyZWE4OWYzZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzOWNmYjM0N2UyN2U0YTNkNzVhM2M2YzA0ODQ4NDAwNDA4Y2Q5MmRhYWM2MTY4NjhhYzJjMzgyNmNhZWI1OTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3MGMxYTg4ODJlNGZiODUwYWQzNzczNjI1MzA0ZGI4Zjc1MjYxMWYxOWIyMWM3MDc1ZjcyOGJmZTYwYWI0OTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxZmM5MjNjOTdhMzgxZDVmOTA5NzZlNTZmMTRjODI0NWEzZWQ2MTM5NDQ0OTUxNzkxZjBjYTI1MDFhMGM2OTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_dcad9afac69c45299969531e7ecf835b",
+      "statement": "protectedDestroyJavaVM waits until the calling thread is the only non-daemon thread alive before continuing shutdown.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jniinv.c#L321-L333",
+          "version": "repo-lines-v1:sha256:ab420bd5632215a540c9079477099f0558ce505cbbb7243845e927a7eae353cf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZmFiNjdhMjRkNzhjMzU4ODcxMmIzOGIxMTcwOGU0ODAzMjNiYzY3YWQ5NTAzZDc3Zjg3YWZkOTg4MjdiMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmYzQ1OTU1YjE2NTRmYzI0YmFmOTZkN2JlMTU5NDBlZjZmOGY4MThkMDBlNmE1YjVmMzVlZjI2ZThkYTY2YmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxMDQ4YmY4MmY2ODI1OGEwZmU4MzFmZjY4YTcxY2M1NjhmNTQ0MjcxMTE1MWM5YWJiZmY2NGZmZDkxZDNmMWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkYmEyZWQ2YjEwYjllYmE0MzZiYzEyMzJkYzhkZWM1MTg4MTNiN2YwMjJjMzdlNmI4OGM3MWJiMmJkMzRhNjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_35e6171e54f6495a99c13ed9a768ed62",
+      "statement": "freeJavaVM runs the INTERPRETER_SHUTDOWN, LIBRARIES_ONUNLOAD, HEAP_STRUCTURES_FREED and GC_SHUTDOWN_COMPLETE shutdown stages.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L721-L724",
+          "version": "repo-lines-v1:sha256:d69d4e54dd34b7ef17c92be0aae5d138b8eb346a37c6fb658f624ea89b6f9fcb:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjdjZGE4MmRhNjA2MjM4ZTA1ZTYyMzk5NTY5YzVlZTAzOTkzNDE5NjQ4YWU1ZDQzYTJiZjhjZDYzNDdmODI2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQyMTE2MTcyZjA4ZjZiNzA4NDFlY2I4NTIwOGNjMThhZDI0NTM5ZDQ3NTZhNzU0MmRkNTIwY2FhNjUyZjI5YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTNmODFlZGI3MjEzYWRmZGYxZTIwMTY4MGJmYTEzYzE4ZGQ3NTYwNjY0ZTVjY2Y1NmFlZGJmYWE2MjhhYjQwMSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L846-L858",
+          "version": "repo-lines-v1:sha256:98dd8e4c2e03ea4e4a71fd08072e1add86c757471c80d29a670c9a8faab8e2f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMGQ1ZWNmMjQyZWQyYzY1NDhjZWIxMjc3MTgxYmY2NDkzYTgxODQyOWIyNWM4OGZkNDdlODYwZjY4YjYzODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlNDVkZTlkNWVmNTdjMDRiZDRjZGQ1NjU0ZGNmMzE3M2YwOWY4ZjlmMDhmNDI4Yjg0MjFjNzMyNjkxNTI2MDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjODkyMGZmZGM2OTlmZjc2ZGVjY2JmMjA0MjFjYzhkMmQ4ZDk1NTI4YmFhNDdhYmQxMDBlYjQ1YWJhZWFjOWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_32b16996ad6b43c58cad4cbfb5035468",
+      "statement": "postInitLoadJ9DLL runs J9VMDllMain with POST_INIT_STAGE for libraries tagged ALLOW_POST_INIT_LOAD.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/jvminit.c#L7210-L7217",
+          "version": "repo-lines-v1:sha256:fd6d2abc7b18829af2ce2a8ed20c88a6f32ed8497cfe5c6ffcef9bf7cd792e9b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmMwZWRhMWI0YzFkZGM0NDZlMzQwODAzYTMyNTI4OWFmMTc4ZDkzOGVmZTczNjRlMjE5YzVkYzg3NjA1ZjZjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzc5MjllOTFlMGY5OWMzZTgyNWRlNjliNDM1ZmI2NDg0ZDFiMGExZGYyZjQ2NTYxYWJmMWEyOWYwNDE4OGI4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDliMzc3OGM1ODI5N2UwYTY2NmY2ZTQzMmZlZDViN2M1YTc0MjZjMWIyNDYyMWFjZWY3NGIyMTAzNmQxNmU5MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}

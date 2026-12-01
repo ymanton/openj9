@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:6a153c78c22a15f5846ad374d7c8340d4286bca843dd01be6c3bdbe9b21726b5",
+  "claims": [
+    {
+      "id": "claim_a9ddaf985e424e289d9528b507257c80",
+      "statement": "ContinuationHelpers.cpp is added to the VM build only when JAVA_SPEC_VERSION >= 19.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L228-L232",
+          "version": "repo-lines-v1:sha256:28ef92e54aa3e05f8862bc63d0e23820a4ca3cc5ca53abbe66200daf67b9aede:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGNjMDU0ZjgwZDdmYmI3MDJjODliNWMzYjFkMjdjZjYwYTMyYTRiYTFhYzQ5YzM1YTdjYmNiMDdlOTZiYWZmZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM1MDk5ZjNkZGRkMjg0YzJmYjU4YmU0ZDdmZWMyNmRmY2U2OWY0ODQ0OWQ5M2YxNTJhODQ0YTM4MjVmZGEyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjVlMzI3NjRjZDRiNjlmYmJjMWJiMzJmMDllMmE0NGE5NTY0MTk0NTg2ODllNzljOWRiZTRiMTU1YmQ2MzE2NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2074c94e421f48618c9e4a51927ff33e",
+      "statement": "The method-handle interpreter sources are built when J9VM_OPT_METHOD_HANDLE is set.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/CMakeLists.txt#L247-L252",
+          "version": "repo-lines-v1:sha256:8b277fa0d7bfdf16a3638f5d999b5a408db74c117e60b7841b1f5572f74f987c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGI0ZWUwMTk1MWMxMzE1YzE0ZGY3YzBlYmU0YTZhOTFkOWJjOWYzNjJlOGYyN2Q3MmZlZTg4MjJjYTUyYTU5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU4MGM2MjMxNjhlYTZjMGE3ODlkM2JlMDAwODUyYTU2OWRmNTE5OGVlYjM2NTBjZjViMmE3NWU4NjNmMjE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDNiZWM2NjQ4NDMwMWQxMjZiZDE5OTI5Y2RlZDBkNjEzMTZlYjFkMGZmYTM1OWU1OThkZDYwNDE3NjJlMGIwNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTQzN2M2YjUwMjExNjUzZDdkYzkwOTlmOGIyMWU2ZDMyYTNlMDM1ZGFkMzg2Yjg1MjQ4OWQ2ZGEwZTQ2NjMyMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_62889426899f40f19e5abddccefe88d4",
+      "statement": "VM_MHInterpreter in MHInterpreter.hpp defines dispatchLoop and impdep1 for method-handle execution.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/MHInterpreter.hpp#L549-L572",
+          "version": "repo-lines-v1:sha256:4935026b5f498687e2c138902539c86e323ffcd0db64c38756875ae5b9128d07:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliZmU1NGM2OThmMDc5OTRhYWMwNTdiODY3ZWIwODNkY2I3NjdlZTMyYWFkYjU4NDM4Mjc2NWI1YTBlNmZlYWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3MmYwZTIzMzFlOTZlOTY0YjQ4OWRlMWJmOWYzMmIwMDc5Zjk3NDk2NWUxMGUwZjIzYzJkMDJmOGEwNzM0ZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhMzk3ZWJlM2RjMTk1YTRmMWJhNDE1MDkxNjQ2NzVkMzNiZDBlM2NjNDVkMTI5MzgzYTkwM2ZhMDcwNGVkZmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ed8f7958aeba44969d7a86c3b069d33a",
+      "statement": "ValueTypeHelpers.cpp provides cloneValueType, putFlattenableField, and (under J9VM_OPT_VALHALLA_VALUE_TYPES) copyFlattenableArray.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/ValueTypeHelpers.cpp#L219-L227",
+          "version": "repo-lines-v1:sha256:23e517038ddafb192361120d84bb3f25058543a0bd1cc3993be9c9a1f20bcdce:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODdhYzU2ZmI0NWU3ZDY2ZTA4NThhNmYxOTg5MTllODE2MWViZTViMjY2OTExMjE2NDNjYmE3NGM2ZGE4NWI4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGY3NTRjY2EwMTA2MWU3ZTFlMDBiYzU1ZWNmYTViMzExNjcxOTEyNmMyNzBkOWFhZTU0NTFhOTU1MjZkYmE3MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTE1MDM1OTFiYzljMzBlMTE5ZDIwYTFiYjU2MWZiY2UwNDdkMDcyYTVhZDFjYmFkZmYzZGNkNDY0NDhmZDcxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjk3MzhlNjkwOTk4ZTNjMDJiYWZkZmVhMWZlMGMyNTBhNmMzNmIzOTcxNDZkOTBhOTM3NmY0M2IwOTg1ZmMyNSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ValueTypeHelpers.cpp#L41-L60",
+          "version": "repo-lines-v1:sha256:39a8d0fbde50c5c1da0882b653b37ee1c5f593d4537e77dccca3440eed61ca63:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxZTQ4YjUyYzBiMTAyZTk2MTYyYTZjOTI2NTZmMmI5MzVlZmI3ZWVkNDU2NGRmYTZjYWJjZjgzZDdjMDZlMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjZTgxM2YxMWRhYWVmYTIxMDBkYzY0MDc4YmU0OGUxNTYzMGM3YmY5ZTFiZDNkMmYxYWMyMjM3NzdjNDE2OWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1YzYwNDI5OGMwYTMzZjRiMzk1YzgyMzM0MTVmYmU2OTZiZTM4OGQ5NzViOGI1MjY5ZmJmMzQzYmYwMzhjNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5YjA4Yjg5YTgzNmQ0NWVkYzAxYzEzZTFjOGRkM2ViMTcxNjY1NDI0ZTBkYThhZDA3MTA1NjQwODcyNGI0MmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e326e7147e6040728fb583b61b7f7056",
+      "statement": "ContinuationHelpers.cpp implements createContinuation, enterContinuation, yieldContinuation, freeContinuation and synchronizeWithConcurrentGCScan.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/ContinuationHelpers.cpp#L160-L162",
+          "version": "repo-lines-v1:sha256:851685216ec0bd356b41e0741586bec3ad64781758a757673e798e5187ae7318:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY2NmVlMjI3NTg4MTg2MzI1MmJiNjAyMDQyMzA3NWU1ZTlmZTQ2ODYxMDI2NDhiZmE2MjMwYjc4ZTk4YzFhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDA3NmNlZDFkNGIzM2E4MDhhYjA3NzE0YjAzZDgyZjEwYjkxMjUxYTAwYjllZGFmOGI2MGQ1NjEwNDQ3NzdjMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODVjNjA0Mjk4YzBhMzNmNGIzOTVjODIzMzQxNWZiZTY5NmJlMzg4ZDk3NWI4YjUyNjlmYmYzNDNiZjAzOGM3MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmM3NWU4YjJiMmNhZDhhOGExMWY5ZGJlYzhkNjlkYmEwY2IzODNkYzVkYzAwMWZjYTFhODRmMTgxNWYxYzk1NSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ContinuationHelpers.cpp#L217-L219",
+          "version": "repo-lines-v1:sha256:8e2ae8f45bf0d7aca7ce1e5ab6dd13f3d2e707af27fd38ec300e76c535fc7411:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2MzZWE2OTI4MGM5YWIxOTQyOTNmMzY0ZTcwOTU2ODNlZjYwMzYxNDFjMWMxMjVlYjA4MDJmODU2MDUzM2Y3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjgyODljMWI1MDBmZTQwMDMzNzViYjAxMGU0Y2RkZmIyMGI0YTVjNDkyYzk3ZGYyYjEyMjU3ZWIyOTRjNGQ1YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzYwYzk5ZGY3MWE4YmQxYWI3YmI3ZDg1N2UzMDg4OTY2NWE4N2VhYWI3MDMzN2UzN2I4YWFmZmU1Nzk4ZDM2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmJjYTM3YTJhMmFlZjY1ODhiNmUyMDJiZmQ3ODE1ZTIyZDVmYTMyYjNiNDM4ZWMxMTRjMTE3YzUzMDZhNmMxMCJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ContinuationHelpers.cpp#L313-L315",
+          "version": "repo-lines-v1:sha256:999697d9f15846c6468c20aa83b9a77fcf9a83055bc0763b64e1de86790f803f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjFhNDY4NzkxY2U3YTA1ZjQ3M2I3ZTg0ODQ1ODcyNmFhOTNiMTMyZDJmZWVhMGM2ZDA3OTZkYzAzZTM3OGRiMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVhZWU4NzE1OWQ0ZTRiNzc0OTQ5ODJmNjM1ODE5YWI2NWI3OGNjNGQ5YjdiMTJkZWE5MDliZmI1MTEzNjJiMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzYwYzk5ZGY3MWE4YmQxYWI3YmI3ZDg1N2UzMDg4OTY2NWE4N2VhYWI3MDMzN2UzN2I4YWFmZmU1Nzk4ZDM2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA4ODYyNTBjYzAyZjdhY2EyYTZkYjkxMGMzMWI1MDQ1ZDM0NmNiYjhmMDMzM2RjMDFmZGM0YzIxOWQxYzI0MSJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ContinuationHelpers.cpp#L370-L372",
+          "version": "repo-lines-v1:sha256:02a6a20f89f896b1c252061c43d2c0878258d8291ebec0448594248d59bf4497:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGVhYzVkZjhlMzkyY2IwY2QyMTcwZDdiMWY0MWY5MDU4NDBjMjA2MmU0OWFjODZiNjE2Y2ZhOGViYmU0MjM3MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWIzYjIwYzk2YmQ2YmY5MjY5ZGI2ZGFmMjNmYzA2NzI5MDg5Yzg3MDczMzdjM2QxOTAxYzA3ODM5OGIzYjYxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTc2ZDM3OTIyMmI1YTVjZWEzNTBiOTg0ODJjNmVlNjllY2E3NTYxMjEzYWM1ZDZmOWMzZTVjYzVkY2M5NzI1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmIyZTcwN2E2Y2YwNjMxODExOWY5ZGY1ZWNjNDEzMjM4OGM4ZDBiYzE4ODIyOTBjZWQxNjQ4YTljMzE5Y2YxZiJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/ContinuationHelpers.cpp#L38-L40",
+          "version": "repo-lines-v1:sha256:80302bca7465f5c269b2bfd7688c3441fa1d12f8fa178a2bef996ed0927a89cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNlM2Y0MzBjZTc1ZWFhNGQ5NGNkMzU5NzYzYjQwNGM3ZTlhYWQ3MDcyNmQxYjA4YmUzODYxNmYzZDExZDczMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjgyODljMWI1MDBmZTQwMDMzNzViYjAxMGU0Y2RkZmIyMGI0YTVjNDkyYzk3ZGYyYjEyMjU3ZWIyOTRjNGQ1YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmQ0YzJhNDU4YWZlYjQ0YWM4NTc5ZTEwODliMGRiMjM4MTM4YThmYzQyOWMyZmM4YjdhNDM5N2NmOTc2YTMxYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQxNGUyNzNhMGYwYmVmYThkZWQ4YzAzNDM3YjkxMWVjZGJlNTkxYWI3NmU0NzhlODA5ZGYxNTZkNDkzNDg5MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6e258598ccb74e8fa0b6846b20709db1",
+      "statement": "The foreign downcall handler INL prepares libffi call interfaces with ffi_prep_cif and ffi_prep_cif_var.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/OutOfLineINL_openj9_internal_foreign_abi_InternalDowncallHandler.cpp#L184-L190",
+          "version": "repo-lines-v1:sha256:21a715349c161b2b4d72fcd46b50f46c5bc1e388f3d76c9a75931a188ac61a57:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZlZDkxNmQ0ZTY4ZjdlMmIyODAxMmM5OGEyYTk1ODk2ZTdkNjQ0MmYyYjM4YTM0NWI5ZTE1Y2ZmMzQ2OTI3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2UyYjVkYTkwMmQzMGRjZTdhMmM3ODRlYzYyYmY4ZDk5NzUzY2MwZWZmMzdiZmVmYjc5MjMyZDkwZWZhNDY3MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWRjOGYzMjg5NjQ0M2U3MWNmOTQzZmRhYmUwOGU3N2Q4NDA2ZGYyNDdkNWFhMGZhNzM1NDM5MDAxMDcwNmExMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGRmNDA0MzUxMGRiYTkxYWFmM2VhZDdmZTI5ZjQwNDk4OTdkYzBlYWQ5MTA0YjBmYmYyOWEwMTQzNDFkMjZiZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_00a1307f51b748eb88bccb464c2b0fa4",
+      "statement": "The foreign upcall handler INL creates an upcall thunk via createUpcallThunk.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/OutOfLineINL_openj9_internal_foreign_abi_InternalUpcallHandler.cpp#L142-L146",
+          "version": "repo-lines-v1:sha256:47da3de50ce053cc653ec3631b9bc198c61728ee6b9a5bfa7c47b0f586befbda:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1MDg2MTZkNDhiNDM1M2Q4MDM5YzJlMjc2MjM3NmVlMjQ4NTc0NTdhMmJjZGQwNTI0ODUxODFkYTdmNWZhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTBmNjVhODg5NTJjNTNhNzdjZWJlZDAwNDQwOGFiZDQyMzdmYjdlOGIzNjEwNTIyY2IwMTg4N2ZmOGFhOTc1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2RkOTAwNjg4NzhhZTJmMDQ2YzAwNDdkYjlhYmE1N2FkNzRjODY2ZTQ0YTY2NDE2YjFhMTQ4N2ExYjBlNTFlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzdlYTdjODljNWZkYTk3YzYyNTAwZTI3MzM5YzEyMzhlOWM5ZGQ0NjViYTdlYjc5MTVkMDRhYTM3Mjk1OGVmYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5703472c12b74a4fa1b74868aebcc4d4",
+      "statement": "UpcallVMHelpers.cpp implements native2InterpJavaUpcall helpers and native2InterpJavaUpcallImpl for native-to-Java upcalls.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/UpcallVMHelpers.cpp#L283-L285",
+          "version": "repo-lines-v1:sha256:bcc3bf2250f2253d8bb45f9e608c92c793672ac62a932297c39412d35f05e8e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzdiYzIzNTc1ZjZmNDE5ZmI0YmMwZDdiOTRhY2ExOTMwODNmNGMyMmYzYWRmMDkzOWY1MDE4ODBlZmZiNjI5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTExMDViMmE4MGM0NTk4ZmExM2ZlMzA0YmIzN2IzYjg4ZDUxZDViY2Y0ODUyYWYxZTVhNGY5ODU5NWMwZWM0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmRlNDg4MjJhODQzMjRiNWYwOTk0Mzc5ZjAxYTc4YzVmZWY4ZGY2ZjFkODM3MTBkZjZmODBjMzJjZjAwYWM2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWFhYWNkOWU3ZDZiMzdmZmM5MTFjNWU3MWYwZTE4MmVjNjJkYjVhNDI3Y2Q3Mjg0ZWE4MDMzNGQ0MjZmYmQ2MiJ9"
+        },
+        {
+          "resource": "repo://runtime/vm/UpcallVMHelpers.cpp#L63-L145",
+          "version": "repo-lines-v1:sha256:cbef58eeb5a80da52b213b2a20d3720cd07a6db70af1c02a8b73915d2593c380:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3Yjg4MmRmZDYwYTY5YjZhNzBlZDNiNjE2YTdjOTFmYWYzNGMwNWUxM2YxOTQyN2Q5ZWMxZGU1ZDdkYjU0YmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwMDA0NTNjM2MzZmQzMDQ1ZTc3ZTFkMzlkOTY3NzAzM2E4ZWIwZGMwZmY0ZDVhZTI1MzUxYTIyNjdhYzM2YjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkNjBiZDhjNTIwZjBhMGI3NWYwOTBiZTBkYmVmNDg3NmJjOTIxMzZkYWIyZWQ2YmVmM2NlNjZkMjU1MTVjYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmYjJiYmNiNmY3NGE5MTIzNTE5ZmM2ZDhiODZiNmU4YWM4NTk0ODk4NDBiMWY4YmU0YmE2MzU0OWExZDQ1M2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0e4e1e6dab246d9867cbdbfe5e8ae3e",
+      "statement": "ForeignCallHelpers.hpp defines J9_CAPTURE_* constants for foreign call state capture.",
+      "evidence": [
+        {
+          "resource": "repo://runtime/vm/ForeignCallHelpers.hpp#L40-L50",
+          "version": "repo-lines-v1:sha256:008ef0c7eb6079aae10acd3576a7815ca3305adb1de43d477d8bd9fa00b8ae4d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4Yzc5ZDc2ZTliNjNjYzRiM2VmNTNhMzM4NGE1ZTNlZDQ1N2U0MGI0MTM3NTEyZTYxYWE3YjkwOGI3Zjg3MmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0ZGU1MjRiZWJlNzM4YTNjODQ2MjJhYTNiYzcwZTljOTk0YjUzZmRhYmEwMjU0YWQ3ZWU1Y2U3OTdjNjlmY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk2Y2Y1YTc2MjQ1NTI4NzA2MmNmYjcyODM0YmZlYjhiZGJiYjczMjM4MDJhZTNkZDJjZTUzNWI5MzgyNTFmZDUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T19:20:16.658Z"
+  }
+}
